@@ -24,7 +24,7 @@ license: MIT
 
 For narrated educational YouTube long-form videos, plan one primary spoken
 "Like and Subscribe" reminder immediately after a meaningful earned reveal,
-not before delivering value. Preserve 1–2 seconds of reaction silence
+not before delivering value. Preserve a natural reaction hold (typically about 2–3 seconds)
 after the reveal; then use a brief (approximately 4–7 second) contextual CTA
 and transition into the next genuine unanswered question. Avoid interrupting
 proof, explanations, or the opening hook. Use restrained on-screen motion
@@ -76,6 +76,16 @@ placement. Revise awkward or excessive pauses and carry intentional holds
 through visual, caption, music and CTA timing. Keep some holds genuinely
 quiet; do not automatically trigger a stinger or music swell at every gap.
 Extend runtime if necessary unless the owner explicitly specifies a cap.
+
+## Evidence-led educational script handoff
+
+Before recording, classify claims as executed, independently reproduced,
+source-inspected expectation, synthetic illustration, or outstanding. Record
+source versions and exact tested values; do not imply execution of an untested
+stage. Supply clean spoken text, scene and complete-thought block scripts,
+structured pause purpose/duration/visual treatment, and CTA/bridge cues. Lock
+picture timing to reviewed actual narration, not an arbitrary runtime. For
+silent companion Shorts, plan a self-contained prediction, reveal and payoff.
 
 ## Safety Rules
 

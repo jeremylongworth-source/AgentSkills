@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Thumbnail Production"
+  short_description: "Prepare high-quality thumbnails."
+  default_prompt: "Use $youtube-thumbnail-production to design, export, and check thumbnail variants for a YouTube video."

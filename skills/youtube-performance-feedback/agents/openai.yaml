@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Performance Feedback"
+  short_description: "Measure and improve video results."
+  default_prompt: "Use $youtube-performance-feedback to interpret these YouTube metrics and recommend controlled content experiments."

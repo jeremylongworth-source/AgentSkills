@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Scene Quality Gate"
+  short_description: "Review opening frames, visual action, caption-safe composition, or"
+  default_prompt: "Use $shorts-scene-quality-gate for a reviewable, original vertical Shorts production task. Observe human publication approval gates."

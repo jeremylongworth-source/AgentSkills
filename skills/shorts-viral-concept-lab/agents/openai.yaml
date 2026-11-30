@@ -1,0 +1,4 @@
+interface:
+  display_name: "Viral Shorts Concept Lab"
+  short_description: "Research and rank original YouTube Shorts concepts using audience "
+  default_prompt: "Use $shorts-viral-concept-lab for a reviewable, original vertical Shorts production task. Observe human publication approval gates."

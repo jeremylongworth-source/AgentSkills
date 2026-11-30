@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Delivery Profiles"
+  short_description: "Check YouTube specs and formats."
+  default_prompt: "Use $youtube-delivery-profiles to define and check YouTube export settings for this video."

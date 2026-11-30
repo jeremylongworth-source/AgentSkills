@@ -38,3 +38,7 @@ Use the [bundle brief template](../../templates/bundles/bundle-brief.md) for
 new bundles and the
 [expansion proposal map](../../templates/bundles/expansion-proposal-map.md)
 when reviewing a larger expansion document.
+
+- [creator-youtube-content-production](creator-youtube-content-production.md)
+
+- [creator-youtube-viral-cinematic](creator-youtube-viral-cinematic.md)

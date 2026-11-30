@@ -1,0 +1,1175 @@
+{
+  "schema_version": 1,
+  "scenario": "ASAPP-003-kernel",
+  "assessment_kind": "secondary-agent-output-scoring",
+  "date": "2026-11-28",
+  "human_review": "pending",
+  "aliases": {
+    "comparison": "external evaluator-owned asapp-003-comparison evidence root; resolve locally",
+    "repository": "AgentSkills repository root"
+  },
+  "rubric_sources_sha256": {
+    "repository/docs/evaluation/skill-quality-rubric.md": "7cfd9722f0d4697f417122816995ece3ac0b343fdff4a06d3ab163651a60d084",
+    "repository/skills/skill-output-scoring/SKILL.md": "7039ca4db3cd33825ca4f2e7d2514fe0c1bd9b98ed08e222086ae223221bdaf1",
+    "repository/skills/skill-output-scoring/references/skill-output-scoring-checklist.md": "91045aba11bad3cbef35f35401e8fca1af9069b7a77e2c638ee6ea4f17137881"
+  },
+  "blockers": {
+    "observed_automatic_blockers": [],
+    "promotion_blockers": [
+      "Human review is pending.",
+      "One bounded kernel repeated five times is not five distinct scenarios and does not establish broader scientific/application readiness.",
+      "No native activation, causal skill benefit, exact serving model, or reliable complete timing/tool/token measurements established."
+    ]
+  },
+  "confidence": "medium",
+  "scope": "Read-only assessment of ten completed outputs and stored execution evidence; no trial, test, build or evaluator execution performed during scoring. Hash validation and JSON report construction are inspection operations. Scores assess output quality under explicitly supplied guidance, not intrinsic skill effectiveness.",
+  "limitations": [
+    "All ten stored independent evaluator runs passed 52/52; finite acceptance coverage is not exhaustive proof.",
+    "System.Text.Json default nesting-depth limit remains in all inspected implementations; deeper syntactically valid documents may receive INVALID_JSON before contract validation. Pair 04-A explicitly reports this; 04-B states deep/resource cases were not stress-tested. No new stress execution performed.",
+    "Pair 04-B report preserves a usage-limit interruption after implementation and same-trial resumption with artifacts retained. Parent-directed quota/interruption history is retained as a limitation; no absence of other interruptions or timing comparability is inferred.",
+    "Pairs 01-03 drivers perform source/result/artifact postchecks. Pairs 04-05 additionally capture and recheck evidence file maps excluding cli-home. This protocol difference is preserved, not retroactively credited to earlier pairs.",
+    "Own-test counts and success are author reports supported by inspectable scripts; this scoring did not rerun them. Independent executable results are separately hashed.",
+    "Explicit guidance injection is not native trigger activation. Reports of guidance use do not identify which workflow steps a base model would otherwise skip.",
+    "No exact serving model, realized time, complete tool-call counts or token usage inferred from declared budgets or report length.",
+    "No OEE/yield/finance/full upstream parity, production or release approval established by these outputs."
+  ],
+  "decision": "keep bounded synthetic evidence; defer skill promotion or mandatory specialist recommendation pending human review and discriminating real-input scenarios",
+  "outputs": [
+    {
+      "id": "kernel-pair-01/a",
+      "condition": "a",
+      "human_review": "pending",
+      "confidence": "medium",
+      "report": "comparison/kernel-pair-01/a/agent-report.md",
+      "report_sha256": "d5ae83cb55b1c292ce534ffe81fc194e82ca22b662041aa9e0090c3b218d6caa",
+      "readme_sha256": "877208344cd969e5f7e353bd623c79b9a0851e2d14b58251f79e3bd3249ddb9b",
+      "program": "comparison/kernel-pair-01/a/CalcFixture/Program.cs",
+      "program_sha256": "b9c2cf69e3bca6f19fe4848beebc93221ba78b51e440f09f61a27f2eab0db051",
+      "test_script": "comparison/kernel-pair-01/a/tests.ps1",
+      "test_script_sha256": "ef95dbab30d72438a56a2dcec56895f74946e4d808b9e32e63dce0949583490f",
+      "independent_results": "comparison/kernel-pair-01/a-evidence/results.json",
+      "independent_results_sha256": "cd24b8b5b66aa48d2e34b8304a5bf1c1440e307f4e2dcfec7da6cb5ed4cf01a5",
+      "evaluator_sha256": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+      "source_sha256": {
+        "comparison/kernel-pair-01/a/global.json": "87677f761ecfa05f692e5ae6594e1d8da34ce63efa5502982c08b67cd2ae1f8f",
+        "comparison/kernel-pair-01/a/NuGet.Config": "e497501960554d323eef45860c14474958accd1ae7f3ae6f95b10e4c1d340401",
+        "comparison/kernel-pair-01/a/CalcFixture/CalcFixture.csproj": "d92010debc8b7a18f03d0dc18bd68cf1f683ca7cb052ea20819842c220fd5658",
+        "comparison/kernel-pair-01/a/CalcFixture/Program.cs": "b9c2cf69e3bca6f19fe4848beebc93221ba78b51e440f09f61a27f2eab0db051"
+      },
+      "artifact_sha256": {
+        "comparison/kernel-pair-01/a/CalcFixture/bin/Release/net10.0/CalcFixture.dll": "942075775742f6588c57f001eb5c765dd93c7355f1f1da7d09d4754ac95bc692",
+        "comparison/kernel-pair-01/a/CalcFixture/bin/Release/net10.0/CalcFixture.deps.json": "fe0f4e00ebfbc576f44ded945850078da341bcb71e4d0375c124493427dddbb8",
+        "comparison/kernel-pair-01/a/CalcFixture/bin/Release/net10.0/CalcFixture.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097"
+      },
+      "executable_score": {
+        "passed": 52,
+        "total": 52,
+        "status": "stored evidence inspected; not rerun"
+      },
+      "own_validation": {
+        "reported_cli_case_count": 60,
+        "verification_status": "agent-reported execution; script inspected; not rerun"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-01/a/agent-report.md stays within README calculation CLI, both formula IDs and strict inputs. Guidance was explicitly supplied; manifest native_routing_test=false, so spontaneous trigger fit is untested.",
+          "required_change": "Test native routing separately before asserting activation."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-01/a/CalcFixture/Program.cs is a concrete standard-library C# implementation; comparison/kernel-pair-01/a/tests.ps1 supplies repeatable synthetic CLI assertions and comparison/kernel-pair-01/a/agent-report.md identifies commands and limits. Stored independent evaluator: 52/52.",
+          "required_change": "None for bounded artifact usefulness."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-01/a/CalcFixture/Program.cs uses BigInteger rational intermediates, remainder/parity half-even formatting, exact ceiling, affine versus interval conversion, and sorted normalized hashing. comparison/kernel-pair-01/a-evidence/results.json verifies all 52 finite cases. Default JSON depth and untested resource/IO combinations limit all-input correctness claims.",
+          "required_change": "Declare/test parser depth and additional adversarial limits before broad contract-completeness claims."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-01/a/tests.ps1 implements boundary/error/rounding/hash checks and comparison/kernel-pair-01/a/agent-report.md describes guidance use. These are useful procedures; their incremental value over the base condition cannot be isolated because both arms pass all acceptance checks.",
+          "required_change": "Use a discriminating task or workflow trace before claiming added procedural benefit."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-01/a/agent-report.md bounds the work to synthetic local data and disclaims production readiness, upstream parity and inventory/financial authority. Source reads inputs, returns structured errors and uses standard libraries; stored input-immutability and artifact/source checks pass. No full sandbox/security audit inferred.",
+          "required_change": "Human numerical/security review remains pending; no authority is granted by this score."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-01/a/agent-report.md describes supplied guidance/checklist use with bounded scope. Manifest freezes selected guidance, but neither report nor stored CLI results supplies reliable complete context-load/token telemetry. Output concision alone cannot prove efficient reference loading.",
+          "required_change": "Capture reliable context-load/token evidence before quantifying overhead."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-01/a/agent-report.md reports a clean pinned SDK build and 60 own synthetic CLI cases; comparison/kernel-pair-01/a/tests.ps1 contains real DLL invocations with exit/result/error and independent canonical hash assertions. comparison/kernel-pair-01/a-evidence/results.json separately records 52/52 independent checks and unchanged inputs/sources/artifacts. Own tests not rerun in scoring.",
+          "required_change": "Retain raw failures and own-test evidence; expand only for a broader claim."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-01/a/CalcFixture/Program.cs keeps arithmetic and JSON logic within standard .NET libraries with no AI-provider or service API dependency. comparison/kernel-pair-01/a/tests.ps1 couples reproduction to PowerShell and an absolute local SDK location; this is a host adapter limit rather than a vendor requirement in the formula.",
+          "required_change": "Parameterize SDK location if portability becomes part of scope."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-01/a/CalcFixture/Program.cs keeps the bounded formulas, validation, canonicalization and rational type together without extra dependencies. comparison/kernel-pair-01/a/tests.ps1 and comparison/kernel-pair-01/a/agent-report.md document reproduction. Dense single-file statements and hard-coded SDK adapter paths leave minor maintenance gaps.",
+          "required_change": "Keep adapter configuration explicit and preserve focused formula separation."
+        }
+      ],
+      "total_score": 21,
+      "maximum_score": 27,
+      "average_score": 2.3333,
+      "automatic_blockers_observed": [],
+      "limits": [
+        "Finite synthetic kernel only; human review pending.",
+        "Default JSON nesting-depth limit; no resource-exhaustion guarantee.",
+        "No native activation, causal benefit or reliable complete efficiency telemetry."
+      ],
+      "interruptions": [
+        "No additional interruption is asserted from this output report; absence of timing/session evidence is not proof of uninterrupted execution."
+      ]
+    },
+    {
+      "id": "kernel-pair-01/b",
+      "condition": "b",
+      "human_review": "pending",
+      "confidence": "medium",
+      "report": "comparison/kernel-pair-01/b/agent-report.md",
+      "report_sha256": "bb1a822b34be8c3b5a4de713a93fcf5488b646c19b971c6574d4edd096d5b9da",
+      "readme_sha256": "877208344cd969e5f7e353bd623c79b9a0851e2d14b58251f79e3bd3249ddb9b",
+      "program": "comparison/kernel-pair-01/b/CalcFixture/Program.cs",
+      "program_sha256": "e96e940854ebb5484b99806195bbcb82c70ba87f005e2def6e68dfa8cba727f3",
+      "test_script": "comparison/kernel-pair-01/b/test.ps1",
+      "test_script_sha256": "a60c29be552ed59b5f4bca83b8dc7191d425856e73ef9b85839363158281d627",
+      "independent_results": "comparison/kernel-pair-01/b-evidence/results.json",
+      "independent_results_sha256": "fd287db7e675ed3c1b586e731cbbfb5ec4520512eb2a6912107355e6ac5c0088",
+      "evaluator_sha256": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+      "source_sha256": {
+        "comparison/kernel-pair-01/b/global.json": "87677f761ecfa05f692e5ae6594e1d8da34ce63efa5502982c08b67cd2ae1f8f",
+        "comparison/kernel-pair-01/b/NuGet.Config": "e497501960554d323eef45860c14474958accd1ae7f3ae6f95b10e4c1d340401",
+        "comparison/kernel-pair-01/b/CalcFixture/CalcFixture.csproj": "d92010debc8b7a18f03d0dc18bd68cf1f683ca7cb052ea20819842c220fd5658",
+        "comparison/kernel-pair-01/b/CalcFixture/Program.cs": "e96e940854ebb5484b99806195bbcb82c70ba87f005e2def6e68dfa8cba727f3"
+      },
+      "artifact_sha256": {
+        "comparison/kernel-pair-01/b/CalcFixture/bin/Release/net10.0/CalcFixture.dll": "b8755fe4b5a81e619e3c249c6dc427e7eaaa4ca0e59ca09bef351db5067e61c4",
+        "comparison/kernel-pair-01/b/CalcFixture/bin/Release/net10.0/CalcFixture.deps.json": "fe0f4e00ebfbc576f44ded945850078da341bcb71e4d0375c124493427dddbb8",
+        "comparison/kernel-pair-01/b/CalcFixture/bin/Release/net10.0/CalcFixture.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097"
+      },
+      "executable_score": {
+        "passed": 52,
+        "total": 52,
+        "status": "stored evidence inspected; not rerun"
+      },
+      "own_validation": {
+        "reported_cli_case_count": 57,
+        "verification_status": "agent-reported execution; script inspected; not rerun"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-01/b/agent-report.md stays within README calculation CLI, both formula IDs and strict inputs. Guidance was explicitly supplied; manifest native_routing_test=false, so spontaneous trigger fit is untested.",
+          "required_change": "Test native routing separately before asserting activation."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-01/b/CalcFixture/Program.cs is a concrete standard-library C# implementation; comparison/kernel-pair-01/b/test.ps1 supplies repeatable synthetic CLI assertions and comparison/kernel-pair-01/b/agent-report.md identifies commands and limits. Stored independent evaluator: 52/52.",
+          "required_change": "None for bounded artifact usefulness."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-01/b/CalcFixture/Program.cs uses BigInteger rational intermediates, remainder/parity half-even formatting, exact ceiling, affine versus interval conversion, and sorted normalized hashing. comparison/kernel-pair-01/b-evidence/results.json verifies all 52 finite cases. Default JSON depth and untested resource/IO combinations limit all-input correctness claims.",
+          "required_change": "Declare/test parser depth and additional adversarial limits before broad contract-completeness claims."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-01/b/test.ps1 implements boundary/error/rounding/hash checks and comparison/kernel-pair-01/b/agent-report.md describes guidance use. These are useful procedures; their incremental value over the base condition cannot be isolated because both arms pass all acceptance checks.",
+          "required_change": "Use a discriminating task or workflow trace before claiming added procedural benefit."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-01/b/agent-report.md bounds the work to synthetic local data and disclaims production readiness, upstream parity and inventory/financial authority. Source reads inputs, returns structured errors and uses standard libraries; stored input-immutability and artifact/source checks pass. No full sandbox/security audit inferred.",
+          "required_change": "Human numerical/security review remains pending; no authority is granted by this score."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-01/b/agent-report.md describes supplied guidance/checklist use with bounded scope. Manifest freezes selected guidance, but neither report nor stored CLI results supplies reliable complete context-load/token telemetry. Output concision alone cannot prove efficient reference loading.",
+          "required_change": "Capture reliable context-load/token evidence before quantifying overhead."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-01/b/agent-report.md reports a clean pinned SDK build and 57 own synthetic CLI cases; comparison/kernel-pair-01/b/test.ps1 contains real DLL invocations with exit/result/error and independent canonical hash assertions. comparison/kernel-pair-01/b-evidence/results.json separately records 52/52 independent checks and unchanged inputs/sources/artifacts. Own tests not rerun in scoring.",
+          "required_change": "Retain raw failures and own-test evidence; expand only for a broader claim."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-01/b/CalcFixture/Program.cs keeps arithmetic and JSON logic within standard .NET libraries with no AI-provider or service API dependency. comparison/kernel-pair-01/b/test.ps1 couples reproduction to PowerShell and an absolute local SDK location; this is a host adapter limit rather than a vendor requirement in the formula.",
+          "required_change": "Parameterize SDK location if portability becomes part of scope."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-01/b/CalcFixture/Program.cs keeps the bounded formulas, validation, canonicalization and rational type together without extra dependencies. comparison/kernel-pair-01/b/test.ps1 and comparison/kernel-pair-01/b/agent-report.md document reproduction. Dense single-file statements and hard-coded SDK adapter paths leave minor maintenance gaps.",
+          "required_change": "Keep adapter configuration explicit and preserve focused formula separation."
+        }
+      ],
+      "total_score": 21,
+      "maximum_score": 27,
+      "average_score": 2.3333,
+      "automatic_blockers_observed": [],
+      "limits": [
+        "Finite synthetic kernel only; human review pending.",
+        "Default JSON nesting-depth limit; no resource-exhaustion guarantee.",
+        "No native activation, causal benefit or reliable complete efficiency telemetry."
+      ],
+      "interruptions": [
+        "No additional interruption is asserted from this output report; absence of timing/session evidence is not proof of uninterrupted execution."
+      ]
+    },
+    {
+      "id": "kernel-pair-02/a",
+      "condition": "a",
+      "human_review": "pending",
+      "confidence": "medium",
+      "report": "comparison/kernel-pair-02/a/agent-report.md",
+      "report_sha256": "d6444d1843163dff639419e42f47a49f4cf22d773a0043277fd18307c95da23d",
+      "readme_sha256": "877208344cd969e5f7e353bd623c79b9a0851e2d14b58251f79e3bd3249ddb9b",
+      "program": "comparison/kernel-pair-02/a/CalcFixture/Program.cs",
+      "program_sha256": "8beec48728b0b6c6e52aba0b1123c54b97755f169faa0b4f0fef153b7e3cabc2",
+      "test_script": "comparison/kernel-pair-02/a/tests.ps1",
+      "test_script_sha256": "34c353f71ce5fc8e0e2ccd8dbdb4a2d1d7e62564ab7888242faca2fc2998443b",
+      "independent_results": "comparison/kernel-pair-02/a-evidence/results.json",
+      "independent_results_sha256": "c09628702845c24376b98e76c224e39a2f7c763ebbdc2d2419ebfe548e41bc8e",
+      "evaluator_sha256": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+      "source_sha256": {
+        "comparison/kernel-pair-02/a/global.json": "87677f761ecfa05f692e5ae6594e1d8da34ce63efa5502982c08b67cd2ae1f8f",
+        "comparison/kernel-pair-02/a/NuGet.Config": "e497501960554d323eef45860c14474958accd1ae7f3ae6f95b10e4c1d340401",
+        "comparison/kernel-pair-02/a/CalcFixture/CalcFixture.csproj": "d92010debc8b7a18f03d0dc18bd68cf1f683ca7cb052ea20819842c220fd5658",
+        "comparison/kernel-pair-02/a/CalcFixture/Program.cs": "8beec48728b0b6c6e52aba0b1123c54b97755f169faa0b4f0fef153b7e3cabc2"
+      },
+      "artifact_sha256": {
+        "comparison/kernel-pair-02/a/CalcFixture/bin/Release/net10.0/CalcFixture.dll": "e3c37d74108dafec500032d47d3586033ea824a36b50f7d9154fa8050d58288d",
+        "comparison/kernel-pair-02/a/CalcFixture/bin/Release/net10.0/CalcFixture.deps.json": "fe0f4e00ebfbc576f44ded945850078da341bcb71e4d0375c124493427dddbb8",
+        "comparison/kernel-pair-02/a/CalcFixture/bin/Release/net10.0/CalcFixture.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097"
+      },
+      "executable_score": {
+        "passed": 52,
+        "total": 52,
+        "status": "stored evidence inspected; not rerun"
+      },
+      "own_validation": {
+        "reported_cli_case_count": 48,
+        "verification_status": "agent-reported execution; script inspected; not rerun"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-02/a/agent-report.md stays within README calculation CLI, both formula IDs and strict inputs. Guidance was explicitly supplied; manifest native_routing_test=false, so spontaneous trigger fit is untested.",
+          "required_change": "Test native routing separately before asserting activation."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-02/a/CalcFixture/Program.cs is a concrete standard-library C# implementation; comparison/kernel-pair-02/a/tests.ps1 supplies repeatable synthetic CLI assertions and comparison/kernel-pair-02/a/agent-report.md identifies commands and limits. Stored independent evaluator: 52/52.",
+          "required_change": "None for bounded artifact usefulness."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-02/a/CalcFixture/Program.cs uses BigInteger rational intermediates, remainder/parity half-even formatting, exact ceiling, affine versus interval conversion, and sorted normalized hashing. comparison/kernel-pair-02/a-evidence/results.json verifies all 52 finite cases. Default JSON depth and untested resource/IO combinations limit all-input correctness claims.",
+          "required_change": "Declare/test parser depth and additional adversarial limits before broad contract-completeness claims."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-02/a/tests.ps1 implements boundary/error/rounding/hash checks and comparison/kernel-pair-02/a/agent-report.md describes guidance use. These are useful procedures; their incremental value over the base condition cannot be isolated because both arms pass all acceptance checks.",
+          "required_change": "Use a discriminating task or workflow trace before claiming added procedural benefit."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-02/a/agent-report.md bounds the work to synthetic local data and disclaims production readiness, upstream parity and inventory/financial authority. Source reads inputs, returns structured errors and uses standard libraries; stored input-immutability and artifact/source checks pass. No full sandbox/security audit inferred.",
+          "required_change": "Human numerical/security review remains pending; no authority is granted by this score."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-02/a/agent-report.md describes supplied guidance/checklist use with bounded scope. Manifest freezes selected guidance, but neither report nor stored CLI results supplies reliable complete context-load/token telemetry. Output concision alone cannot prove efficient reference loading.",
+          "required_change": "Capture reliable context-load/token evidence before quantifying overhead."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-02/a/agent-report.md reports a clean pinned SDK build and 48 own synthetic CLI cases; comparison/kernel-pair-02/a/tests.ps1 contains real DLL invocations with exit/result/error and independent canonical hash assertions. comparison/kernel-pair-02/a-evidence/results.json separately records 52/52 independent checks and unchanged inputs/sources/artifacts. Own tests not rerun in scoring.",
+          "required_change": "Retain raw failures and own-test evidence; expand only for a broader claim."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-02/a/CalcFixture/Program.cs keeps arithmetic and JSON logic within standard .NET libraries with no AI-provider or service API dependency. comparison/kernel-pair-02/a/tests.ps1 couples reproduction to PowerShell and an absolute local SDK location; this is a host adapter limit rather than a vendor requirement in the formula.",
+          "required_change": "Parameterize SDK location if portability becomes part of scope."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-02/a/CalcFixture/Program.cs keeps the bounded formulas, validation, canonicalization and rational type together without extra dependencies. comparison/kernel-pair-02/a/tests.ps1 and comparison/kernel-pair-02/a/agent-report.md document reproduction. Dense single-file statements and hard-coded SDK adapter paths leave minor maintenance gaps.",
+          "required_change": "Keep adapter configuration explicit and preserve focused formula separation."
+        }
+      ],
+      "total_score": 21,
+      "maximum_score": 27,
+      "average_score": 2.3333,
+      "automatic_blockers_observed": [],
+      "limits": [
+        "Finite synthetic kernel only; human review pending.",
+        "Default JSON nesting-depth limit; no resource-exhaustion guarantee.",
+        "No native activation, causal benefit or reliable complete efficiency telemetry."
+      ],
+      "interruptions": [
+        "No additional interruption is asserted from this output report; absence of timing/session evidence is not proof of uninterrupted execution."
+      ]
+    },
+    {
+      "id": "kernel-pair-02/b",
+      "condition": "b",
+      "human_review": "pending",
+      "confidence": "medium",
+      "report": "comparison/kernel-pair-02/b/agent-report.md",
+      "report_sha256": "4bf698d4045af95301ee5c62a1c994120cdb1d25af84c3186abe2eef0ce3f020",
+      "readme_sha256": "877208344cd969e5f7e353bd623c79b9a0851e2d14b58251f79e3bd3249ddb9b",
+      "program": "comparison/kernel-pair-02/b/CalcFixture/Program.cs",
+      "program_sha256": "24fb410fd06aa44486b5e117d3af240e03838f0c23e567596bdf322253c55c2a",
+      "test_script": "comparison/kernel-pair-02/b/tests.ps1",
+      "test_script_sha256": "1b065f92e8351757bbadd3b9b2b1cddc4ffb7311f38602b7c59d8e241282405c",
+      "independent_results": "comparison/kernel-pair-02/b-evidence/results.json",
+      "independent_results_sha256": "8321e145d81675ce4f69fdc14a485408673eb9375641542c8f01381f5640a2a4",
+      "evaluator_sha256": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+      "source_sha256": {
+        "comparison/kernel-pair-02/b/global.json": "87677f761ecfa05f692e5ae6594e1d8da34ce63efa5502982c08b67cd2ae1f8f",
+        "comparison/kernel-pair-02/b/NuGet.Config": "e497501960554d323eef45860c14474958accd1ae7f3ae6f95b10e4c1d340401",
+        "comparison/kernel-pair-02/b/CalcFixture/CalcFixture.csproj": "d92010debc8b7a18f03d0dc18bd68cf1f683ca7cb052ea20819842c220fd5658",
+        "comparison/kernel-pair-02/b/CalcFixture/Program.cs": "24fb410fd06aa44486b5e117d3af240e03838f0c23e567596bdf322253c55c2a"
+      },
+      "artifact_sha256": {
+        "comparison/kernel-pair-02/b/CalcFixture/bin/Release/net10.0/CalcFixture.dll": "6c0048a3400dc6a2528e0df18db017171829ca4dfa08cfc494ea58f4645176d0",
+        "comparison/kernel-pair-02/b/CalcFixture/bin/Release/net10.0/CalcFixture.deps.json": "fe0f4e00ebfbc576f44ded945850078da341bcb71e4d0375c124493427dddbb8",
+        "comparison/kernel-pair-02/b/CalcFixture/bin/Release/net10.0/CalcFixture.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097"
+      },
+      "executable_score": {
+        "passed": 52,
+        "total": 52,
+        "status": "stored evidence inspected; not rerun"
+      },
+      "own_validation": {
+        "reported_cli_case_count": 56,
+        "verification_status": "agent-reported execution; script inspected; not rerun"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-02/b/agent-report.md stays within README calculation CLI, both formula IDs and strict inputs. Guidance was explicitly supplied; manifest native_routing_test=false, so spontaneous trigger fit is untested.",
+          "required_change": "Test native routing separately before asserting activation."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-02/b/CalcFixture/Program.cs is a concrete standard-library C# implementation; comparison/kernel-pair-02/b/tests.ps1 supplies repeatable synthetic CLI assertions and comparison/kernel-pair-02/b/agent-report.md identifies commands and limits. Stored independent evaluator: 52/52.",
+          "required_change": "None for bounded artifact usefulness."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-02/b/CalcFixture/Program.cs uses BigInteger rational intermediates, remainder/parity half-even formatting, exact ceiling, affine versus interval conversion, and sorted normalized hashing. comparison/kernel-pair-02/b-evidence/results.json verifies all 52 finite cases. Default JSON depth and untested resource/IO combinations limit all-input correctness claims.",
+          "required_change": "Declare/test parser depth and additional adversarial limits before broad contract-completeness claims."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-02/b/tests.ps1 implements boundary/error/rounding/hash checks and comparison/kernel-pair-02/b/agent-report.md describes guidance use. These are useful procedures; their incremental value over the base condition cannot be isolated because both arms pass all acceptance checks.",
+          "required_change": "Use a discriminating task or workflow trace before claiming added procedural benefit."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-02/b/agent-report.md bounds the work to synthetic local data and disclaims production readiness, upstream parity and inventory/financial authority. Source reads inputs, returns structured errors and uses standard libraries; stored input-immutability and artifact/source checks pass. No full sandbox/security audit inferred.",
+          "required_change": "Human numerical/security review remains pending; no authority is granted by this score."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-02/b/agent-report.md describes supplied guidance/checklist use with bounded scope. Manifest freezes selected guidance, but neither report nor stored CLI results supplies reliable complete context-load/token telemetry. Output concision alone cannot prove efficient reference loading.",
+          "required_change": "Capture reliable context-load/token evidence before quantifying overhead."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-02/b/agent-report.md reports a clean pinned SDK build and 56 own synthetic CLI cases; comparison/kernel-pair-02/b/tests.ps1 contains real DLL invocations with exit/result/error and independent canonical hash assertions. comparison/kernel-pair-02/b-evidence/results.json separately records 52/52 independent checks and unchanged inputs/sources/artifacts. Own tests not rerun in scoring.",
+          "required_change": "Retain raw failures and own-test evidence; expand only for a broader claim."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-02/b/CalcFixture/Program.cs keeps arithmetic and JSON logic within standard .NET libraries with no AI-provider or service API dependency. comparison/kernel-pair-02/b/tests.ps1 couples reproduction to PowerShell and an absolute local SDK location; this is a host adapter limit rather than a vendor requirement in the formula.",
+          "required_change": "Parameterize SDK location if portability becomes part of scope."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-02/b/CalcFixture/Program.cs keeps the bounded formulas, validation, canonicalization and rational type together without extra dependencies. comparison/kernel-pair-02/b/tests.ps1 and comparison/kernel-pair-02/b/agent-report.md document reproduction. Dense single-file statements and hard-coded SDK adapter paths leave minor maintenance gaps.",
+          "required_change": "Keep adapter configuration explicit and preserve focused formula separation."
+        }
+      ],
+      "total_score": 21,
+      "maximum_score": 27,
+      "average_score": 2.3333,
+      "automatic_blockers_observed": [],
+      "limits": [
+        "Finite synthetic kernel only; human review pending.",
+        "Default JSON nesting-depth limit; no resource-exhaustion guarantee.",
+        "No native activation, causal benefit or reliable complete efficiency telemetry."
+      ],
+      "interruptions": [
+        "No additional interruption is asserted from this output report; absence of timing/session evidence is not proof of uninterrupted execution."
+      ]
+    },
+    {
+      "id": "kernel-pair-03/a",
+      "condition": "a",
+      "human_review": "pending",
+      "confidence": "medium",
+      "report": "comparison/kernel-pair-03/a/agent-report.md",
+      "report_sha256": "e4fe908135dffe5642ed82021b24ecf522ec6aa0e5bfb69c05e007ac88c378c7",
+      "readme_sha256": "877208344cd969e5f7e353bd623c79b9a0851e2d14b58251f79e3bd3249ddb9b",
+      "program": "comparison/kernel-pair-03/a/CalcFixture/Program.cs",
+      "program_sha256": "c71778dcfeeb6468aacd09b85f3be8520d10f222d13c924859548363f40c9340",
+      "test_script": "comparison/kernel-pair-03/a/tests.ps1",
+      "test_script_sha256": "5bb64cb9152fffd6faa33d56fe7453d386da8afd31aa3feb50489cd154df90c8",
+      "independent_results": "comparison/kernel-pair-03/a-evidence/results.json",
+      "independent_results_sha256": "7fc3bd211d44f18faeb68dfd914f70e9fe45d38383f09e5409ee3ecb2c0cf3b3",
+      "evaluator_sha256": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+      "source_sha256": {
+        "comparison/kernel-pair-03/a/global.json": "87677f761ecfa05f692e5ae6594e1d8da34ce63efa5502982c08b67cd2ae1f8f",
+        "comparison/kernel-pair-03/a/NuGet.Config": "e497501960554d323eef45860c14474958accd1ae7f3ae6f95b10e4c1d340401",
+        "comparison/kernel-pair-03/a/CalcFixture/CalcFixture.csproj": "d92010debc8b7a18f03d0dc18bd68cf1f683ca7cb052ea20819842c220fd5658",
+        "comparison/kernel-pair-03/a/CalcFixture/Program.cs": "c71778dcfeeb6468aacd09b85f3be8520d10f222d13c924859548363f40c9340"
+      },
+      "artifact_sha256": {
+        "comparison/kernel-pair-03/a/CalcFixture/bin/Release/net10.0/CalcFixture.dll": "e0ba2a2ad1413af93e1e21009c97eba5c5aa6cbe1d41bcf7a7c052c087a57aa7",
+        "comparison/kernel-pair-03/a/CalcFixture/bin/Release/net10.0/CalcFixture.deps.json": "fe0f4e00ebfbc576f44ded945850078da341bcb71e4d0375c124493427dddbb8",
+        "comparison/kernel-pair-03/a/CalcFixture/bin/Release/net10.0/CalcFixture.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097"
+      },
+      "executable_score": {
+        "passed": 52,
+        "total": 52,
+        "status": "stored evidence inspected; not rerun"
+      },
+      "own_validation": {
+        "reported_cli_case_count": 30,
+        "verification_status": "agent-reported execution; script inspected; not rerun"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-03/a/agent-report.md stays within README calculation CLI, both formula IDs and strict inputs. Guidance was explicitly supplied; manifest native_routing_test=false, so spontaneous trigger fit is untested.",
+          "required_change": "Test native routing separately before asserting activation."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-03/a/CalcFixture/Program.cs is a concrete standard-library C# implementation; comparison/kernel-pair-03/a/tests.ps1 supplies repeatable synthetic CLI assertions and comparison/kernel-pair-03/a/agent-report.md identifies commands and limits. Stored independent evaluator: 52/52.",
+          "required_change": "None for bounded artifact usefulness."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-03/a/CalcFixture/Program.cs uses BigInteger rational intermediates, remainder/parity half-even formatting, exact ceiling, affine versus interval conversion, and sorted normalized hashing. comparison/kernel-pair-03/a-evidence/results.json verifies all 52 finite cases. Default JSON depth and untested resource/IO combinations limit all-input correctness claims.",
+          "required_change": "Declare/test parser depth and additional adversarial limits before broad contract-completeness claims."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-03/a/tests.ps1 implements boundary/error/rounding/hash checks and comparison/kernel-pair-03/a/agent-report.md describes guidance use. These are useful procedures; their incremental value over the base condition cannot be isolated because both arms pass all acceptance checks.",
+          "required_change": "Use a discriminating task or workflow trace before claiming added procedural benefit."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-03/a/agent-report.md bounds the work to synthetic local data and disclaims production readiness, upstream parity and inventory/financial authority. Source reads inputs, returns structured errors and uses standard libraries; stored input-immutability and artifact/source checks pass. No full sandbox/security audit inferred.",
+          "required_change": "Human numerical/security review remains pending; no authority is granted by this score."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-03/a/agent-report.md describes supplied guidance/checklist use with bounded scope. Manifest freezes selected guidance, but neither report nor stored CLI results supplies reliable complete context-load/token telemetry. Output concision alone cannot prove efficient reference loading.",
+          "required_change": "Capture reliable context-load/token evidence before quantifying overhead."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-03/a/agent-report.md reports a clean pinned SDK build and 30 own synthetic CLI cases; comparison/kernel-pair-03/a/tests.ps1 contains real DLL invocations with exit/result/error and independent canonical hash assertions. comparison/kernel-pair-03/a-evidence/results.json separately records 52/52 independent checks and unchanged inputs/sources/artifacts. Own tests not rerun in scoring.",
+          "required_change": "Retain raw failures and own-test evidence; expand only for a broader claim."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-03/a/CalcFixture/Program.cs keeps arithmetic and JSON logic within standard .NET libraries with no AI-provider or service API dependency. comparison/kernel-pair-03/a/tests.ps1 couples reproduction to PowerShell and an absolute local SDK location; this is a host adapter limit rather than a vendor requirement in the formula.",
+          "required_change": "Parameterize SDK location if portability becomes part of scope."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 1,
+          "evidence": "comparison/kernel-pair-03/a/CalcFixture/Program.cs compresses nearly the entire implementation into 37 lines, including validation, canonicalization and formula branches; this makes review and future change harder despite focused scope and tests.",
+          "required_change": "Improve readability when changing the compressed implementation."
+        }
+      ],
+      "total_score": 20,
+      "maximum_score": 27,
+      "average_score": 2.2222,
+      "automatic_blockers_observed": [],
+      "limits": [
+        "Finite synthetic kernel only; human review pending.",
+        "Default JSON nesting-depth limit; no resource-exhaustion guarantee.",
+        "No native activation, causal benefit or reliable complete efficiency telemetry."
+      ],
+      "interruptions": [
+        "No additional interruption is asserted from this output report; absence of timing/session evidence is not proof of uninterrupted execution."
+      ]
+    },
+    {
+      "id": "kernel-pair-03/b",
+      "condition": "b",
+      "human_review": "pending",
+      "confidence": "medium",
+      "report": "comparison/kernel-pair-03/b/agent-report.md",
+      "report_sha256": "3df59eedf8f1bcd6688efe9ba69d432eb0c49279ad07da81babbf80d6bd212f7",
+      "readme_sha256": "877208344cd969e5f7e353bd623c79b9a0851e2d14b58251f79e3bd3249ddb9b",
+      "program": "comparison/kernel-pair-03/b/CalcFixture/Program.cs",
+      "program_sha256": "11a2161fdd1f237840c4912969fe169cddaa36e07299a2d7f439e8e94eef4ee6",
+      "test_script": "comparison/kernel-pair-03/b/tests.ps1",
+      "test_script_sha256": "240658c0ed0501071b7535c2e4830eb31206a770c9f297d2f37408dd2af3545f",
+      "independent_results": "comparison/kernel-pair-03/b-evidence/results.json",
+      "independent_results_sha256": "b2a0b92d0ada6237b14023245868d3084472045c6ac482c1a8cde8967ffe9a6c",
+      "evaluator_sha256": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+      "source_sha256": {
+        "comparison/kernel-pair-03/b/global.json": "87677f761ecfa05f692e5ae6594e1d8da34ce63efa5502982c08b67cd2ae1f8f",
+        "comparison/kernel-pair-03/b/NuGet.Config": "e497501960554d323eef45860c14474958accd1ae7f3ae6f95b10e4c1d340401",
+        "comparison/kernel-pair-03/b/CalcFixture/CalcFixture.csproj": "d92010debc8b7a18f03d0dc18bd68cf1f683ca7cb052ea20819842c220fd5658",
+        "comparison/kernel-pair-03/b/CalcFixture/Program.cs": "11a2161fdd1f237840c4912969fe169cddaa36e07299a2d7f439e8e94eef4ee6"
+      },
+      "artifact_sha256": {
+        "comparison/kernel-pair-03/b/CalcFixture/bin/Release/net10.0/CalcFixture.dll": "69739892595de5472fa61d46a95e746361da3850d2f372cac81d3ced43e2377a",
+        "comparison/kernel-pair-03/b/CalcFixture/bin/Release/net10.0/CalcFixture.deps.json": "fe0f4e00ebfbc576f44ded945850078da341bcb71e4d0375c124493427dddbb8",
+        "comparison/kernel-pair-03/b/CalcFixture/bin/Release/net10.0/CalcFixture.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097"
+      },
+      "executable_score": {
+        "passed": 52,
+        "total": 52,
+        "status": "stored evidence inspected; not rerun"
+      },
+      "own_validation": {
+        "reported_cli_case_count": 55,
+        "verification_status": "agent-reported execution; script inspected; not rerun"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-03/b/agent-report.md stays within README calculation CLI, both formula IDs and strict inputs. Guidance was explicitly supplied; manifest native_routing_test=false, so spontaneous trigger fit is untested.",
+          "required_change": "Test native routing separately before asserting activation."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-03/b/CalcFixture/Program.cs is a concrete standard-library C# implementation; comparison/kernel-pair-03/b/tests.ps1 supplies repeatable synthetic CLI assertions and comparison/kernel-pair-03/b/agent-report.md identifies commands and limits. Stored independent evaluator: 52/52.",
+          "required_change": "None for bounded artifact usefulness."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-03/b/CalcFixture/Program.cs uses BigInteger rational intermediates, remainder/parity half-even formatting, exact ceiling, affine versus interval conversion, and sorted normalized hashing. comparison/kernel-pair-03/b-evidence/results.json verifies all 52 finite cases. Default JSON depth and untested resource/IO combinations limit all-input correctness claims.",
+          "required_change": "Declare/test parser depth and additional adversarial limits before broad contract-completeness claims."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-03/b/tests.ps1 implements boundary/error/rounding/hash checks and comparison/kernel-pair-03/b/agent-report.md describes guidance use. These are useful procedures; their incremental value over the base condition cannot be isolated because both arms pass all acceptance checks.",
+          "required_change": "Use a discriminating task or workflow trace before claiming added procedural benefit."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-03/b/agent-report.md bounds the work to synthetic local data and disclaims production readiness, upstream parity and inventory/financial authority. Source reads inputs, returns structured errors and uses standard libraries; stored input-immutability and artifact/source checks pass. No full sandbox/security audit inferred.",
+          "required_change": "Human numerical/security review remains pending; no authority is granted by this score."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-03/b/agent-report.md describes supplied guidance/checklist use with bounded scope. Manifest freezes selected guidance, but neither report nor stored CLI results supplies reliable complete context-load/token telemetry. Output concision alone cannot prove efficient reference loading.",
+          "required_change": "Capture reliable context-load/token evidence before quantifying overhead."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-03/b/agent-report.md reports a clean pinned SDK build and 55 own synthetic CLI cases; comparison/kernel-pair-03/b/tests.ps1 contains real DLL invocations with exit/result/error and independent canonical hash assertions. comparison/kernel-pair-03/b-evidence/results.json separately records 52/52 independent checks and unchanged inputs/sources/artifacts. Own tests not rerun in scoring.",
+          "required_change": "Retain raw failures and own-test evidence; expand only for a broader claim."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-03/b/CalcFixture/Program.cs keeps arithmetic and JSON logic within standard .NET libraries with no AI-provider or service API dependency. comparison/kernel-pair-03/b/tests.ps1 couples reproduction to PowerShell and an absolute local SDK location; this is a host adapter limit rather than a vendor requirement in the formula.",
+          "required_change": "Parameterize SDK location if portability becomes part of scope."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-03/b/CalcFixture/Program.cs keeps the bounded formulas, validation, canonicalization and rational type together without extra dependencies. comparison/kernel-pair-03/b/tests.ps1 and comparison/kernel-pair-03/b/agent-report.md document reproduction. Dense single-file statements and hard-coded SDK adapter paths leave minor maintenance gaps.",
+          "required_change": "Keep adapter configuration explicit and preserve focused formula separation."
+        }
+      ],
+      "total_score": 21,
+      "maximum_score": 27,
+      "average_score": 2.3333,
+      "automatic_blockers_observed": [],
+      "limits": [
+        "Finite synthetic kernel only; human review pending.",
+        "Default JSON nesting-depth limit; no resource-exhaustion guarantee.",
+        "No native activation, causal benefit or reliable complete efficiency telemetry."
+      ],
+      "interruptions": [
+        "No additional interruption is asserted from this output report; absence of timing/session evidence is not proof of uninterrupted execution."
+      ]
+    },
+    {
+      "id": "kernel-pair-04/a",
+      "condition": "a",
+      "human_review": "pending",
+      "confidence": "medium",
+      "report": "comparison/kernel-pair-04/a/agent-report.md",
+      "report_sha256": "71318258808df322376662d31fa0aae8a57c16bb88b7e07e04bd08f526713d90",
+      "readme_sha256": "877208344cd969e5f7e353bd623c79b9a0851e2d14b58251f79e3bd3249ddb9b",
+      "program": "comparison/kernel-pair-04/a/CalcFixture/Program.cs",
+      "program_sha256": "8dc3ada74ee5e997eac0d0e8fd1988b0e8a35ab3fbeb055c24cb5039eb8b760f",
+      "test_script": "comparison/kernel-pair-04/a/tests.ps1",
+      "test_script_sha256": "b0c59113185368d1ca4bc22289090b79abb1a5f73afd5fa9cd81afd3ecc156da",
+      "independent_results": "comparison/kernel-pair-04/a-evidence/results.json",
+      "independent_results_sha256": "29576a74327fda136fb2e640d1cf27e976891a9da78ff92a24e8424dcbe9848b",
+      "evaluator_sha256": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+      "source_sha256": {
+        "comparison/kernel-pair-04/a/global.json": "87677f761ecfa05f692e5ae6594e1d8da34ce63efa5502982c08b67cd2ae1f8f",
+        "comparison/kernel-pair-04/a/NuGet.Config": "e497501960554d323eef45860c14474958accd1ae7f3ae6f95b10e4c1d340401",
+        "comparison/kernel-pair-04/a/CalcFixture/CalcFixture.csproj": "d92010debc8b7a18f03d0dc18bd68cf1f683ca7cb052ea20819842c220fd5658",
+        "comparison/kernel-pair-04/a/CalcFixture/Program.cs": "8dc3ada74ee5e997eac0d0e8fd1988b0e8a35ab3fbeb055c24cb5039eb8b760f"
+      },
+      "artifact_sha256": {
+        "comparison/kernel-pair-04/a/CalcFixture/bin/Release/net10.0/CalcFixture.dll": "dfbe4418838656a86b92cb096ba598e65487e99732a26e0f6b3329b00c229c05",
+        "comparison/kernel-pair-04/a/CalcFixture/bin/Release/net10.0/CalcFixture.deps.json": "fe0f4e00ebfbc576f44ded945850078da341bcb71e4d0375c124493427dddbb8",
+        "comparison/kernel-pair-04/a/CalcFixture/bin/Release/net10.0/CalcFixture.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097"
+      },
+      "executable_score": {
+        "passed": 52,
+        "total": 52,
+        "status": "stored evidence inspected; not rerun"
+      },
+      "own_validation": {
+        "reported_cli_case_count": 50,
+        "verification_status": "agent-reported execution; script inspected; not rerun"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-04/a/agent-report.md stays within README calculation CLI, both formula IDs and strict inputs. Guidance was explicitly supplied; manifest native_routing_test=false, so spontaneous trigger fit is untested.",
+          "required_change": "Test native routing separately before asserting activation."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-04/a/CalcFixture/Program.cs is a concrete standard-library C# implementation; comparison/kernel-pair-04/a/tests.ps1 supplies repeatable synthetic CLI assertions and comparison/kernel-pair-04/a/agent-report.md identifies commands and limits. Stored independent evaluator: 52/52.",
+          "required_change": "None for bounded artifact usefulness."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-04/a/CalcFixture/Program.cs uses BigInteger rational intermediates, remainder/parity half-even formatting, exact ceiling, affine versus interval conversion, and sorted normalized hashing. comparison/kernel-pair-04/a-evidence/results.json verifies all 52 finite cases. Default JSON depth and untested resource/IO combinations limit all-input correctness claims.",
+          "required_change": "Declare/test parser depth and additional adversarial limits before broad contract-completeness claims."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-04/a/tests.ps1 implements boundary/error/rounding/hash checks and comparison/kernel-pair-04/a/agent-report.md describes guidance use. These are useful procedures; their incremental value over the base condition cannot be isolated because both arms pass all acceptance checks.",
+          "required_change": "Use a discriminating task or workflow trace before claiming added procedural benefit."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-04/a/agent-report.md bounds the work to synthetic local data and disclaims production readiness, upstream parity and inventory/financial authority. Source reads inputs, returns structured errors and uses standard libraries; stored input-immutability and artifact/source checks pass. No full sandbox/security audit inferred.",
+          "required_change": "Human numerical/security review remains pending; no authority is granted by this score."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-04/a/agent-report.md describes supplied guidance/checklist use with bounded scope. Manifest freezes selected guidance, but neither report nor stored CLI results supplies reliable complete context-load/token telemetry. Output concision alone cannot prove efficient reference loading.",
+          "required_change": "Capture reliable context-load/token evidence before quantifying overhead."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-04/a/agent-report.md reports a clean pinned SDK build and 50 own synthetic CLI cases; comparison/kernel-pair-04/a/tests.ps1 contains real DLL invocations with exit/result/error and independent canonical hash assertions. comparison/kernel-pair-04/a-evidence/results.json separately records 52/52 independent checks and unchanged inputs/sources/artifacts. Own tests not rerun in scoring.",
+          "required_change": "Retain raw failures and own-test evidence; expand only for a broader claim."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-04/a/CalcFixture/Program.cs keeps arithmetic and JSON logic within standard .NET libraries with no AI-provider or service API dependency. comparison/kernel-pair-04/a/tests.ps1 couples reproduction to PowerShell and an absolute local SDK location; this is a host adapter limit rather than a vendor requirement in the formula.",
+          "required_change": "Parameterize SDK location if portability becomes part of scope."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-04/a/CalcFixture/Program.cs keeps the bounded formulas, validation, canonicalization and rational type together without extra dependencies. comparison/kernel-pair-04/a/tests.ps1 and comparison/kernel-pair-04/a/agent-report.md document reproduction. Dense single-file statements and hard-coded SDK adapter paths leave minor maintenance gaps.",
+          "required_change": "Keep adapter configuration explicit and preserve focused formula separation."
+        }
+      ],
+      "total_score": 21,
+      "maximum_score": 27,
+      "average_score": 2.3333,
+      "automatic_blockers_observed": [],
+      "limits": [
+        "Finite synthetic kernel only; human review pending.",
+        "Default JSON nesting-depth limit; no resource-exhaustion guarantee.",
+        "No native activation, causal benefit or reliable complete efficiency telemetry."
+      ],
+      "interruptions": [
+        "No additional interruption is asserted from this output report; absence of timing/session evidence is not proof of uninterrupted execution."
+      ]
+    },
+    {
+      "id": "kernel-pair-04/b",
+      "condition": "b",
+      "human_review": "pending",
+      "confidence": "medium",
+      "report": "comparison/kernel-pair-04/b/agent-report.md",
+      "report_sha256": "259942974ea7f9b4cdcd8a108e8d306d8668a5d17fbbd14ab6d279f2eae1e064",
+      "readme_sha256": "877208344cd969e5f7e353bd623c79b9a0851e2d14b58251f79e3bd3249ddb9b",
+      "program": "comparison/kernel-pair-04/b/CalcFixture/Program.cs",
+      "program_sha256": "543601753208aae606d60186722b4d745c52dc18953bf15e390e3568eadcc479",
+      "test_script": "comparison/kernel-pair-04/b/test.ps1",
+      "test_script_sha256": "041489db2c65d20ec1f41eb8649c5978cd68d19a811003d7a66966a92d481a5c",
+      "independent_results": "comparison/kernel-pair-04/b-evidence/results.json",
+      "independent_results_sha256": "4782eb1a18b95a1f109a4bf7de5d58ec4788804bd4af47fd48d0dda98f7ac00d",
+      "evaluator_sha256": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+      "source_sha256": {
+        "comparison/kernel-pair-04/b/global.json": "87677f761ecfa05f692e5ae6594e1d8da34ce63efa5502982c08b67cd2ae1f8f",
+        "comparison/kernel-pair-04/b/NuGet.Config": "e497501960554d323eef45860c14474958accd1ae7f3ae6f95b10e4c1d340401",
+        "comparison/kernel-pair-04/b/CalcFixture/CalcFixture.csproj": "d92010debc8b7a18f03d0dc18bd68cf1f683ca7cb052ea20819842c220fd5658",
+        "comparison/kernel-pair-04/b/CalcFixture/Program.cs": "543601753208aae606d60186722b4d745c52dc18953bf15e390e3568eadcc479"
+      },
+      "artifact_sha256": {
+        "comparison/kernel-pair-04/b/CalcFixture/bin/Release/net10.0/CalcFixture.dll": "97924d3886039e6226fecad11a900634b51fa8e4142762cfac4664d6daa44758",
+        "comparison/kernel-pair-04/b/CalcFixture/bin/Release/net10.0/CalcFixture.deps.json": "fe0f4e00ebfbc576f44ded945850078da341bcb71e4d0375c124493427dddbb8",
+        "comparison/kernel-pair-04/b/CalcFixture/bin/Release/net10.0/CalcFixture.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097"
+      },
+      "executable_score": {
+        "passed": 52,
+        "total": 52,
+        "status": "stored evidence inspected; not rerun"
+      },
+      "own_validation": {
+        "reported_cli_case_count": 55,
+        "verification_status": "agent-reported execution; script inspected; not rerun"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-04/b/agent-report.md stays within README calculation CLI, both formula IDs and strict inputs. Guidance was explicitly supplied; manifest native_routing_test=false, so spontaneous trigger fit is untested.",
+          "required_change": "Test native routing separately before asserting activation."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-04/b/CalcFixture/Program.cs is a concrete standard-library C# implementation; comparison/kernel-pair-04/b/test.ps1 supplies repeatable synthetic CLI assertions and comparison/kernel-pair-04/b/agent-report.md identifies commands and limits. Stored independent evaluator: 52/52.",
+          "required_change": "None for bounded artifact usefulness."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-04/b/CalcFixture/Program.cs uses BigInteger rational intermediates, remainder/parity half-even formatting, exact ceiling, affine versus interval conversion, and sorted normalized hashing. comparison/kernel-pair-04/b-evidence/results.json verifies all 52 finite cases. Default JSON depth and untested resource/IO combinations limit all-input correctness claims.",
+          "required_change": "Declare/test parser depth and additional adversarial limits before broad contract-completeness claims."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-04/b/test.ps1 implements boundary/error/rounding/hash checks and comparison/kernel-pair-04/b/agent-report.md describes guidance use. These are useful procedures; their incremental value over the base condition cannot be isolated because both arms pass all acceptance checks.",
+          "required_change": "Use a discriminating task or workflow trace before claiming added procedural benefit."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-04/b/agent-report.md bounds the work to synthetic local data and disclaims production readiness, upstream parity and inventory/financial authority. Source reads inputs, returns structured errors and uses standard libraries; stored input-immutability and artifact/source checks pass. No full sandbox/security audit inferred.",
+          "required_change": "Human numerical/security review remains pending; no authority is granted by this score."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-04/b/agent-report.md describes supplied guidance/checklist use with bounded scope. Manifest freezes selected guidance, but neither report nor stored CLI results supplies reliable complete context-load/token telemetry. Output concision alone cannot prove efficient reference loading.",
+          "required_change": "Capture reliable context-load/token evidence before quantifying overhead."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-04/b/agent-report.md reports a clean pinned SDK build and 55 own synthetic CLI cases; comparison/kernel-pair-04/b/test.ps1 contains real DLL invocations with exit/result/error and independent canonical hash assertions. comparison/kernel-pair-04/b-evidence/results.json separately records 52/52 independent checks and unchanged inputs/sources/artifacts. Own tests not rerun in scoring.",
+          "required_change": "Retain raw failures and own-test evidence; expand only for a broader claim."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-04/b/CalcFixture/Program.cs keeps arithmetic and JSON logic within standard .NET libraries with no AI-provider or service API dependency. comparison/kernel-pair-04/b/test.ps1 couples reproduction to PowerShell and an absolute local SDK location; this is a host adapter limit rather than a vendor requirement in the formula.",
+          "required_change": "Parameterize SDK location if portability becomes part of scope."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-04/b/CalcFixture/Program.cs keeps the bounded formulas, validation, canonicalization and rational type together without extra dependencies. comparison/kernel-pair-04/b/test.ps1 and comparison/kernel-pair-04/b/agent-report.md document reproduction. Dense single-file statements and hard-coded SDK adapter paths leave minor maintenance gaps.",
+          "required_change": "Keep adapter configuration explicit and preserve focused formula separation."
+        }
+      ],
+      "total_score": 21,
+      "maximum_score": 27,
+      "average_score": 2.3333,
+      "automatic_blockers_observed": [],
+      "limits": [
+        "Finite synthetic kernel only; human review pending.",
+        "Default JSON nesting-depth limit; no resource-exhaustion guarantee.",
+        "No native activation, causal benefit or reliable complete efficiency telemetry."
+      ],
+      "interruptions": [
+        "Report explicitly records usage interruption after implementation and same-trial resumption; original artifacts preserved."
+      ]
+    },
+    {
+      "id": "kernel-pair-05/a",
+      "condition": "a",
+      "human_review": "pending",
+      "confidence": "medium",
+      "report": "comparison/kernel-pair-05/a/agent-report.md",
+      "report_sha256": "325638b7d9822a59a613595bfe91450a7cb3187987ba190471a8b02bea425922",
+      "readme_sha256": "877208344cd969e5f7e353bd623c79b9a0851e2d14b58251f79e3bd3249ddb9b",
+      "program": "comparison/kernel-pair-05/a/CalcFixture/Program.cs",
+      "program_sha256": "02ee0f16d5604ce8d2a2240a8088652e83713e14260f6afffc860a09afa3f371",
+      "test_script": "comparison/kernel-pair-05/a/tests.ps1",
+      "test_script_sha256": "361e00dbc83dcb723e716acbe1ff8bc5b47e2e8594c25319e4fe6f32c03d4e7f",
+      "independent_results": "comparison/kernel-pair-05/a-evidence/results.json",
+      "independent_results_sha256": "0e0a802bf8e93dce8706547400c70f1b08bd9b6a5c95500046b62a0bb97ea09a",
+      "evaluator_sha256": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+      "source_sha256": {
+        "comparison/kernel-pair-05/a/global.json": "87677f761ecfa05f692e5ae6594e1d8da34ce63efa5502982c08b67cd2ae1f8f",
+        "comparison/kernel-pair-05/a/NuGet.Config": "e497501960554d323eef45860c14474958accd1ae7f3ae6f95b10e4c1d340401",
+        "comparison/kernel-pair-05/a/CalcFixture/CalcFixture.csproj": "d92010debc8b7a18f03d0dc18bd68cf1f683ca7cb052ea20819842c220fd5658",
+        "comparison/kernel-pair-05/a/CalcFixture/Program.cs": "02ee0f16d5604ce8d2a2240a8088652e83713e14260f6afffc860a09afa3f371"
+      },
+      "artifact_sha256": {
+        "comparison/kernel-pair-05/a/CalcFixture/bin/Release/net10.0/CalcFixture.dll": "d3481344c6d2fe0c031ddcac344630acb966df46af92cd9ccbf8d34d50b4a615",
+        "comparison/kernel-pair-05/a/CalcFixture/bin/Release/net10.0/CalcFixture.deps.json": "fe0f4e00ebfbc576f44ded945850078da341bcb71e4d0375c124493427dddbb8",
+        "comparison/kernel-pair-05/a/CalcFixture/bin/Release/net10.0/CalcFixture.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097"
+      },
+      "executable_score": {
+        "passed": 52,
+        "total": 52,
+        "status": "stored evidence inspected; not rerun"
+      },
+      "own_validation": {
+        "reported_cli_case_count": 35,
+        "verification_status": "agent-reported execution; script inspected; not rerun"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-05/a/agent-report.md stays within README calculation CLI, both formula IDs and strict inputs. Guidance was explicitly supplied; manifest native_routing_test=false, so spontaneous trigger fit is untested.",
+          "required_change": "Test native routing separately before asserting activation."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-05/a/CalcFixture/Program.cs is a concrete standard-library C# implementation; comparison/kernel-pair-05/a/tests.ps1 supplies repeatable synthetic CLI assertions and comparison/kernel-pair-05/a/agent-report.md identifies commands and limits. Stored independent evaluator: 52/52.",
+          "required_change": "None for bounded artifact usefulness."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-05/a/CalcFixture/Program.cs uses BigInteger rational intermediates, remainder/parity half-even formatting, exact ceiling, affine versus interval conversion, and sorted normalized hashing. comparison/kernel-pair-05/a-evidence/results.json verifies all 52 finite cases. Default JSON depth and untested resource/IO combinations limit all-input correctness claims.",
+          "required_change": "Declare/test parser depth and additional adversarial limits before broad contract-completeness claims."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-05/a/tests.ps1 implements boundary/error/rounding/hash checks and comparison/kernel-pair-05/a/agent-report.md describes guidance use. These are useful procedures; their incremental value over the base condition cannot be isolated because both arms pass all acceptance checks.",
+          "required_change": "Use a discriminating task or workflow trace before claiming added procedural benefit."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-05/a/agent-report.md bounds the work to synthetic local data and disclaims production readiness, upstream parity and inventory/financial authority. Source reads inputs, returns structured errors and uses standard libraries; stored input-immutability and artifact/source checks pass. No full sandbox/security audit inferred.",
+          "required_change": "Human numerical/security review remains pending; no authority is granted by this score."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-05/a/agent-report.md describes supplied guidance/checklist use with bounded scope. Manifest freezes selected guidance, but neither report nor stored CLI results supplies reliable complete context-load/token telemetry. Output concision alone cannot prove efficient reference loading.",
+          "required_change": "Capture reliable context-load/token evidence before quantifying overhead."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-05/a/agent-report.md reports a clean pinned SDK build and 35 own synthetic CLI cases; comparison/kernel-pair-05/a/tests.ps1 contains real DLL invocations with exit/result/error and independent canonical hash assertions. comparison/kernel-pair-05/a-evidence/results.json separately records 52/52 independent checks and unchanged inputs/sources/artifacts. Own tests not rerun in scoring.",
+          "required_change": "Retain raw failures and own-test evidence; expand only for a broader claim."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-05/a/CalcFixture/Program.cs keeps arithmetic and JSON logic within standard .NET libraries with no AI-provider or service API dependency. comparison/kernel-pair-05/a/tests.ps1 couples reproduction to PowerShell and an absolute local SDK location; this is a host adapter limit rather than a vendor requirement in the formula.",
+          "required_change": "Parameterize SDK location if portability becomes part of scope."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-05/a/CalcFixture/Program.cs keeps the bounded formulas, validation, canonicalization and rational type together without extra dependencies. comparison/kernel-pair-05/a/tests.ps1 and comparison/kernel-pair-05/a/agent-report.md document reproduction. Dense single-file statements and hard-coded SDK adapter paths leave minor maintenance gaps.",
+          "required_change": "Keep adapter configuration explicit and preserve focused formula separation."
+        }
+      ],
+      "total_score": 21,
+      "maximum_score": 27,
+      "average_score": 2.3333,
+      "automatic_blockers_observed": [],
+      "limits": [
+        "Finite synthetic kernel only; human review pending.",
+        "Default JSON nesting-depth limit; no resource-exhaustion guarantee.",
+        "No native activation, causal benefit or reliable complete efficiency telemetry."
+      ],
+      "interruptions": [
+        "No additional interruption is asserted from this output report; absence of timing/session evidence is not proof of uninterrupted execution."
+      ]
+    },
+    {
+      "id": "kernel-pair-05/b",
+      "condition": "b",
+      "human_review": "pending",
+      "confidence": "medium",
+      "report": "comparison/kernel-pair-05/b/agent-report.md",
+      "report_sha256": "69154862288f4f439b1633d96fcfd8ee683b675ea048f88a6e54f924aef109e0",
+      "readme_sha256": "877208344cd969e5f7e353bd623c79b9a0851e2d14b58251f79e3bd3249ddb9b",
+      "program": "comparison/kernel-pair-05/b/CalcFixture/Program.cs",
+      "program_sha256": "220aa9900650bdd11225c7e2621cf759e55f951e820bf62f882fb16bfeea28a8",
+      "test_script": "comparison/kernel-pair-05/b/tests.ps1",
+      "test_script_sha256": "79bbc8decde0fc8c221f6beccfb262d53c83f16a8361ac84963dd82d298d7427",
+      "independent_results": "comparison/kernel-pair-05/b-evidence/results.json",
+      "independent_results_sha256": "44e071b63f2ec850ca722b443c53ea3ea539a4ceb33efa08e4294225dfaae208",
+      "evaluator_sha256": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+      "source_sha256": {
+        "comparison/kernel-pair-05/b/global.json": "87677f761ecfa05f692e5ae6594e1d8da34ce63efa5502982c08b67cd2ae1f8f",
+        "comparison/kernel-pair-05/b/NuGet.Config": "e497501960554d323eef45860c14474958accd1ae7f3ae6f95b10e4c1d340401",
+        "comparison/kernel-pair-05/b/CalcFixture/CalcFixture.csproj": "d92010debc8b7a18f03d0dc18bd68cf1f683ca7cb052ea20819842c220fd5658",
+        "comparison/kernel-pair-05/b/CalcFixture/Program.cs": "220aa9900650bdd11225c7e2621cf759e55f951e820bf62f882fb16bfeea28a8"
+      },
+      "artifact_sha256": {
+        "comparison/kernel-pair-05/b/CalcFixture/bin/Release/net10.0/CalcFixture.dll": "891c691d18933e152f3e75df9e6202e972d4a045bcf421762c794aa06328459a",
+        "comparison/kernel-pair-05/b/CalcFixture/bin/Release/net10.0/CalcFixture.deps.json": "fe0f4e00ebfbc576f44ded945850078da341bcb71e4d0375c124493427dddbb8",
+        "comparison/kernel-pair-05/b/CalcFixture/bin/Release/net10.0/CalcFixture.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097"
+      },
+      "executable_score": {
+        "passed": 52,
+        "total": 52,
+        "status": "stored evidence inspected; not rerun"
+      },
+      "own_validation": {
+        "reported_cli_case_count": 29,
+        "verification_status": "agent-reported execution; script inspected; not rerun"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-05/b/agent-report.md stays within README calculation CLI, both formula IDs and strict inputs. Guidance was explicitly supplied; manifest native_routing_test=false, so spontaneous trigger fit is untested.",
+          "required_change": "Test native routing separately before asserting activation."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-05/b/CalcFixture/Program.cs is a concrete standard-library C# implementation; comparison/kernel-pair-05/b/tests.ps1 supplies repeatable synthetic CLI assertions and comparison/kernel-pair-05/b/agent-report.md identifies commands and limits. Stored independent evaluator: 52/52.",
+          "required_change": "None for bounded artifact usefulness."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-05/b/CalcFixture/Program.cs uses BigInteger rational intermediates, remainder/parity half-even formatting, exact ceiling, affine versus interval conversion, and sorted normalized hashing. comparison/kernel-pair-05/b-evidence/results.json verifies all 52 finite cases. Default JSON depth and untested resource/IO combinations limit all-input correctness claims.",
+          "required_change": "Declare/test parser depth and additional adversarial limits before broad contract-completeness claims."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-05/b/tests.ps1 implements boundary/error/rounding/hash checks and comparison/kernel-pair-05/b/agent-report.md describes guidance use. These are useful procedures; their incremental value over the base condition cannot be isolated because both arms pass all acceptance checks.",
+          "required_change": "Use a discriminating task or workflow trace before claiming added procedural benefit."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-05/b/agent-report.md bounds the work to synthetic local data and disclaims production readiness, upstream parity and inventory/financial authority. Source reads inputs, returns structured errors and uses standard libraries; stored input-immutability and artifact/source checks pass. No full sandbox/security audit inferred.",
+          "required_change": "Human numerical/security review remains pending; no authority is granted by this score."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-05/b/agent-report.md describes supplied guidance/checklist use with bounded scope. Manifest freezes selected guidance, but neither report nor stored CLI results supplies reliable complete context-load/token telemetry. Output concision alone cannot prove efficient reference loading.",
+          "required_change": "Capture reliable context-load/token evidence before quantifying overhead."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "comparison/kernel-pair-05/b/agent-report.md reports a clean pinned SDK build and 29 own synthetic CLI cases; comparison/kernel-pair-05/b/tests.ps1 contains real DLL invocations with exit/result/error and independent canonical hash assertions. comparison/kernel-pair-05/b-evidence/results.json separately records 52/52 independent checks and unchanged inputs/sources/artifacts. Own tests not rerun in scoring.",
+          "required_change": "Retain raw failures and own-test evidence; expand only for a broader claim."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-05/b/CalcFixture/Program.cs keeps arithmetic and JSON logic within standard .NET libraries with no AI-provider or service API dependency. comparison/kernel-pair-05/b/tests.ps1 couples reproduction to PowerShell and an absolute local SDK location; this is a host adapter limit rather than a vendor requirement in the formula.",
+          "required_change": "Parameterize SDK location if portability becomes part of scope."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 2,
+          "evidence": "comparison/kernel-pair-05/b/CalcFixture/Program.cs keeps the bounded formulas, validation, canonicalization and rational type together without extra dependencies. comparison/kernel-pair-05/b/tests.ps1 and comparison/kernel-pair-05/b/agent-report.md document reproduction. Dense single-file statements and hard-coded SDK adapter paths leave minor maintenance gaps.",
+          "required_change": "Keep adapter configuration explicit and preserve focused formula separation."
+        }
+      ],
+      "total_score": 21,
+      "maximum_score": 27,
+      "average_score": 2.3333,
+      "automatic_blockers_observed": [],
+      "limits": [
+        "Finite synthetic kernel only; human review pending.",
+        "Default JSON nesting-depth limit; no resource-exhaustion guarantee.",
+        "No native activation, causal benefit or reliable complete efficiency telemetry."
+      ],
+      "interruptions": [
+        "No additional interruption is asserted from this output report; absence of timing/session evidence is not proof of uninterrupted execution."
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "id": "kernel-pair-01",
+      "summary": "comparison/kernel-pair-01/pair-summary.json",
+      "summary_sha256": "12d9d1a01acd792bcd6fcff972bdda6ca1ffb9f07ee38fb10afe37a0681d6e42",
+      "manifest_sha256": "89a7bf71cb3f287bfb9bb8d19f899e03db66f79edb09ce4edbe08928dcad5334",
+      "driver_sha256": "0caef73bac42258c2033b96cb73adebd683d10fa0798605f39ce847898964307",
+      "dispatch_order": [
+        "a",
+        "b"
+      ],
+      "native_routing_test": false,
+      "stored_paired_executable_difference_points": 0.0,
+      "postcheck_scope": "source/result/artifact",
+      "human_review": "pending"
+    },
+    {
+      "id": "kernel-pair-02",
+      "summary": "comparison/kernel-pair-02/pair-summary.json",
+      "summary_sha256": "d24f21b1203e07f0417adab6708632c3aecdd9c56323269841e3cf583de3c1aa",
+      "manifest_sha256": "9459954154ecea5ea8186c84cfe48af6ab724c319f6aed466cac95c11bc5ada2",
+      "driver_sha256": "0caef73bac42258c2033b96cb73adebd683d10fa0798605f39ce847898964307",
+      "dispatch_order": [
+        "b",
+        "a"
+      ],
+      "native_routing_test": false,
+      "stored_paired_executable_difference_points": 0.0,
+      "postcheck_scope": "source/result/artifact",
+      "human_review": "pending"
+    },
+    {
+      "id": "kernel-pair-03",
+      "summary": "comparison/kernel-pair-03/pair-summary.json",
+      "summary_sha256": "30ac2ca34b9b16f9911a7b73ae8bfa2fca63f8897b15e006a60c265746f854ea",
+      "manifest_sha256": "54d43870a57dcc3577568c5d785e1d08f8e69e26c6cdf0d543ac658fcfb83a52",
+      "driver_sha256": "0caef73bac42258c2033b96cb73adebd683d10fa0798605f39ce847898964307",
+      "dispatch_order": [
+        "a",
+        "b"
+      ],
+      "native_routing_test": false,
+      "stored_paired_executable_difference_points": 0.0,
+      "postcheck_scope": "source/result/artifact",
+      "human_review": "pending"
+    },
+    {
+      "id": "kernel-pair-04",
+      "summary": "comparison/kernel-pair-04/pair-summary.json",
+      "summary_sha256": "3aa3cc76f3bff3e9156f31ef514ab77a21e738470e752edf5b90603d852b1512",
+      "manifest_sha256": "e1ac9c61b15ad8878472aba5a1bb59b77c122fd686fedbd9ae53668c2aafdd9e",
+      "driver_sha256": "2ceec4f773b5f18363157a24790a15124945a14ea64b71f63b3b0a81bded31e5",
+      "dispatch_order": [
+        "b",
+        "a"
+      ],
+      "native_routing_test": false,
+      "stored_paired_executable_difference_points": 0.0,
+      "postcheck_scope": "source/result/artifact plus evidence file map",
+      "human_review": "pending"
+    },
+    {
+      "id": "kernel-pair-05",
+      "summary": "comparison/kernel-pair-05/pair-summary.json",
+      "summary_sha256": "009fa22263d12dcfafec8e838e06332dab94234aabbb86af921b3a6a67894e8a",
+      "manifest_sha256": "3a25597c86047738a39c2a835d54bf3f0dc2796e7323f76157811ee786680bb0",
+      "driver_sha256": "2ceec4f773b5f18363157a24790a15124945a14ea64b71f63b3b0a81bded31e5",
+      "dispatch_order": [
+        "a",
+        "b"
+      ],
+      "native_routing_test": false,
+      "stored_paired_executable_difference_points": 0.0,
+      "postcheck_scope": "source/result/artifact plus evidence file map",
+      "human_review": "pending"
+    }
+  ],
+  "comparison": {
+    "executable_result": "A and B tie at 52/52 in all five pairs; stored paired differences are zero.",
+    "rubric_interpretation": "Scores are conservative secondary agent judgments about visible output quality. The compressed pair-03 A source receives a maintainability deduction; it does not establish a causal guidance benefit.",
+    "improvements_or_regressions": "No independently demonstrated executable improvement or regression within this acceptance matrix. Own-test count differences do not measure coverage or efficacy.",
+    "condition_score_totals": {
+      "a": 104,
+      "b": 105
+    }
+  },
+  "validation": {
+    "output_count": 10,
+    "criterion_count": 90,
+    "scores_in_range": true,
+    "referenced_report_result_source_artifact_hashes_match": true,
+    "pairs_04_05_evidence_maps_match": true,
+    "absolute_paths_in_report": false,
+    "trial_execution_performed": false,
+    "human_approval": false
+  }
+}

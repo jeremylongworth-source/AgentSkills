@@ -5,6 +5,11 @@ is cut.
 
 ## Unreleased
 
+- Added an experimental `application-engineering` composition of existing skills,
+  paired .NET evaluation fixtures, EvidencePack/calculation/interop calibration
+  harnesses and integrity checks, and two routing scenarios.
+  Current scope: 167 skills, 36 skillsets and 127 routing scenarios. Model/host
+  effectiveness, larger engineering fixtures and human promotion review remain pending.
 - Added sourced Astra setup guidance, an instruction source review, and eight
   prompt regression cases. Live model effectiveness remains unmeasured.
 - Clarified authorized follow-through, material clarification questions,
@@ -16,7 +21,7 @@ is cut.
 - Codex installation now supports explicit project scope, opt-in MCP setup,
   and opt-in project routing; global `AGENTS.md` is never changed.
 - Added installer regression coverage for scope, preservation and preflight
-  failure. Current development inventory: 167 skills, 35 skillsets, and 125
+  failure. Current development inventory: 167 skills, 36 skillsets, and 127
   routing scenarios.
 
 - Added `local-video-assembly` for FFMPEG render manifests, local video

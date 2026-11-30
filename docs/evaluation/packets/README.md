@@ -28,3 +28,8 @@ packet ID in `../v0.2-validation-tracker.md`.
 | `DEVOPS-001` | `devops-cloud-release` | public-safe | ready |
 | `BACKEND-001` | `backend-api` | public-safe | ready |
 | `ASTRA-001` | shared instructions | synthetic-calibration | [prompt cases; live runs pending](ASTRA-001-instruction-behavior.md) |
+| `ASAPP-001` | experimental application-engineering | synthetic-calibration | [all 30 pairs recorded; secondary scoring/source evidence recorded; human review pending](ASAPP-001-dotnet-reuse.md) |
+| `ASAPP-002` | experimental application-engineering | synthetic-calibration | [EvidencePack exercised groups calibrated; links unexercised, overall acceptance false](ASAPP-002-evidencepack-engineering.md) |
+| `ASAPP-003` | experimental application-engineering | synthetic-calibration | [first controlled kernel pair tied 52/52; four pairs and human review pending](ASAPP-003-calculation-kernel.md) |
+| `ASAPP-004` | experimental application-engineering | synthetic-calibration | [interop reference calibrated; four defects rejected; controlled trials pending](ASAPP-004-dotnet-python-interop.md) |
+| `ASAPP-005` | experimental application-engineering | synthetic-follow-up | [accepted-format composition experiment; trials pending](ASAPP-005-accepted-format-followup.md) |

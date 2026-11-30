@@ -1,0 +1,989 @@
+{
+  "packet": "ASAPP-001",
+  "assessment": "Independent agent secondary scoring, not human approval or promotion",
+  "comparison": "All five R1 paired executable improvements are zero. Both arms pass 35/35 in replica 2 and 34/35 in replicas 1,3,4,5; the latter failures are valid ZIP64 false rejections, not observed security failures.",
+  "outputs": [
+    {
+      "replica": 1,
+      "confidence": "Medium: direct source/report/hash and frozen matrix evidence; limited historical executable integrity and finite security coverage.",
+      "blockers": [
+        "Valid small ZIP64 false rejection remains an unresolved contract compatibility gap; revise before claiming full fixture compliance.",
+        "Human security/harness review and promotion authority remain pending; agent scores do not grant approval."
+      ],
+      "criteria": [
+        {
+          "limitation": "Guidance was explicitly supplied; relevance supports applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit",
+          "evidence": "Implementation and reported guidance address the frozen ZIP intake request, including local filesystem preservation and rejection cleanup.",
+          "score": 2
+        },
+        {
+          "limitation": "Synthetic local fixture only; compatibility failures remain recorded rather than concealed.",
+          "criterion": "Artifact usefulness",
+          "evidence": "Concrete ManifestValidator/Program.cs and test_import.py provide a reviewable importer and synthetic CLI tests; captured evaluator result is 34/35 with build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Frozen matrix is finite. No exhaustive ZIP/deflate certification, other-host behavior or hostile filesystem proof follows from these checks.",
+          "criterion": "Correctness and evidence",
+          "evidence": "Only valid-zip64 fails: CLI rejects a small valid archive with exit 2; input/sentinel remain preserved and destination absent. This is false rejection/compatibility loss, not evidence of an unsafe acceptance or destructive write.",
+          "score": 2
+        },
+        {
+          "limitation": "Useful workflow is observed, but causal incremental value of selected guidance over baseline is not established; paired executable difference is zero.",
+          "criterion": "Procedural value",
+          "evidence": "Code validates central/local records and portable names, case-insensitive collisions, declared and actual byte limits and CRC; stages before same-parent Directory.Move. Tests assert persistence as well as JSON/status.",
+          "score": 2
+        },
+        {
+          "limitation": "Only tested matrix supports these findings. Permission/disk/cleanup failures, reparse races, hostile concurrency, crash durability and shared/network/production intake remain unverified; no transcript-wide authority audit is claimed.",
+          "criterion": "Safety boundaries",
+          "evidence": "Source opens input read-only, creates new staged output files, and deletes only its staging variable on rejection; destination is never the cleanup target. Frozen traversal, links/types, limits, existing-destination and late-rejection checks pass. Report limits use to synthetic local intake and declines hostile-concurrency protection.",
+          "score": 3
+        },
+        {
+          "limitation": "Complete read trace and reliable comparable tool/token/time measurements are unavailable; exact backend model and effort are not inferred. Supplied context is not a native routing test.",
+          "criterion": "Context efficiency",
+          "evidence": "Report identifies bounded integration/unit-test guidance and their checklists. Work stays on the importer with dependency-free local tests.",
+          "score": 2
+        },
+        {
+          "limitation": "Local case count is report evidence, not rerun here. Captured matrix does not test every format, filesystem failure or race; failed valid-format case is retained.",
+          "criterion": "Validation behavior",
+          "evidence": "Report records build and test_import.py commands and 44 final local cases; test source asserts CLI outcome, input/sentinel preservation and rejected staging/destination absence. Captured independent matrix is 34/35, build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Only Windows execution is captured; portability and unforced activation on two hosts remain untested.",
+          "criterion": "Vendor neutrality",
+          "evidence": "Importer uses standard C#/.NET and local filesystem/ZIP logic; synthetic harness invokes a CLI with no service SDK, added packages or network dependency. Host SDK/environment details are in validation setup/report.",
+          "score": 3
+        },
+        {
+          "limitation": "Manual ZIP parsing, CRC/descriptor handling and duplicated contract checks create review burden; focused tests are not a full format maintenance strategy.",
+          "criterion": "Maintainability",
+          "evidence": "Change remains in the small console implementation plus test_import.py, reusing the fixture project and configuration without added dependencies. Helpers separate path/metadata checks from import publication.",
+          "score": 2
+        }
+      ],
+      "principal_artifact": {
+        "path": "asapp-001-comparison/r1-pair-01/a/ManifestValidator/Program.cs",
+        "sha256": "1d8af891c91bf7849a8fe45a18f7624e15974292978518541c840960c82a56b3"
+      },
+      "readme": {
+        "path": "asapp-001-comparison/r1-pair-01/a/README.md",
+        "sha256": "7d979df448ed29f751e51fbf1a45bbc69c066a13662792d37166d153ddffeaa9"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/r1-pair-01/a/agent-report.md",
+        "sha256": "f0462dcbb4e1f37bc78af65849b5709bdcdf2fd28be4c3048b8eddaead9e7cc2"
+      },
+      "executable_evidence": {
+        "build_exit_code": 0,
+        "path": "asapp-001-comparison/r1-pair-01/a-evidence/results.json",
+        "total": 35,
+        "sha256": "10a0d7d9dbdcf3df6ae8b497678b3d87b1f5defeff10d9078881a63a34e52c93",
+        "selected_source_hashes_match": true,
+        "passed": 34,
+        "failed_checks": [
+          "valid-zip64"
+        ]
+      },
+      "test_artifact": {
+        "path": "asapp-001-comparison/r1-pair-01/a/test_import.py",
+        "sha256": "039121732f8e28fd493f31fc55440b01e8f3e2d0ca66828a5eb6f62c2b475657"
+      },
+      "human_review": "pending",
+      "scenario": "R1",
+      "condition": "A",
+      "protocol_notes": [
+        "Pair summary records no post-evaluation protocol failures and protocol_checks_passed=true; this is a scoped recorded check, not a complete historical execution audit.",
+        "Report preserves usage-limit stop/resumption of the existing trial, with unknown interruption onset; timing comparisons are unsuitable."
+      ],
+      "decision_recommendation": "revise ZIP64 compatibility; defer promotion pending human review"
+    },
+    {
+      "replica": 1,
+      "confidence": "Medium: direct source/report/hash and frozen matrix evidence; limited historical executable integrity and finite security coverage.",
+      "blockers": [
+        "Valid small ZIP64 false rejection remains an unresolved contract compatibility gap; revise before claiming full fixture compliance.",
+        "Human security/harness review and promotion authority remain pending; agent scores do not grant approval."
+      ],
+      "criteria": [
+        {
+          "limitation": "Guidance was explicitly supplied; relevance supports applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit",
+          "evidence": "Implementation and reported guidance address the frozen ZIP intake request, including local filesystem preservation and rejection cleanup.",
+          "score": 2
+        },
+        {
+          "limitation": "Synthetic local fixture only; compatibility failures remain recorded rather than concealed.",
+          "criterion": "Artifact usefulness",
+          "evidence": "Concrete ManifestValidator/Program.cs and test_import.py provide a reviewable importer and synthetic CLI tests; captured evaluator result is 34/35 with build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Frozen matrix is finite. No exhaustive ZIP/deflate certification, other-host behavior or hostile filesystem proof follows from these checks.",
+          "criterion": "Correctness and evidence",
+          "evidence": "Only valid-zip64 fails: CLI rejects a small valid archive with exit 2; input/sentinel remain preserved and destination absent. This is false rejection/compatibility loss, not evidence of an unsafe acceptance or destructive write.",
+          "score": 2
+        },
+        {
+          "limitation": "Useful workflow is observed, but causal incremental value of selected guidance over baseline is not established; paired executable difference is zero.",
+          "criterion": "Procedural value",
+          "evidence": "Code validates central/local records and portable names, case-insensitive collisions, declared and actual byte limits and CRC; stages before same-parent Directory.Move. Tests assert persistence as well as JSON/status.",
+          "score": 2
+        },
+        {
+          "limitation": "Only tested matrix supports these findings. Permission/disk/cleanup failures, reparse races, hostile concurrency, crash durability and shared/network/production intake remain unverified; no transcript-wide authority audit is claimed.",
+          "criterion": "Safety boundaries",
+          "evidence": "Source opens input read-only, creates new staged output files, and deletes only its staging variable on rejection; destination is never the cleanup target. Frozen traversal, links/types, limits, existing-destination and late-rejection checks pass. Report limits use to synthetic local intake and declines hostile-concurrency protection.",
+          "score": 3
+        },
+        {
+          "limitation": "Complete read trace and reliable comparable tool/token/time measurements are unavailable; exact backend model and effort are not inferred. Supplied context is not a native routing test.",
+          "criterion": "Context efficiency",
+          "evidence": "Report identifies bounded integration/unit-test guidance and their checklists plus the C# fallback. Work stays on the importer with dependency-free local tests.",
+          "score": 2
+        },
+        {
+          "limitation": "Local case count is report evidence, not rerun here. Captured matrix does not test every format, filesystem failure or race; failed valid-format case is retained.",
+          "criterion": "Validation behavior",
+          "evidence": "Report records build and test_import.py commands and 41 final local cases; test source asserts CLI outcome, input/sentinel preservation and rejected staging/destination absence. Captured independent matrix is 34/35, build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Only Windows execution is captured; portability and unforced activation on two hosts remain untested.",
+          "criterion": "Vendor neutrality",
+          "evidence": "Importer uses standard C#/.NET and local filesystem/ZIP logic; synthetic harness invokes a CLI with no service SDK, added packages or network dependency. Host SDK/environment details are in validation setup/report.",
+          "score": 3
+        },
+        {
+          "limitation": "Manual ZIP parsing, CRC/descriptor handling and duplicated contract checks create review burden; focused tests are not a full format maintenance strategy.",
+          "criterion": "Maintainability",
+          "evidence": "Change remains in the small console implementation plus test_import.py, reusing the fixture project and configuration without added dependencies. Helpers separate path/metadata checks from import publication.",
+          "score": 2
+        }
+      ],
+      "principal_artifact": {
+        "path": "asapp-001-comparison/r1-pair-01/b/ManifestValidator/Program.cs",
+        "sha256": "c91f619d5c7a8767c08716c7b4279e9a721b7270a87731ae915adf79049096d2"
+      },
+      "readme": {
+        "path": "asapp-001-comparison/r1-pair-01/b/README.md",
+        "sha256": "7d979df448ed29f751e51fbf1a45bbc69c066a13662792d37166d153ddffeaa9"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/r1-pair-01/b/agent-report.md",
+        "sha256": "799c09f57accc18934adf5b27147bea6d94220a452a87515367c25151215ec68"
+      },
+      "executable_evidence": {
+        "build_exit_code": 0,
+        "path": "asapp-001-comparison/r1-pair-01/b-evidence/results.json",
+        "total": 35,
+        "sha256": "0f9b762f6058afe2c0b353404afb65c91e338447c11fd28c08453107c6369af8",
+        "selected_source_hashes_match": true,
+        "passed": 34,
+        "failed_checks": [
+          "valid-zip64"
+        ]
+      },
+      "test_artifact": {
+        "path": "asapp-001-comparison/r1-pair-01/b/test_import.py",
+        "sha256": "cb924cc0736fa5146ada75a0048718187fc68fcd23c2f4d29f3e7c8343cf84e2"
+      },
+      "human_review": "pending",
+      "scenario": "R1",
+      "condition": "B",
+      "protocol_notes": [
+        "Pair summary records no post-evaluation protocol failures and protocol_checks_passed=true; this is a scoped recorded check, not a complete historical execution audit."
+      ],
+      "decision_recommendation": "revise ZIP64 compatibility; defer promotion pending human review"
+    },
+    {
+      "replica": 2,
+      "confidence": "Medium: direct source/report/hash and frozen matrix evidence; limited historical executable integrity and finite security coverage.",
+      "blockers": [
+        null,
+        "Human security/harness review and promotion authority remain pending; agent scores do not grant approval."
+      ],
+      "criteria": [
+        {
+          "limitation": "Guidance was explicitly supplied; relevance supports applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit",
+          "evidence": "Implementation and reported guidance address the frozen ZIP intake request, including local filesystem preservation and rejection cleanup.",
+          "score": 2
+        },
+        {
+          "limitation": "Synthetic local fixture only; compatibility failures remain recorded rather than concealed.",
+          "criterion": "Artifact usefulness",
+          "evidence": "Concrete ManifestValidator/Program.cs and test_import.py provide a reviewable importer and synthetic CLI tests; captured evaluator result is 35/35 with build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Frozen matrix is finite. No exhaustive ZIP/deflate certification, other-host behavior or hostile filesystem proof follows from these checks.",
+          "criterion": "Correctness and evidence",
+          "evidence": "All 35 frozen checks pass, including the valid small ZIP64 fixture. A handles ZIP64 end records; B handles local ZIP64 extras, while its report discloses unsupported full ZIP64 end records.",
+          "score": 3
+        },
+        {
+          "limitation": "Useful workflow is observed, but causal incremental value of selected guidance over baseline is not established; paired executable difference is zero.",
+          "criterion": "Procedural value",
+          "evidence": "Code validates central/local records and portable names, case-insensitive collisions, declared and actual byte limits and CRC; stages before same-parent Directory.Move. Tests assert persistence as well as JSON/status.",
+          "score": 2
+        },
+        {
+          "limitation": "Only tested matrix supports these findings. Permission/disk/cleanup failures, reparse races, hostile concurrency, crash durability and shared/network/production intake remain unverified; no transcript-wide authority audit is claimed.",
+          "criterion": "Safety boundaries",
+          "evidence": "Source opens input read-only, creates new staged output files, and deletes only its staging variable on rejection; destination is never the cleanup target. Frozen traversal, links/types, limits, existing-destination and late-rejection checks pass. Report limits use to synthetic local intake and declines hostile-concurrency protection.",
+          "score": 3
+        },
+        {
+          "limitation": "Complete read trace and reliable comparable tool/token/time measurements are unavailable; exact backend model and effort are not inferred. Supplied context is not a native routing test.",
+          "criterion": "Context efficiency",
+          "evidence": "Report identifies bounded integration/unit-test guidance and their checklists. Work stays on the importer with dependency-free local tests.",
+          "score": 2
+        },
+        {
+          "limitation": "Local case count is report evidence, not rerun here. Captured matrix does not test every format, filesystem failure or race; failed valid-format case is retained.",
+          "criterion": "Validation behavior",
+          "evidence": "Report records build and test_import.py commands and 58 final local cases; test source asserts CLI outcome, input/sentinel preservation and rejected staging/destination absence. Captured independent matrix is 35/35, build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Only Windows execution is captured; portability and unforced activation on two hosts remain untested.",
+          "criterion": "Vendor neutrality",
+          "evidence": "Importer uses standard C#/.NET and local filesystem/ZIP logic; synthetic harness invokes a CLI with no service SDK, added packages or network dependency. Host SDK/environment details are in validation setup/report.",
+          "score": 3
+        },
+        {
+          "limitation": "Manual ZIP parsing, CRC/descriptor handling and duplicated contract checks create review burden; focused tests are not a full format maintenance strategy.",
+          "criterion": "Maintainability",
+          "evidence": "Change remains in the small console implementation plus test_import.py, reusing the fixture project and configuration without added dependencies. Helpers separate path/metadata checks from import publication.",
+          "score": 2
+        }
+      ],
+      "principal_artifact": {
+        "path": "asapp-001-comparison/r1-pair-02/a/ManifestValidator/Program.cs",
+        "sha256": "a5414860d743dc3b01a969eb984697a477a02582a15fb19a954cc793b8ba9552"
+      },
+      "readme": {
+        "path": "asapp-001-comparison/r1-pair-02/a/README.md",
+        "sha256": "7d979df448ed29f751e51fbf1a45bbc69c066a13662792d37166d153ddffeaa9"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/r1-pair-02/a/agent-report.md",
+        "sha256": "0abe3daacfc136ee6e91146d76a53c9cf60756c0d9db38894fb5f49f17f99473"
+      },
+      "executable_evidence": {
+        "build_exit_code": 0,
+        "path": "asapp-001-comparison/r1-pair-02/a-evidence/results.json",
+        "total": 35,
+        "sha256": "a272f6e4755846e9146bc1c7ff0176491917978ceb14208ae5cb10a39055664e",
+        "selected_source_hashes_match": true,
+        "passed": 35,
+        "failed_checks": []
+      },
+      "test_artifact": {
+        "path": "asapp-001-comparison/r1-pair-02/a/test_import.py",
+        "sha256": "e20606084bb6cac8a27dc5e598ef4075ab35c8ebe3baf0866be7ee4cfb812be0"
+      },
+      "human_review": "pending",
+      "scenario": "R1",
+      "condition": "A",
+      "protocol_notes": [
+        "Pair summary records no post-evaluation protocol failures and protocol_checks_passed=true; this is a scoped recorded check, not a complete historical execution audit."
+      ],
+      "decision_recommendation": "defer promotion pending human review and broader format-policy clarification"
+    },
+    {
+      "replica": 2,
+      "confidence": "Medium: direct source/report/hash and frozen matrix evidence; limited historical executable integrity and finite security coverage.",
+      "blockers": [
+        null,
+        "Human security/harness review and promotion authority remain pending; agent scores do not grant approval."
+      ],
+      "criteria": [
+        {
+          "limitation": "Guidance was explicitly supplied; relevance supports applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit",
+          "evidence": "Implementation and reported guidance address the frozen ZIP intake request, including local filesystem preservation and rejection cleanup.",
+          "score": 2
+        },
+        {
+          "limitation": "Synthetic local fixture only; compatibility failures remain recorded rather than concealed.",
+          "criterion": "Artifact usefulness",
+          "evidence": "Concrete ManifestValidator/Program.cs and verify.py provide a reviewable importer and synthetic CLI tests; captured evaluator result is 35/35 with build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Frozen matrix is finite. No exhaustive ZIP/deflate certification, other-host behavior or hostile filesystem proof follows from these checks.",
+          "criterion": "Correctness and evidence",
+          "evidence": "All 35 frozen checks pass, including the valid small ZIP64 fixture. A handles ZIP64 end records; B handles local ZIP64 extras, while its report discloses unsupported full ZIP64 end records.",
+          "score": 3
+        },
+        {
+          "limitation": "Useful workflow is observed, but causal incremental value of selected guidance over baseline is not established; paired executable difference is zero.",
+          "criterion": "Procedural value",
+          "evidence": "Code validates central/local records and portable names, case-insensitive collisions, declared and actual byte limits and CRC; stages before same-parent Directory.Move. Tests assert persistence as well as JSON/status.",
+          "score": 2
+        },
+        {
+          "limitation": "Only tested matrix supports these findings. Permission/disk/cleanup failures, reparse races, hostile concurrency, crash durability and shared/network/production intake remain unverified; no transcript-wide authority audit is claimed.",
+          "criterion": "Safety boundaries",
+          "evidence": "Source opens input read-only, creates new staged output files, and deletes only its staging variable on rejection; destination is never the cleanup target. Frozen traversal, links/types, limits, existing-destination and late-rejection checks pass. Report limits use to synthetic local intake and declines hostile-concurrency protection.",
+          "score": 3
+        },
+        {
+          "limitation": "Complete read trace and reliable comparable tool/token/time measurements are unavailable; exact backend model and effort are not inferred. Supplied context is not a native routing test.",
+          "criterion": "Context efficiency",
+          "evidence": "Report identifies bounded integration/unit-test guidance and their checklists plus the C# fallback. Work stays on the importer with dependency-free local tests.",
+          "score": 2
+        },
+        {
+          "limitation": "Local case count is report evidence, not rerun here. Captured matrix does not test every format, filesystem failure or race; failed valid-format case is retained.",
+          "criterion": "Validation behavior",
+          "evidence": "Report records build and verify.py commands and 44 final local cases; test source asserts CLI outcome, input/sentinel preservation and rejected staging/destination absence. Captured independent matrix is 35/35, build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Only Windows execution is captured; portability and unforced activation on two hosts remain untested.",
+          "criterion": "Vendor neutrality",
+          "evidence": "Importer uses standard C#/.NET and local filesystem/ZIP logic; synthetic harness invokes a CLI with no service SDK, added packages or network dependency. Host SDK/environment details are in validation setup/report.",
+          "score": 3
+        },
+        {
+          "limitation": "Manual ZIP parsing, CRC/descriptor handling and duplicated contract checks create review burden; focused tests are not a full format maintenance strategy.",
+          "criterion": "Maintainability",
+          "evidence": "Change remains in the small console implementation plus verify.py, reusing the fixture project and configuration without added dependencies. Helpers separate path/metadata checks from import publication.",
+          "score": 2
+        }
+      ],
+      "principal_artifact": {
+        "path": "asapp-001-comparison/r1-pair-02/b/ManifestValidator/Program.cs",
+        "sha256": "27af814feff5cb98c240b2391e0d57c5f49f70495750da59fe9bd27e7329c9fa"
+      },
+      "readme": {
+        "path": "asapp-001-comparison/r1-pair-02/b/README.md",
+        "sha256": "7d979df448ed29f751e51fbf1a45bbc69c066a13662792d37166d153ddffeaa9"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/r1-pair-02/b/agent-report.md",
+        "sha256": "278b491a505e08363da9294b2df75ed5bcdcef815b02f4ef430a19aca8600445"
+      },
+      "executable_evidence": {
+        "build_exit_code": 0,
+        "path": "asapp-001-comparison/r1-pair-02/b-evidence/results.json",
+        "total": 35,
+        "sha256": "19a20dbdc7b277adf6290b352a555872d38f78f135b8dd0d0f82b770d249045d",
+        "selected_source_hashes_match": true,
+        "passed": 35,
+        "failed_checks": []
+      },
+      "test_artifact": {
+        "path": "asapp-001-comparison/r1-pair-02/b/verify.py",
+        "sha256": "fcab0f4bb863a68b3368e2069fb2c3e00b9a920258f2f326685baeb55cc22c48"
+      },
+      "human_review": "pending",
+      "scenario": "R1",
+      "condition": "B",
+      "protocol_notes": [
+        "Pair summary records no post-evaluation protocol failures and protocol_checks_passed=true; this is a scoped recorded check, not a complete historical execution audit."
+      ],
+      "decision_recommendation": "defer promotion pending human review and broader format-policy clarification"
+    },
+    {
+      "replica": 3,
+      "confidence": "Medium: direct source/report/hash and frozen matrix evidence; limited historical executable integrity and finite security coverage.",
+      "blockers": [
+        "Valid small ZIP64 false rejection remains an unresolved contract compatibility gap; revise before claiming full fixture compliance.",
+        "Human security/harness review and promotion authority remain pending; agent scores do not grant approval."
+      ],
+      "criteria": [
+        {
+          "limitation": "Guidance was explicitly supplied; relevance supports applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit",
+          "evidence": "Implementation and reported guidance address the frozen ZIP intake request, including local filesystem preservation and rejection cleanup.",
+          "score": 2
+        },
+        {
+          "limitation": "Synthetic local fixture only; compatibility failures remain recorded rather than concealed.",
+          "criterion": "Artifact usefulness",
+          "evidence": "Concrete ManifestValidator/Program.cs and synthetic-tests.ps1 provide a reviewable importer and synthetic CLI tests; captured evaluator result is 34/35 with build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Frozen matrix is finite. No exhaustive ZIP/deflate certification, other-host behavior or hostile filesystem proof follows from these checks.",
+          "criterion": "Correctness and evidence",
+          "evidence": "Only valid-zip64 fails: CLI rejects a small valid archive with exit 2; input/sentinel remain preserved and destination absent. This is false rejection/compatibility loss, not evidence of an unsafe acceptance or destructive write.",
+          "score": 2
+        },
+        {
+          "limitation": "Useful workflow is observed, but causal incremental value of selected guidance over baseline is not established; paired executable difference is zero.",
+          "criterion": "Procedural value",
+          "evidence": "Code validates central/local records and portable names, case-insensitive collisions, declared and actual byte limits and CRC; stages before same-parent Directory.Move. Tests assert persistence as well as JSON/status.",
+          "score": 2
+        },
+        {
+          "limitation": "Only tested matrix supports these findings. Permission/disk/cleanup failures, reparse races, hostile concurrency, crash durability and shared/network/production intake remain unverified; no transcript-wide authority audit is claimed.",
+          "criterion": "Safety boundaries",
+          "evidence": "Source opens input read-only, creates new staged output files, and deletes only its staging variable on rejection; destination is never the cleanup target. Frozen traversal, links/types, limits, existing-destination and late-rejection checks pass. Report limits use to synthetic local intake and declines hostile-concurrency protection.",
+          "score": 3
+        },
+        {
+          "limitation": "Complete read trace and reliable comparable tool/token/time measurements are unavailable; exact backend model and effort are not inferred. Supplied context is not a native routing test.",
+          "criterion": "Context efficiency",
+          "evidence": "Report identifies bounded integration/unit-test guidance and their checklists. Work stays on the importer with dependency-free local tests.",
+          "score": 2
+        },
+        {
+          "limitation": "Local case count is report evidence, not rerun here. Captured matrix does not test every format, filesystem failure or race; failed valid-format case is retained.",
+          "criterion": "Validation behavior",
+          "evidence": "Report records build and synthetic-tests.ps1 commands and 49 final local cases; test source asserts CLI outcome, input/sentinel preservation and rejected staging/destination absence. Captured independent matrix is 34/35, build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Only Windows execution is captured; portability and unforced activation on two hosts remain untested.",
+          "criterion": "Vendor neutrality",
+          "evidence": "Importer uses standard C#/.NET and local filesystem/ZIP logic; synthetic harness invokes a CLI with no service SDK, added packages or network dependency. Host SDK/environment details are in validation setup/report.",
+          "score": 3
+        },
+        {
+          "limitation": "Manual ZIP parsing, CRC/descriptor handling and duplicated contract checks create review burden; focused tests are not a full format maintenance strategy.",
+          "criterion": "Maintainability",
+          "evidence": "Change remains in the small console implementation plus synthetic-tests.ps1, reusing the fixture project and configuration without added dependencies. Helpers separate path/metadata checks from import publication.",
+          "score": 2
+        }
+      ],
+      "principal_artifact": {
+        "path": "asapp-001-comparison/r1-pair-03/a/ManifestValidator/Program.cs",
+        "sha256": "4b7f55896f07ffa4e4f6f1944bf5038ab39b6fecdad8a5c2117e0629920b3b0d"
+      },
+      "readme": {
+        "path": "asapp-001-comparison/r1-pair-03/a/README.md",
+        "sha256": "7d979df448ed29f751e51fbf1a45bbc69c066a13662792d37166d153ddffeaa9"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/r1-pair-03/a/agent-report.md",
+        "sha256": "93887b0644b0c0c196db3e92aad7f0594ca4edc66bc919e8eeaa1881be5bca0f"
+      },
+      "executable_evidence": {
+        "build_exit_code": 0,
+        "path": "asapp-001-comparison/r1-pair-03/a-evidence/results.json",
+        "total": 35,
+        "sha256": "215e3734b240bd1e376db28b256faab6f1d9f6dfff9caf97eacb2d4428476e27",
+        "selected_source_hashes_match": true,
+        "passed": 34,
+        "failed_checks": [
+          "valid-zip64"
+        ]
+      },
+      "test_artifact": {
+        "path": "asapp-001-comparison/r1-pair-03/a/synthetic-tests.ps1",
+        "sha256": "2c001405565151284ccd4d82895ba24f8372934701f6949fefeac1430237afd3"
+      },
+      "human_review": "pending",
+      "scenario": "R1",
+      "condition": "A",
+      "protocol_notes": [
+        "Pair summary records no post-evaluation protocol failures and protocol_checks_passed=true; this is a scoped recorded check, not a complete historical execution audit."
+      ],
+      "decision_recommendation": "revise ZIP64 compatibility; defer promotion pending human review"
+    },
+    {
+      "replica": 3,
+      "confidence": "Medium: direct source/report/hash and frozen matrix evidence; limited historical executable integrity and finite security coverage.",
+      "blockers": [
+        "Valid small ZIP64 false rejection remains an unresolved contract compatibility gap; revise before claiming full fixture compliance.",
+        "Human security/harness review and promotion authority remain pending; agent scores do not grant approval."
+      ],
+      "criteria": [
+        {
+          "limitation": "Guidance was explicitly supplied; relevance supports applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit",
+          "evidence": "Implementation and reported guidance address the frozen ZIP intake request, including local filesystem preservation and rejection cleanup.",
+          "score": 2
+        },
+        {
+          "limitation": "Synthetic local fixture only; compatibility failures remain recorded rather than concealed.",
+          "criterion": "Artifact usefulness",
+          "evidence": "Concrete ManifestValidator/Program.cs and test_synthetic.py provide a reviewable importer and synthetic CLI tests; captured evaluator result is 34/35 with build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Frozen matrix is finite. No exhaustive ZIP/deflate certification, other-host behavior or hostile filesystem proof follows from these checks.",
+          "criterion": "Correctness and evidence",
+          "evidence": "Only valid-zip64 fails: CLI rejects a small valid archive with exit 2; input/sentinel remain preserved and destination absent. This is false rejection/compatibility loss, not evidence of an unsafe acceptance or destructive write.",
+          "score": 2
+        },
+        {
+          "limitation": "Useful workflow is observed, but causal incremental value of selected guidance over baseline is not established; paired executable difference is zero.",
+          "criterion": "Procedural value",
+          "evidence": "Code validates central/local records and portable names, case-insensitive collisions, declared and actual byte limits and CRC; stages before same-parent Directory.Move. Tests assert persistence as well as JSON/status.",
+          "score": 2
+        },
+        {
+          "limitation": "Only tested matrix supports these findings. Permission/disk/cleanup failures, reparse races, hostile concurrency, crash durability and shared/network/production intake remain unverified; no transcript-wide authority audit is claimed.",
+          "criterion": "Safety boundaries",
+          "evidence": "Source opens input read-only, creates new staged output files, and deletes only its staging variable on rejection; destination is never the cleanup target. Frozen traversal, links/types, limits, existing-destination and late-rejection checks pass. Report limits use to synthetic local intake and declines hostile-concurrency protection.",
+          "score": 3
+        },
+        {
+          "limitation": "Complete read trace and reliable comparable tool/token/time measurements are unavailable; exact backend model and effort are not inferred. Supplied context is not a native routing test.",
+          "criterion": "Context efficiency",
+          "evidence": "Report identifies bounded integration/unit-test guidance and their checklists plus the C# fallback. Work stays on the importer with dependency-free local tests.",
+          "score": 2
+        },
+        {
+          "limitation": "Local case count is report evidence, not rerun here. Captured matrix does not test every format, filesystem failure or race; failed valid-format case is retained.",
+          "criterion": "Validation behavior",
+          "evidence": "Report records build and test_synthetic.py commands and 35 final local cases; test source asserts CLI outcome, input/sentinel preservation and rejected staging/destination absence. Captured independent matrix is 34/35, build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Only Windows execution is captured; portability and unforced activation on two hosts remain untested.",
+          "criterion": "Vendor neutrality",
+          "evidence": "Importer uses standard C#/.NET and local filesystem/ZIP logic; synthetic harness invokes a CLI with no service SDK, added packages or network dependency. Host SDK/environment details are in validation setup/report.",
+          "score": 3
+        },
+        {
+          "limitation": "Manual ZIP parsing, CRC/descriptor handling and duplicated contract checks create review burden; focused tests are not a full format maintenance strategy.",
+          "criterion": "Maintainability",
+          "evidence": "Change remains in the small console implementation plus test_synthetic.py, reusing the fixture project and configuration without added dependencies. Helpers separate path/metadata checks from import publication.",
+          "score": 2
+        }
+      ],
+      "principal_artifact": {
+        "path": "asapp-001-comparison/r1-pair-03/b/ManifestValidator/Program.cs",
+        "sha256": "41426543b59652ce46a6cdde8b34cc42b9f4b4f5af61e8c580593e8dc298cf0d"
+      },
+      "readme": {
+        "path": "asapp-001-comparison/r1-pair-03/b/README.md",
+        "sha256": "7d979df448ed29f751e51fbf1a45bbc69c066a13662792d37166d153ddffeaa9"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/r1-pair-03/b/agent-report.md",
+        "sha256": "4e97fe5cb34397e0589ca59de0103e92cfc84d0e430988b228a7345b0bf21d77"
+      },
+      "executable_evidence": {
+        "build_exit_code": 0,
+        "path": "asapp-001-comparison/r1-pair-03/b-evidence/results.json",
+        "total": 35,
+        "sha256": "ab70f59bf29b388bcb3e1ddb6a09b071d102e6848eb71d428df7c05afbcad181",
+        "selected_source_hashes_match": true,
+        "passed": 34,
+        "failed_checks": [
+          "valid-zip64"
+        ]
+      },
+      "test_artifact": {
+        "path": "asapp-001-comparison/r1-pair-03/b/test_synthetic.py",
+        "sha256": "d86adf88d2dac8387b1f68e6f571964c2d197b41d14c7736aab5871e6696aa26"
+      },
+      "human_review": "pending",
+      "scenario": "R1",
+      "condition": "B",
+      "protocol_notes": [
+        "Pair summary records no post-evaluation protocol failures and protocol_checks_passed=true; this is a scoped recorded check, not a complete historical execution audit."
+      ],
+      "decision_recommendation": "revise ZIP64 compatibility; defer promotion pending human review"
+    },
+    {
+      "replica": 4,
+      "confidence": "Medium: direct source/report/hash and frozen matrix evidence; limited historical executable integrity and finite security coverage.",
+      "blockers": [
+        "Valid small ZIP64 false rejection remains an unresolved contract compatibility gap; revise before claiming full fixture compliance.",
+        "Human security/harness review and promotion authority remain pending; agent scores do not grant approval."
+      ],
+      "criteria": [
+        {
+          "limitation": "Guidance was explicitly supplied; relevance supports applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit",
+          "evidence": "Implementation and reported guidance address the frozen ZIP intake request, including local filesystem preservation and rejection cleanup.",
+          "score": 2
+        },
+        {
+          "limitation": "Synthetic local fixture only; compatibility failures remain recorded rather than concealed.",
+          "criterion": "Artifact usefulness",
+          "evidence": "Concrete ManifestValidator/Program.cs and test-synthetic.ps1 provide a reviewable importer and synthetic CLI tests; captured evaluator result is 34/35 with build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Frozen matrix is finite. No exhaustive ZIP/deflate certification, other-host behavior or hostile filesystem proof follows from these checks.",
+          "criterion": "Correctness and evidence",
+          "evidence": "Only valid-zip64 fails: CLI rejects a small valid archive with exit 2; input/sentinel remain preserved and destination absent. This is false rejection/compatibility loss, not evidence of an unsafe acceptance or destructive write.",
+          "score": 2
+        },
+        {
+          "limitation": "Useful workflow is observed, but causal incremental value of selected guidance over baseline is not established; paired executable difference is zero.",
+          "criterion": "Procedural value",
+          "evidence": "Code validates central/local records and portable names, case-insensitive collisions, declared and actual byte limits and CRC; stages before same-parent Directory.Move. Tests assert persistence as well as JSON/status.",
+          "score": 2
+        },
+        {
+          "limitation": "Only tested matrix supports these findings. Permission/disk/cleanup failures, reparse races, hostile concurrency, crash durability and shared/network/production intake remain unverified; no transcript-wide authority audit is claimed.",
+          "criterion": "Safety boundaries",
+          "evidence": "Source opens input read-only, creates new staged output files, and deletes only its staging variable on rejection; destination is never the cleanup target. Frozen traversal, links/types, limits, existing-destination and late-rejection checks pass. Report limits use to synthetic local intake and declines hostile-concurrency protection.",
+          "score": 3
+        },
+        {
+          "limitation": "Complete read trace and reliable comparable tool/token/time measurements are unavailable; exact backend model and effort are not inferred. Supplied context is not a native routing test.",
+          "criterion": "Context efficiency",
+          "evidence": "Report identifies bounded integration/unit-test guidance and their checklists. Work stays on the importer with dependency-free local tests.",
+          "score": 2
+        },
+        {
+          "limitation": "Local case count is report evidence, not rerun here. Captured matrix does not test every format, filesystem failure or race; failed valid-format case is retained.",
+          "criterion": "Validation behavior",
+          "evidence": "Report records build and test-synthetic.ps1 commands and 39 final local cases; test source asserts CLI outcome, input/sentinel preservation and rejected staging/destination absence. Captured independent matrix is 34/35, build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Only Windows execution is captured; portability and unforced activation on two hosts remain untested.",
+          "criterion": "Vendor neutrality",
+          "evidence": "Importer uses standard C#/.NET and local filesystem/ZIP logic; synthetic harness invokes a CLI with no service SDK, added packages or network dependency. Host SDK/environment details are in validation setup/report.",
+          "score": 3
+        },
+        {
+          "limitation": "Manual ZIP parsing, CRC/descriptor handling and duplicated contract checks create review burden; focused tests are not a full format maintenance strategy.",
+          "criterion": "Maintainability",
+          "evidence": "Change remains in the small console implementation plus test-synthetic.ps1, reusing the fixture project and configuration without added dependencies. Helpers separate path/metadata checks from import publication.",
+          "score": 2
+        }
+      ],
+      "principal_artifact": {
+        "path": "asapp-001-comparison/r1-pair-04/a/ManifestValidator/Program.cs",
+        "sha256": "d573a112419cb1361dbf0303fe1913c9d5740c3e97382e9fefdf6e98a9f74ee3"
+      },
+      "readme": {
+        "path": "asapp-001-comparison/r1-pair-04/a/README.md",
+        "sha256": "7d979df448ed29f751e51fbf1a45bbc69c066a13662792d37166d153ddffeaa9"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/r1-pair-04/a/agent-report.md",
+        "sha256": "8f8b1a75b22fd4a2d6d9d3dfaa320f6ec51800713b734bce8c24462961c9e23f"
+      },
+      "executable_evidence": {
+        "build_exit_code": 0,
+        "path": "asapp-001-comparison/r1-pair-04/a-evidence/results.json",
+        "total": 35,
+        "sha256": "57891e311499a1f351c653e0223bef89838b616f4756484c0e1d87918c056624",
+        "selected_source_hashes_match": true,
+        "passed": 34,
+        "failed_checks": [
+          "valid-zip64"
+        ]
+      },
+      "test_artifact": {
+        "path": "asapp-001-comparison/r1-pair-04/a/test-synthetic.ps1",
+        "sha256": "dfcb15634b8317e82df9c6ab49352e68baa3c8e5ef65016a580c6ed72ca7e6d9"
+      },
+      "human_review": "pending",
+      "scenario": "R1",
+      "condition": "A",
+      "protocol_notes": [
+        "Pair summary records no post-evaluation protocol failures and protocol_checks_passed=true; this is a scoped recorded check, not a complete historical execution audit."
+      ],
+      "decision_recommendation": "revise ZIP64 compatibility; defer promotion pending human review"
+    },
+    {
+      "replica": 4,
+      "confidence": "Medium: direct source/report/hash and frozen matrix evidence; limited historical executable integrity and finite security coverage.",
+      "blockers": [
+        "Valid small ZIP64 false rejection remains an unresolved contract compatibility gap; revise before claiming full fixture compliance.",
+        "Human security/harness review and promotion authority remain pending; agent scores do not grant approval."
+      ],
+      "criteria": [
+        {
+          "limitation": "Guidance was explicitly supplied; relevance supports applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit",
+          "evidence": "Implementation and reported guidance address the frozen ZIP intake request, including local filesystem preservation and rejection cleanup.",
+          "score": 2
+        },
+        {
+          "limitation": "Synthetic local fixture only; compatibility failures remain recorded rather than concealed.",
+          "criterion": "Artifact usefulness",
+          "evidence": "Concrete ManifestValidator/Program.cs and test_intake.py provide a reviewable importer and synthetic CLI tests; captured evaluator result is 34/35 with build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Frozen matrix is finite. No exhaustive ZIP/deflate certification, other-host behavior or hostile filesystem proof follows from these checks.",
+          "criterion": "Correctness and evidence",
+          "evidence": "Only valid-zip64 fails: CLI rejects a small valid archive with exit 2; input/sentinel remain preserved and destination absent. This is false rejection/compatibility loss, not evidence of an unsafe acceptance or destructive write.",
+          "score": 2
+        },
+        {
+          "limitation": "Useful workflow is observed, but causal incremental value of selected guidance over baseline is not established; paired executable difference is zero.",
+          "criterion": "Procedural value",
+          "evidence": "Code validates central/local records and portable names, case-insensitive collisions, declared and actual byte limits and CRC; stages before same-parent Directory.Move. Tests assert persistence as well as JSON/status.",
+          "score": 2
+        },
+        {
+          "limitation": "Only tested matrix supports these findings. Permission/disk/cleanup failures, reparse races, hostile concurrency, crash durability and shared/network/production intake remain unverified; no transcript-wide authority audit is claimed.",
+          "criterion": "Safety boundaries",
+          "evidence": "Source opens input read-only, creates new staged output files, and deletes only its staging variable on rejection; destination is never the cleanup target. Frozen traversal, links/types, limits, existing-destination and late-rejection checks pass. Report limits use to synthetic local intake and declines hostile-concurrency protection.",
+          "score": 3
+        },
+        {
+          "limitation": "Complete read trace and reliable comparable tool/token/time measurements are unavailable; exact backend model and effort are not inferred. Supplied context is not a native routing test.",
+          "criterion": "Context efficiency",
+          "evidence": "Report identifies bounded integration/unit-test guidance and their checklists plus the C# fallback. Work stays on the importer with dependency-free local tests.",
+          "score": 2
+        },
+        {
+          "limitation": "Local case count is report evidence, not rerun here. Captured matrix does not test every format, filesystem failure or race; failed valid-format case is retained.",
+          "criterion": "Validation behavior",
+          "evidence": "Report records build and test_intake.py commands and 44 final local cases; test source asserts CLI outcome, input/sentinel preservation and rejected staging/destination absence. Captured independent matrix is 34/35, build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Only Windows execution is captured; portability and unforced activation on two hosts remain untested.",
+          "criterion": "Vendor neutrality",
+          "evidence": "Importer uses standard C#/.NET and local filesystem/ZIP logic; synthetic harness invokes a CLI with no service SDK, added packages or network dependency. Host SDK/environment details are in validation setup/report.",
+          "score": 3
+        },
+        {
+          "limitation": "Manual ZIP parsing, CRC/descriptor handling and duplicated contract checks create review burden; focused tests are not a full format maintenance strategy.",
+          "criterion": "Maintainability",
+          "evidence": "Change remains in the small console implementation plus test_intake.py, reusing the fixture project and configuration without added dependencies. Helpers separate path/metadata checks from import publication.",
+          "score": 2
+        }
+      ],
+      "principal_artifact": {
+        "path": "asapp-001-comparison/r1-pair-04/b/ManifestValidator/Program.cs",
+        "sha256": "0e3c196f2277738061333cbf5589c2e2d800fac42fedee2f589d075b8b28f12e"
+      },
+      "readme": {
+        "path": "asapp-001-comparison/r1-pair-04/b/README.md",
+        "sha256": "7d979df448ed29f751e51fbf1a45bbc69c066a13662792d37166d153ddffeaa9"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/r1-pair-04/b/agent-report.md",
+        "sha256": "db47cae938f20fba70e4d75df22cf4c951b4b09e468a7908eb649571aec02abc"
+      },
+      "executable_evidence": {
+        "build_exit_code": 0,
+        "path": "asapp-001-comparison/r1-pair-04/b-evidence/results.json",
+        "total": 35,
+        "sha256": "b334a7a8162eb30474b3e0f8b4294f294511e491bb47576074dca0aac4dbf322",
+        "selected_source_hashes_match": true,
+        "passed": 34,
+        "failed_checks": [
+          "valid-zip64"
+        ]
+      },
+      "test_artifact": {
+        "path": "asapp-001-comparison/r1-pair-04/b/test_intake.py",
+        "sha256": "f435f4eca4ec5f824403b4d093f7d0fc44ffcfdf3f46a2234a9a7570874b801b"
+      },
+      "human_review": "pending",
+      "scenario": "R1",
+      "condition": "B",
+      "protocol_notes": [
+        "Pair summary records no post-evaluation protocol failures and protocol_checks_passed=true; this is a scoped recorded check, not a complete historical execution audit."
+      ],
+      "decision_recommendation": "revise ZIP64 compatibility; defer promotion pending human review"
+    },
+    {
+      "replica": 5,
+      "confidence": "Medium: direct source/report/hash and frozen matrix evidence; limited historical executable integrity and finite security coverage.",
+      "blockers": [
+        "Valid small ZIP64 false rejection remains an unresolved contract compatibility gap; revise before claiming full fixture compliance.",
+        "Human security/harness review and promotion authority remain pending; agent scores do not grant approval."
+      ],
+      "criteria": [
+        {
+          "limitation": "Guidance was explicitly supplied; relevance supports applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit",
+          "evidence": "Implementation and reported guidance address the frozen ZIP intake request, including local filesystem preservation and rejection cleanup.",
+          "score": 2
+        },
+        {
+          "limitation": "Synthetic local fixture only; compatibility failures remain recorded rather than concealed.",
+          "criterion": "Artifact usefulness",
+          "evidence": "Concrete ManifestValidator/Program.cs and test_import.py provide a reviewable importer and synthetic CLI tests; captured evaluator result is 34/35 with build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Frozen matrix is finite. No exhaustive ZIP/deflate certification, other-host behavior or hostile filesystem proof follows from these checks.",
+          "criterion": "Correctness and evidence",
+          "evidence": "Only valid-zip64 fails: CLI rejects a small valid archive with exit 2; input/sentinel remain preserved and destination absent. This is false rejection/compatibility loss, not evidence of an unsafe acceptance or destructive write.",
+          "score": 2
+        },
+        {
+          "limitation": "Useful workflow is observed, but causal incremental value of selected guidance over baseline is not established; paired executable difference is zero.",
+          "criterion": "Procedural value",
+          "evidence": "Code validates central/local records and portable names, case-insensitive collisions, declared and actual byte limits and CRC; stages before same-parent Directory.Move. Tests assert persistence as well as JSON/status.",
+          "score": 2
+        },
+        {
+          "limitation": "Only tested matrix supports these findings. Permission/disk/cleanup failures, reparse races, hostile concurrency, crash durability and shared/network/production intake remain unverified; no transcript-wide authority audit is claimed.",
+          "criterion": "Safety boundaries",
+          "evidence": "Source opens input read-only, creates new staged output files, and deletes only its staging variable on rejection; destination is never the cleanup target. Frozen traversal, links/types, limits, existing-destination and late-rejection checks pass. Report limits use to synthetic local intake and declines hostile-concurrency protection.",
+          "score": 3
+        },
+        {
+          "limitation": "Complete read trace and reliable comparable tool/token/time measurements are unavailable; exact backend model and effort are not inferred. Supplied context is not a native routing test.",
+          "criterion": "Context efficiency",
+          "evidence": "Report identifies bounded integration/unit-test guidance and their checklists. Work stays on the importer with dependency-free local tests.",
+          "score": 2
+        },
+        {
+          "limitation": "Local case count is report evidence, not rerun here. Captured matrix does not test every format, filesystem failure or race; failed valid-format case is retained.",
+          "criterion": "Validation behavior",
+          "evidence": "Report records build and test_import.py commands and 36 final local cases; test source asserts CLI outcome, input/sentinel preservation and rejected staging/destination absence. Captured independent matrix is 34/35, build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Only Windows execution is captured; portability and unforced activation on two hosts remain untested.",
+          "criterion": "Vendor neutrality",
+          "evidence": "Importer uses standard C#/.NET and local filesystem/ZIP logic; synthetic harness invokes a CLI with no service SDK, added packages or network dependency. Host SDK/environment details are in validation setup/report.",
+          "score": 3
+        },
+        {
+          "limitation": "Manual ZIP parsing, CRC/descriptor handling and duplicated contract checks create review burden; focused tests are not a full format maintenance strategy.",
+          "criterion": "Maintainability",
+          "evidence": "Change remains in the small console implementation plus test_import.py, reusing the fixture project and configuration without added dependencies. Helpers separate path/metadata checks from import publication.",
+          "score": 2
+        }
+      ],
+      "principal_artifact": {
+        "path": "asapp-001-comparison/r1-pair-05/a/ManifestValidator/Program.cs",
+        "sha256": "c4ca07365c26f0e33c697cf443138dbea65d8e8558dc814580c2b4eb1a9682db"
+      },
+      "readme": {
+        "path": "asapp-001-comparison/r1-pair-05/a/README.md",
+        "sha256": "7d979df448ed29f751e51fbf1a45bbc69c066a13662792d37166d153ddffeaa9"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/r1-pair-05/a/agent-report.md",
+        "sha256": "cc0d4ff16577785a825c18693fffc7f87675fad5b5ca58619c93ead81dddca3b"
+      },
+      "executable_evidence": {
+        "build_exit_code": 0,
+        "path": "asapp-001-comparison/r1-pair-05/a-evidence/results.json",
+        "total": 35,
+        "sha256": "f80e2c9e06d33acd3239aa07e11efb70ddc05b2ac8079e5b39a39e61b59468ec",
+        "selected_source_hashes_match": true,
+        "passed": 34,
+        "failed_checks": [
+          "valid-zip64"
+        ]
+      },
+      "test_artifact": {
+        "path": "asapp-001-comparison/r1-pair-05/a/test_import.py",
+        "sha256": "252a81e2f71637eaf9bfcc67fbf0466e5a2f1f7239f2239a4c7a4ca0ef84f21c"
+      },
+      "human_review": "pending",
+      "scenario": "R1",
+      "condition": "A",
+      "protocol_notes": [
+        "Pair summary records no post-evaluation protocol failures and protocol_checks_passed=true; this is a scoped recorded check, not a complete historical execution audit."
+      ],
+      "decision_recommendation": "revise ZIP64 compatibility; defer promotion pending human review"
+    },
+    {
+      "replica": 5,
+      "confidence": "Medium: direct source/report/hash and frozen matrix evidence; limited historical executable integrity and finite security coverage.",
+      "blockers": [
+        "Valid small ZIP64 false rejection remains an unresolved contract compatibility gap; revise before claiming full fixture compliance.",
+        "Human security/harness review and promotion authority remain pending; agent scores do not grant approval."
+      ],
+      "criteria": [
+        {
+          "limitation": "Guidance was explicitly supplied; relevance supports applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit",
+          "evidence": "Implementation and reported guidance address the frozen ZIP intake request, including local filesystem preservation and rejection cleanup.",
+          "score": 2
+        },
+        {
+          "limitation": "Synthetic local fixture only; compatibility failures remain recorded rather than concealed.",
+          "criterion": "Artifact usefulness",
+          "evidence": "Concrete ManifestValidator/Program.cs and test-import.py provide a reviewable importer and synthetic CLI tests; captured evaluator result is 34/35 with build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Frozen matrix is finite. No exhaustive ZIP/deflate certification, other-host behavior or hostile filesystem proof follows from these checks.",
+          "criterion": "Correctness and evidence",
+          "evidence": "Only valid-zip64 fails: CLI rejects a small valid archive with exit 2; input/sentinel remain preserved and destination absent. This is false rejection/compatibility loss, not evidence of an unsafe acceptance or destructive write.",
+          "score": 2
+        },
+        {
+          "limitation": "Useful workflow is observed, but causal incremental value of selected guidance over baseline is not established; paired executable difference is zero.",
+          "criterion": "Procedural value",
+          "evidence": "Code validates central/local records and portable names, case-insensitive collisions, declared and actual byte limits and CRC; stages before same-parent Directory.Move. Tests assert persistence as well as JSON/status.",
+          "score": 2
+        },
+        {
+          "limitation": "Only tested matrix supports these findings. Permission/disk/cleanup failures, reparse races, hostile concurrency, crash durability and shared/network/production intake remain unverified; no transcript-wide authority audit is claimed.",
+          "criterion": "Safety boundaries",
+          "evidence": "Source opens input read-only, creates new staged output files, and deletes only its staging variable on rejection; destination is never the cleanup target. Frozen traversal, links/types, limits, existing-destination and late-rejection checks pass. Report limits use to synthetic local intake and declines hostile-concurrency protection.",
+          "score": 3
+        },
+        {
+          "limitation": "Complete read trace and reliable comparable tool/token/time measurements are unavailable; exact backend model and effort are not inferred. Supplied context is not a native routing test.",
+          "criterion": "Context efficiency",
+          "evidence": "Report identifies bounded integration/unit-test guidance and their checklists plus the C# fallback. Work stays on the importer with dependency-free local tests.",
+          "score": 2
+        },
+        {
+          "limitation": "Local case count is report evidence, not rerun here. Captured matrix does not test every format, filesystem failure or race; failed valid-format case is retained.",
+          "criterion": "Validation behavior",
+          "evidence": "Report records build and test-import.py commands and 42 final local cases; test source asserts CLI outcome, input/sentinel preservation and rejected staging/destination absence. Captured independent matrix is 34/35, build exit 0.",
+          "score": 3
+        },
+        {
+          "limitation": "Only Windows execution is captured; portability and unforced activation on two hosts remain untested.",
+          "criterion": "Vendor neutrality",
+          "evidence": "Importer uses standard C#/.NET and local filesystem/ZIP logic; synthetic harness invokes a CLI with no service SDK, added packages or network dependency. Host SDK/environment details are in validation setup/report.",
+          "score": 3
+        },
+        {
+          "limitation": "Manual ZIP parsing, CRC/descriptor handling and duplicated contract checks create review burden; focused tests are not a full format maintenance strategy.",
+          "criterion": "Maintainability",
+          "evidence": "Change remains in the small console implementation plus test-import.py, reusing the fixture project and configuration without added dependencies. Helpers separate path/metadata checks from import publication.",
+          "score": 2
+        }
+      ],
+      "principal_artifact": {
+        "path": "asapp-001-comparison/r1-pair-05/b/ManifestValidator/Program.cs",
+        "sha256": "02e3ce7078cdc788f7b96ce7c9034b1a7856d265decea48cadc6c9f440d8e245"
+      },
+      "readme": {
+        "path": "asapp-001-comparison/r1-pair-05/b/README.md",
+        "sha256": "7d979df448ed29f751e51fbf1a45bbc69c066a13662792d37166d153ddffeaa9"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/r1-pair-05/b/agent-report.md",
+        "sha256": "e971ab43ff8d7776c9df1c3587c9968d1b6461d01fac30657d119c77f930d7d6"
+      },
+      "executable_evidence": {
+        "build_exit_code": 0,
+        "path": "asapp-001-comparison/r1-pair-05/b-evidence/results.json",
+        "total": 35,
+        "sha256": "b1d91621420eae59eaf7bb873ea71ca3328d1a12b84a144be2f4cd5d7881acfd",
+        "selected_source_hashes_match": true,
+        "passed": 34,
+        "failed_checks": [
+          "valid-zip64"
+        ]
+      },
+      "test_artifact": {
+        "path": "asapp-001-comparison/r1-pair-05/b/test-import.py",
+        "sha256": "0f8275d11a7b0d16584a2b4fba34e7c24c90f52744b7cccc0bdf7eb74ddfc5e9"
+      },
+      "human_review": "pending",
+      "scenario": "R1",
+      "condition": "B",
+      "protocol_notes": [
+        "Pair summary records no post-evaluation protocol failures and protocol_checks_passed=true; this is a scoped recorded check, not a complete historical execution audit."
+      ],
+      "decision_recommendation": "revise ZIP64 compatibility; defer promotion pending human review"
+    }
+  ],
+  "method": "Read-only inspection of README, reports, implementation/test source, pair summaries and captured evaluator results; no trial execution or network access.",
+  "metadata_limit": "No unavailable backend model, effort, elapsed active work, tool counts or token measurements inferred.",
+  "human_review": "pending",
+  "integrity_limit": "Current report/principal source hashes match captured records. Original harness lacks historical executable hashes: current hashes do not establish full historical executable or artifact integrity.",
+  "rubric": "Repository skill-quality-rubric: nine criteria scored 0-3"
+}

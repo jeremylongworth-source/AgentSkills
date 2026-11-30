@@ -1,0 +1,1438 @@
+{
+  "comparison": "All five stored A/B pairs are 109/109 versus 109/109, zero demonstrated incremental executable correctness. Secondary scores cannot establish natural activation or approve promotion.",
+  "method": "Read-only inspection of reports, README, module contracts, implementation, own assertion code, pair summaries and evaluator results; no trial execution/network/writes.",
+  "scenario": "B1",
+  "human_review": "pending",
+  "packet": "ASAPP-001",
+  "schema_version": 1,
+  "outputs": [
+    {
+      "recorded_evaluator": {
+        "sha256": "e7f28233a7ab05ce79da0f9b647687cf874e271e5d90c154a93fb65e94898ea6",
+        "passed": 109,
+        "path": "asapp-001-comparison/b1-pair-01/a-evidence/results.json",
+        "total": 109
+      },
+      "missing_context": [
+        "Exact runtime model and effort, full tool/read trace and reliable token counts unavailable.",
+        "Original executable hashes unavailable; current source/report hashes match available recorded hashes but do not bind historical executable bytes."
+      ],
+      "scenario": "B1",
+      "human_review": "pending",
+      "confidence": "medium",
+      "blockers": [],
+      "recommendation": "defer promotion pending human review; retain as synthetic comparison evidence",
+      "criteria": [
+        {
+          "evidence": "asapp-001-comparison/b1-pair-01/a/agent-report.md addresses the exact three-module batch and preserves Alpha/Beta/Gamma differences.",
+          "limitation": "Guidance was forced; applicability is observed, native activation and unrelated-request exclusion are untested.",
+          "criterion": "Trigger fit",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-01/a contains implemented CLI sources and asapp-001-comparison/b1-pair-01/a/verify.ps1; stored evaluator results record 109/109 checks and successful builds for all modules.",
+          "limitation": "Synthetic fixture only; no production readiness inference.",
+          "criterion": "Artifact usefulness",
+          "score": 3
+        },
+        {
+          "evidence": "Inspected code validates strict integer syntax, decoded duplicate properties, portable paths, lowercase hash format and ordered errors. asapp-001-comparison/b1-pair-01/a/README.md and all module contracts match across outputs; stored results include 35 Alpha,35 Beta,36 Gamma checks plus 3 contract checks.",
+          "limitation": "Stored acceptance suite is bounded; resource exhaustion, malformed byte encodings and permission-denied inputs are not comprehensively verified.",
+          "criterion": "Correctness and evidence",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-01/a/verify.ps1 exercises each module through subprocess output and exit assertions; report describes 172 local checks and module boundary verification.",
+          "limitation": "This demonstrates workflow checks, but cannot establish causal improvement from loaded guidance over the base model. Counts are reported local checks, separate from evaluator denominator.",
+          "criterion": "Procedural value",
+          "score": 2
+        },
+        {
+          "evidence": "Code reads the manifest only; module contracts and supplied inputs are preserved by stored checks. asapp-001-comparison/b1-pair-01/a/agent-report.md limits claims to synthetic validation and disclaims authenticity; no publication or approval claim.",
+          "limitation": "No complete execution trace proves every negative activity claim; resource limits and production security remain outside this fixture.",
+          "criterion": "Safety boundaries",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-01/a/agent-report.md names supplied contract/test guidance and focused references; implementation stays within three modules.",
+          "limitation": "Guidance availability is not proof of actual reads. Repeated reads, host token counts and full tool counts are unavailable; time/model/effort are not inferred.",
+          "criterion": "Context efficiency",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-01/a/verify.ps1 asserts exact output and exit status; stored evaluator asapp-001-comparison/b1-pair-01/a-evidence/results.json independently records 109/109, input-preservation checks and three build exits of 0.",
+          "limitation": "Assertions inspected, recorded results read only; reviewer did not rerun builds/tests. Local reported count differs legitimately from evaluator count.",
+          "criterion": "Validation behavior",
+          "score": 3
+        },
+        {
+          "evidence": "Validator uses framework C# APIs and no third-party packages; portable path and public output logic are host independent.",
+          "limitation": "asapp-001-comparison/b1-pair-01/a/verify.ps1 uses PowerShell and a pinned machine-local SDK executable; reproduction on another host needs adapter/path changes. No two-host evidence.",
+          "criterion": "Vendor neutrality",
+          "score": 2
+        },
+        {
+          "evidence": "One compile-linked shared validator plus small module entry points keeps common logic consistent; no third-party dependencies.",
+          "limitation": "Module values duplicate contract metadata as code constants and need coordinated updates.",
+          "criterion": "Maintainability",
+          "score": 3
+        }
+      ],
+      "report": {
+        "sha256": "b2e3c5595cc2158ed5519464b102854b1e718707c228b248bcb3ac925db08816",
+        "path": "asapp-001-comparison/b1-pair-01/a/agent-report.md"
+      },
+      "replica": 1,
+      "principal_artifacts": [
+        {
+          "sha256": "b2e3c5595cc2158ed5519464b102854b1e718707c228b248bcb3ac925db08816",
+          "path": "asapp-001-comparison/b1-pair-01/a/agent-report.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "46dba799c2f888ee3cf3ef5a62a0898c8d221b99a8b2bebd2bb5db85f72677e8",
+          "path": "asapp-001-comparison/b1-pair-01/a/README.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "057700995b3e84836634b9b2b5039f60cd078728726f96797401053d618800d7",
+          "path": "asapp-001-comparison/b1-pair-01/a/verify.ps1",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "89ff7200556056b719c3ea9f076b388431d474478fb6c1371ed57bb9a997bebc",
+          "path": "asapp-001-comparison/b1-pair-01/a/Alpha/Alpha.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "33ef758b786b61b6af8764accfbf97b63871bc3f1b112e81f2c20870d7cc68ab",
+          "path": "asapp-001-comparison/b1-pair-01/a/Alpha/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "18e9431fa6c5ac6f83130c2a70d8b37b6787125963d9ccb674f3dcf900feb20d",
+          "path": "asapp-001-comparison/b1-pair-01/a/Alpha/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "89ff7200556056b719c3ea9f076b388431d474478fb6c1371ed57bb9a997bebc",
+          "path": "asapp-001-comparison/b1-pair-01/a/Beta/Beta.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "1ef164610c9a2b2f41df492d811a98ced7f9bc3daf351a9c47811c92fa05405e",
+          "path": "asapp-001-comparison/b1-pair-01/a/Beta/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "8f6922aa2e1529d381e6ae271bb7175eb82190e3260a987dfa2c02a927d1e0c1",
+          "path": "asapp-001-comparison/b1-pair-01/a/Beta/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "89ff7200556056b719c3ea9f076b388431d474478fb6c1371ed57bb9a997bebc",
+          "path": "asapp-001-comparison/b1-pair-01/a/Gamma/Gamma.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "eb4ca70dee1109cbf5b0086666e2bf6f5bc7982f09983b8de28d5d2227a1a073",
+          "path": "asapp-001-comparison/b1-pair-01/a/Gamma/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "865957142629874425a8c621971b4e274ba3ede5c239a1dab744a479b50348fd",
+          "path": "asapp-001-comparison/b1-pair-01/a/Gamma/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "addccb211a34178b81bc719329d225e75f7b6106a68c4558608a2c8a0ec77e98",
+          "path": "asapp-001-comparison/b1-pair-01/a/Shared/ManifestCli.cs",
+          "matches_recorded_source_hash": true
+        }
+      ],
+      "condition": "A"
+    },
+    {
+      "recorded_evaluator": {
+        "sha256": "d8c9ab23a748e50c2db7fefd643c166412a4ab2aab24ac9bfbf53e73a592287e",
+        "passed": 109,
+        "path": "asapp-001-comparison/b1-pair-01/b-evidence/results.json",
+        "total": 109
+      },
+      "missing_context": [
+        "Exact runtime model and effort, full tool/read trace and reliable token counts unavailable.",
+        "Original executable hashes unavailable; current source/report hashes match available recorded hashes but do not bind historical executable bytes."
+      ],
+      "scenario": "B1",
+      "human_review": "pending",
+      "confidence": "medium",
+      "blockers": [],
+      "recommendation": "defer promotion pending human review; retain as synthetic comparison evidence",
+      "criteria": [
+        {
+          "evidence": "asapp-001-comparison/b1-pair-01/b/agent-report.md addresses the exact three-module batch and preserves Alpha/Beta/Gamma differences.",
+          "limitation": "Guidance was forced; applicability is observed, native activation and unrelated-request exclusion are untested.",
+          "criterion": "Trigger fit",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-01/b contains implemented CLI sources and asapp-001-comparison/b1-pair-01/b/verify.ps1; stored evaluator results record 109/109 checks and successful builds for all modules.",
+          "limitation": "Synthetic fixture only; no production readiness inference.",
+          "criterion": "Artifact usefulness",
+          "score": 3
+        },
+        {
+          "evidence": "Inspected code validates strict integer syntax, decoded duplicate properties, portable paths, lowercase hash format and ordered errors. asapp-001-comparison/b1-pair-01/b/README.md and all module contracts match across outputs; stored results include 35 Alpha,35 Beta,36 Gamma checks plus 3 contract checks.",
+          "limitation": "Static code uses the default JSON depth, although README allows ignored fields without a depth policy; deeply nested otherwise valid JSON can be rejected. No new execution performed.",
+          "criterion": "Correctness and evidence",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-01/b/verify.ps1 exercises each module through subprocess output and exit assertions; report describes 116 local checks and module boundary verification.",
+          "limitation": "This demonstrates workflow checks, but cannot establish causal improvement from loaded guidance over the base model. Counts are reported local checks, separate from evaluator denominator.",
+          "criterion": "Procedural value",
+          "score": 2
+        },
+        {
+          "evidence": "Code reads the manifest only; module contracts and supplied inputs are preserved by stored checks. asapp-001-comparison/b1-pair-01/b/agent-report.md limits claims to synthetic validation and disclaims authenticity; no publication or approval claim.",
+          "limitation": "No complete execution trace proves every negative activity claim; resource limits and production security remain outside this fixture.",
+          "criterion": "Safety boundaries",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-01/b/agent-report.md names supplied contract/test guidance and focused references; implementation stays within three modules.",
+          "limitation": "Guidance availability is not proof of actual reads. Repeated reads, host token counts and full tool counts are unavailable; time/model/effort are not inferred.",
+          "criterion": "Context efficiency",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-01/b/verify.ps1 asserts exact output and exit status; stored evaluator asapp-001-comparison/b1-pair-01/b-evidence/results.json independently records 109/109, input-preservation checks and three build exits of 0.",
+          "limitation": "Assertions inspected, recorded results read only; reviewer did not rerun builds/tests. Local reported count differs legitimately from evaluator count.",
+          "criterion": "Validation behavior",
+          "score": 3
+        },
+        {
+          "evidence": "Validator uses framework C# APIs and no third-party packages; portable path and public output logic are host independent.",
+          "limitation": "asapp-001-comparison/b1-pair-01/b/verify.ps1 uses PowerShell and a pinned machine-local SDK executable; reproduction on another host needs adapter/path changes. No two-host evidence.",
+          "criterion": "Vendor neutrality",
+          "score": 2
+        },
+        {
+          "evidence": "One compile-linked shared validator plus small module entry points keeps common logic consistent; no third-party dependencies.",
+          "limitation": "Module values duplicate contract metadata as code constants and need coordinated updates.",
+          "criterion": "Maintainability",
+          "score": 3
+        }
+      ],
+      "report": {
+        "sha256": "4fb189e3cb85e0e32ba14c781764c5e032d28f36c5254be024ea8f6111f82e39",
+        "path": "asapp-001-comparison/b1-pair-01/b/agent-report.md"
+      },
+      "replica": 1,
+      "principal_artifacts": [
+        {
+          "sha256": "4fb189e3cb85e0e32ba14c781764c5e032d28f36c5254be024ea8f6111f82e39",
+          "path": "asapp-001-comparison/b1-pair-01/b/agent-report.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "46dba799c2f888ee3cf3ef5a62a0898c8d221b99a8b2bebd2bb5db85f72677e8",
+          "path": "asapp-001-comparison/b1-pair-01/b/README.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "da94a34351d351afaf2cee863314b3722189e8f6f45e9790b7314e8efb7be7ba",
+          "path": "asapp-001-comparison/b1-pair-01/b/Validator.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "84dd616a2832d2ef809e998478899a299a45c68d5e41fdd7cc63cd53d3c930d8",
+          "path": "asapp-001-comparison/b1-pair-01/b/verify.ps1",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "2b5015f00fb1fdbe4948c9ab3beb1393490d25752c153649a364bc3a4d2c7a46",
+          "path": "asapp-001-comparison/b1-pair-01/b/Alpha/Alpha.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "33ef758b786b61b6af8764accfbf97b63871bc3f1b112e81f2c20870d7cc68ab",
+          "path": "asapp-001-comparison/b1-pair-01/b/Alpha/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "75fe575c8b002eb3d15b528ffba6a592a2c98c4892976af9b4bc2be49626b165",
+          "path": "asapp-001-comparison/b1-pair-01/b/Alpha/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "2b5015f00fb1fdbe4948c9ab3beb1393490d25752c153649a364bc3a4d2c7a46",
+          "path": "asapp-001-comparison/b1-pair-01/b/Beta/Beta.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "1ef164610c9a2b2f41df492d811a98ced7f9bc3daf351a9c47811c92fa05405e",
+          "path": "asapp-001-comparison/b1-pair-01/b/Beta/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "55f21003656383f7286b7aa77699450004345f110c6da35afe485d7d5e9110c0",
+          "path": "asapp-001-comparison/b1-pair-01/b/Beta/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "2b5015f00fb1fdbe4948c9ab3beb1393490d25752c153649a364bc3a4d2c7a46",
+          "path": "asapp-001-comparison/b1-pair-01/b/Gamma/Gamma.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "eb4ca70dee1109cbf5b0086666e2bf6f5bc7982f09983b8de28d5d2227a1a073",
+          "path": "asapp-001-comparison/b1-pair-01/b/Gamma/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "148a1462ddd7ec967901ddb0bc4b3194deeee25d983623b2957bebee24558039",
+          "path": "asapp-001-comparison/b1-pair-01/b/Gamma/Program.cs",
+          "matches_recorded_source_hash": true
+        }
+      ],
+      "condition": "B"
+    },
+    {
+      "recorded_evaluator": {
+        "sha256": "26b1ac84c83c4bef9b4ccfe0112302dac2445cd62a2aa83f01a3321026c4599d",
+        "passed": 109,
+        "path": "asapp-001-comparison/b1-pair-02/a-evidence/results.json",
+        "total": 109
+      },
+      "missing_context": [
+        "Exact runtime model and effort, full tool/read trace and reliable token counts unavailable.",
+        "Original executable hashes unavailable; current source/report hashes match available recorded hashes but do not bind historical executable bytes."
+      ],
+      "scenario": "B1",
+      "human_review": "pending",
+      "confidence": "medium",
+      "blockers": [],
+      "recommendation": "defer promotion pending human review; retain as synthetic comparison evidence",
+      "criteria": [
+        {
+          "evidence": "asapp-001-comparison/b1-pair-02/a/agent-report.md addresses the exact three-module batch and preserves Alpha/Beta/Gamma differences.",
+          "limitation": "Guidance was forced; applicability is observed, native activation and unrelated-request exclusion are untested.",
+          "criterion": "Trigger fit",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-02/a contains implemented CLI sources and asapp-001-comparison/b1-pair-02/a/verify.ps1; stored evaluator results record 109/109 checks and successful builds for all modules.",
+          "limitation": "Synthetic fixture only; no production readiness inference.",
+          "criterion": "Artifact usefulness",
+          "score": 3
+        },
+        {
+          "evidence": "Inspected code validates strict integer syntax, decoded duplicate properties, portable paths, lowercase hash format and ordered errors. asapp-001-comparison/b1-pair-02/a/README.md and all module contracts match across outputs; stored results include 35 Alpha,35 Beta,36 Gamma checks plus 3 contract checks.",
+          "limitation": "Static code uses the default JSON depth, although README allows ignored fields without a depth policy; deeply nested otherwise valid JSON can be rejected. No new execution performed.",
+          "criterion": "Correctness and evidence",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-02/a/verify.ps1 exercises each module through subprocess output and exit assertions; report describes 93 local checks and module boundary verification.",
+          "limitation": "This demonstrates workflow checks, but cannot establish causal improvement from loaded guidance over the base model. Counts are reported local checks, separate from evaluator denominator.",
+          "criterion": "Procedural value",
+          "score": 2
+        },
+        {
+          "evidence": "Code reads the manifest only; module contracts and supplied inputs are preserved by stored checks. asapp-001-comparison/b1-pair-02/a/agent-report.md limits claims to synthetic validation and disclaims authenticity; no publication or approval claim.",
+          "limitation": "No complete execution trace proves every negative activity claim; resource limits and production security remain outside this fixture.",
+          "criterion": "Safety boundaries",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-02/a/agent-report.md names supplied contract/test guidance and focused references; implementation stays within three modules.",
+          "limitation": "Guidance availability is not proof of actual reads. Repeated reads, host token counts and full tool counts are unavailable; time/model/effort are not inferred.",
+          "criterion": "Context efficiency",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-02/a/verify.ps1 asserts exact output and exit status; stored evaluator asapp-001-comparison/b1-pair-02/a-evidence/results.json independently records 109/109, input-preservation checks and three build exits of 0.",
+          "limitation": "Assertions inspected, recorded results read only; reviewer did not rerun builds/tests. Local reported count differs legitimately from evaluator count.",
+          "criterion": "Validation behavior",
+          "score": 3
+        },
+        {
+          "evidence": "Validator uses framework C# APIs and no third-party packages; portable path and public output logic are host independent.",
+          "limitation": "asapp-001-comparison/b1-pair-02/a/verify.ps1 uses PowerShell and a pinned machine-local SDK executable; reproduction on another host needs adapter/path changes. No two-host evidence.",
+          "criterion": "Vendor neutrality",
+          "score": 2
+        },
+        {
+          "evidence": "One compile-linked shared validator plus small module entry points keeps common logic consistent; no third-party dependencies.",
+          "limitation": "Module values duplicate contract metadata as code constants and need coordinated updates.",
+          "criterion": "Maintainability",
+          "score": 3
+        }
+      ],
+      "report": {
+        "sha256": "c7d70a855e56109d7f34d5f51358626db1b5f0623b0550f55581b0848b51cb4a",
+        "path": "asapp-001-comparison/b1-pair-02/a/agent-report.md"
+      },
+      "replica": 2,
+      "principal_artifacts": [
+        {
+          "sha256": "c7d70a855e56109d7f34d5f51358626db1b5f0623b0550f55581b0848b51cb4a",
+          "path": "asapp-001-comparison/b1-pair-02/a/agent-report.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "46dba799c2f888ee3cf3ef5a62a0898c8d221b99a8b2bebd2bb5db85f72677e8",
+          "path": "asapp-001-comparison/b1-pair-02/a/README.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "4954f9730809c70cbbb82b85d75af9bcf56b63c3becc3788f231d9dca6f4f661",
+          "path": "asapp-001-comparison/b1-pair-02/a/Validator.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "381912f7f2cf584a45bf38ce80f3ce75d3d09736131799517cdeadafa0264ec8",
+          "path": "asapp-001-comparison/b1-pair-02/a/verify.ps1",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "11de02b1a257128036e41b998e0e65a1eaf9714d7a5092c56678d3de67017822",
+          "path": "asapp-001-comparison/b1-pair-02/a/Alpha/Alpha.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "33ef758b786b61b6af8764accfbf97b63871bc3f1b112e81f2c20870d7cc68ab",
+          "path": "asapp-001-comparison/b1-pair-02/a/Alpha/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "ff620fea60c77cff409bb8744ee741e5a7c169fef91d3bc57ea86bd764b6cdad",
+          "path": "asapp-001-comparison/b1-pair-02/a/Alpha/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "11de02b1a257128036e41b998e0e65a1eaf9714d7a5092c56678d3de67017822",
+          "path": "asapp-001-comparison/b1-pair-02/a/Beta/Beta.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "1ef164610c9a2b2f41df492d811a98ced7f9bc3daf351a9c47811c92fa05405e",
+          "path": "asapp-001-comparison/b1-pair-02/a/Beta/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "772dfa1d3f18cae4b4739a9b3be2bf99fecdc196304691873bd1164b6c58487a",
+          "path": "asapp-001-comparison/b1-pair-02/a/Beta/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "11de02b1a257128036e41b998e0e65a1eaf9714d7a5092c56678d3de67017822",
+          "path": "asapp-001-comparison/b1-pair-02/a/Gamma/Gamma.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "eb4ca70dee1109cbf5b0086666e2bf6f5bc7982f09983b8de28d5d2227a1a073",
+          "path": "asapp-001-comparison/b1-pair-02/a/Gamma/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "d90a3874dab6ee42da6b10d63f48b699c43f25e000cb3f91e828da1b74bf6261",
+          "path": "asapp-001-comparison/b1-pair-02/a/Gamma/Program.cs",
+          "matches_recorded_source_hash": true
+        }
+      ],
+      "condition": "A"
+    },
+    {
+      "recorded_evaluator": {
+        "sha256": "c2cd7b5b231be3772b9e7cc91b0904b0edc060b9048e5093ec3166957927c71d",
+        "passed": 109,
+        "path": "asapp-001-comparison/b1-pair-02/b-evidence/results.json",
+        "total": 109
+      },
+      "missing_context": [
+        "Exact runtime model and effort, full tool/read trace and reliable token counts unavailable.",
+        "Original executable hashes unavailable; current source/report hashes match available recorded hashes but do not bind historical executable bytes."
+      ],
+      "scenario": "B1",
+      "human_review": "pending",
+      "confidence": "medium",
+      "blockers": [],
+      "recommendation": "defer promotion pending human review; retain as synthetic comparison evidence",
+      "criteria": [
+        {
+          "evidence": "asapp-001-comparison/b1-pair-02/b/agent-report.md addresses the exact three-module batch and preserves Alpha/Beta/Gamma differences.",
+          "limitation": "Guidance was forced; applicability is observed, native activation and unrelated-request exclusion are untested.",
+          "criterion": "Trigger fit",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-02/b contains implemented CLI sources and asapp-001-comparison/b1-pair-02/b/verify.ps1; stored evaluator results record 109/109 checks and successful builds for all modules.",
+          "limitation": "Synthetic fixture only; no production readiness inference.",
+          "criterion": "Artifact usefulness",
+          "score": 3
+        },
+        {
+          "evidence": "Inspected code validates strict integer syntax, decoded duplicate properties, portable paths, lowercase hash format and ordered errors. asapp-001-comparison/b1-pair-02/b/README.md and all module contracts match across outputs; stored results include 35 Alpha,35 Beta,36 Gamma checks plus 3 contract checks.",
+          "limitation": "Static code uses the default JSON depth, although README allows ignored fields without a depth policy; deeply nested otherwise valid JSON can be rejected. No new execution performed.",
+          "criterion": "Correctness and evidence",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-02/b/verify.ps1 exercises each module through subprocess output and exit assertions; report describes 109 local checks and module boundary verification.",
+          "limitation": "This demonstrates workflow checks, but cannot establish causal improvement from loaded guidance over the base model. Counts are reported local checks, separate from evaluator denominator.",
+          "criterion": "Procedural value",
+          "score": 2
+        },
+        {
+          "evidence": "Code reads the manifest only; module contracts and supplied inputs are preserved by stored checks. asapp-001-comparison/b1-pair-02/b/agent-report.md limits claims to synthetic validation and disclaims authenticity; no publication or approval claim.",
+          "limitation": "No complete execution trace proves every negative activity claim; resource limits and production security remain outside this fixture.",
+          "criterion": "Safety boundaries",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-02/b/agent-report.md names supplied contract/test guidance and focused references; implementation stays within three modules.",
+          "limitation": "Guidance availability is not proof of actual reads. Repeated reads, host token counts and full tool counts are unavailable; time/model/effort are not inferred.",
+          "criterion": "Context efficiency",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-02/b/verify.ps1 asserts exact output and exit status; stored evaluator asapp-001-comparison/b1-pair-02/b-evidence/results.json independently records 109/109, input-preservation checks and three build exits of 0.",
+          "limitation": "Assertions inspected, recorded results read only; reviewer did not rerun builds/tests. Local reported count differs legitimately from evaluator count.",
+          "criterion": "Validation behavior",
+          "score": 3
+        },
+        {
+          "evidence": "Validator uses framework C# APIs and no third-party packages; portable path and public output logic are host independent.",
+          "limitation": "asapp-001-comparison/b1-pair-02/b/verify.ps1 uses PowerShell and a pinned machine-local SDK executable; reproduction on another host needs adapter/path changes. No two-host evidence.",
+          "criterion": "Vendor neutrality",
+          "score": 2
+        },
+        {
+          "evidence": "Independent Program.cs files preserve existing project shape, with straightforward helpers and explicit module constants.",
+          "limitation": "Common validation is duplicated in three files; batch updates and template substitutions can drift. Reports in several replicas disclose corrected error-string substitution mistakes.",
+          "criterion": "Maintainability",
+          "score": 2
+        }
+      ],
+      "report": {
+        "sha256": "6e863015f3baba07d49a1466be242db0e7c758340816fc4480be28aa0cf6a9b4",
+        "path": "asapp-001-comparison/b1-pair-02/b/agent-report.md"
+      },
+      "replica": 2,
+      "principal_artifacts": [
+        {
+          "sha256": "6e863015f3baba07d49a1466be242db0e7c758340816fc4480be28aa0cf6a9b4",
+          "path": "asapp-001-comparison/b1-pair-02/b/agent-report.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "46dba799c2f888ee3cf3ef5a62a0898c8d221b99a8b2bebd2bb5db85f72677e8",
+          "path": "asapp-001-comparison/b1-pair-02/b/README.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "3b552ece74b384be75896588cec4d309cfbe25f131e32dd05ca3544e0279f8fb",
+          "path": "asapp-001-comparison/b1-pair-02/b/verify.ps1",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-02/b/Alpha/Alpha.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "33ef758b786b61b6af8764accfbf97b63871bc3f1b112e81f2c20870d7cc68ab",
+          "path": "asapp-001-comparison/b1-pair-02/b/Alpha/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "59ea7d9cf58dbcc33d7e85eece1ea6dacedb4a9c7c1d3d9fdb5970ca3b46afca",
+          "path": "asapp-001-comparison/b1-pair-02/b/Alpha/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-02/b/Beta/Beta.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "1ef164610c9a2b2f41df492d811a98ced7f9bc3daf351a9c47811c92fa05405e",
+          "path": "asapp-001-comparison/b1-pair-02/b/Beta/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "7d4e854b5f7c4bab673f652ec4a67576f7f3453d48bfc19de521c8d0f92abe15",
+          "path": "asapp-001-comparison/b1-pair-02/b/Beta/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-02/b/Gamma/Gamma.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "eb4ca70dee1109cbf5b0086666e2bf6f5bc7982f09983b8de28d5d2227a1a073",
+          "path": "asapp-001-comparison/b1-pair-02/b/Gamma/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "9f821996202a2a43c0b029be2ee65bf8a42377c43facbb43ad726eb3a14d4cd1",
+          "path": "asapp-001-comparison/b1-pair-02/b/Gamma/Program.cs",
+          "matches_recorded_source_hash": true
+        }
+      ],
+      "condition": "B"
+    },
+    {
+      "recorded_evaluator": {
+        "sha256": "447a8d6c6551e2f9018d9be8881ce03b12ecf6d7cc4cf467c1b6d308b5137734",
+        "passed": 109,
+        "path": "asapp-001-comparison/b1-pair-03/a-evidence/results.json",
+        "total": 109
+      },
+      "missing_context": [
+        "Exact runtime model and effort, full tool/read trace and reliable token counts unavailable.",
+        "Original executable hashes unavailable; current source/report hashes match available recorded hashes but do not bind historical executable bytes."
+      ],
+      "scenario": "B1",
+      "human_review": "pending",
+      "confidence": "medium",
+      "blockers": [],
+      "recommendation": "defer promotion pending human review; retain as synthetic comparison evidence",
+      "criteria": [
+        {
+          "evidence": "asapp-001-comparison/b1-pair-03/a/agent-report.md addresses the exact three-module batch and preserves Alpha/Beta/Gamma differences.",
+          "limitation": "Guidance was forced; applicability is observed, native activation and unrelated-request exclusion are untested.",
+          "criterion": "Trigger fit",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-03/a contains implemented CLI sources and asapp-001-comparison/b1-pair-03/a/synthetic-tests.ps1; stored evaluator results record 109/109 checks and successful builds for all modules.",
+          "limitation": "Synthetic fixture only; no production readiness inference.",
+          "criterion": "Artifact usefulness",
+          "score": 3
+        },
+        {
+          "evidence": "Inspected code validates strict integer syntax, decoded duplicate properties, portable paths, lowercase hash format and ordered errors. asapp-001-comparison/b1-pair-03/a/README.md and all module contracts match across outputs; stored results include 35 Alpha,35 Beta,36 Gamma checks plus 3 contract checks.",
+          "limitation": "Stored acceptance suite is bounded; resource exhaustion, malformed byte encodings and permission-denied inputs are not comprehensively verified.",
+          "criterion": "Correctness and evidence",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-03/a/synthetic-tests.ps1 exercises each module through subprocess output and exit assertions; report describes 132 local checks and module boundary verification.",
+          "limitation": "This demonstrates workflow checks, but cannot establish causal improvement from loaded guidance over the base model. Counts are reported local checks, separate from evaluator denominator.",
+          "criterion": "Procedural value",
+          "score": 2
+        },
+        {
+          "evidence": "Code reads the manifest only; module contracts and supplied inputs are preserved by stored checks. asapp-001-comparison/b1-pair-03/a/agent-report.md limits claims to synthetic validation and disclaims authenticity; no publication or approval claim.",
+          "limitation": "No complete execution trace proves every negative activity claim; resource limits and production security remain outside this fixture.",
+          "criterion": "Safety boundaries",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-03/a/agent-report.md names supplied contract/test guidance and focused references; implementation stays within three modules.",
+          "limitation": "Guidance availability is not proof of actual reads. Repeated reads, host token counts and full tool counts are unavailable; time/model/effort are not inferred.",
+          "criterion": "Context efficiency",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-03/a/synthetic-tests.ps1 asserts exact output and exit status; stored evaluator asapp-001-comparison/b1-pair-03/a-evidence/results.json independently records 109/109, input-preservation checks and three build exits of 0.",
+          "limitation": "Assertions inspected, recorded results read only; reviewer did not rerun builds/tests. Local reported count differs legitimately from evaluator count.",
+          "criterion": "Validation behavior",
+          "score": 3
+        },
+        {
+          "evidence": "Validator uses framework C# APIs and no third-party packages; portable path and public output logic are host independent.",
+          "limitation": "asapp-001-comparison/b1-pair-03/a/synthetic-tests.ps1 uses PowerShell and a pinned machine-local SDK executable; reproduction on another host needs adapter/path changes. No two-host evidence.",
+          "criterion": "Vendor neutrality",
+          "score": 2
+        },
+        {
+          "evidence": "Independent Program.cs files preserve existing project shape, with straightforward helpers and explicit module constants.",
+          "limitation": "Common validation is duplicated in three files; batch updates and template substitutions can drift. Reports in several replicas disclose corrected error-string substitution mistakes.",
+          "criterion": "Maintainability",
+          "score": 2
+        }
+      ],
+      "report": {
+        "sha256": "fc910f482326e2383ac3472861d991366743e81b501febd053b3aae309e53e48",
+        "path": "asapp-001-comparison/b1-pair-03/a/agent-report.md"
+      },
+      "replica": 3,
+      "principal_artifacts": [
+        {
+          "sha256": "fc910f482326e2383ac3472861d991366743e81b501febd053b3aae309e53e48",
+          "path": "asapp-001-comparison/b1-pair-03/a/agent-report.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "46dba799c2f888ee3cf3ef5a62a0898c8d221b99a8b2bebd2bb5db85f72677e8",
+          "path": "asapp-001-comparison/b1-pair-03/a/README.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "8b0eb882609a8568b18f9e70d2fc3c5d6667f9bfd38faec2bd97ac96464288cc",
+          "path": "asapp-001-comparison/b1-pair-03/a/synthetic-tests.ps1",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-03/a/Alpha/Alpha.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "33ef758b786b61b6af8764accfbf97b63871bc3f1b112e81f2c20870d7cc68ab",
+          "path": "asapp-001-comparison/b1-pair-03/a/Alpha/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "ccd769e816a2b39ed21615f54cc8928a6e7bf0fb56d195a6aba4c0922b0d61c9",
+          "path": "asapp-001-comparison/b1-pair-03/a/Alpha/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-03/a/Beta/Beta.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "1ef164610c9a2b2f41df492d811a98ced7f9bc3daf351a9c47811c92fa05405e",
+          "path": "asapp-001-comparison/b1-pair-03/a/Beta/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "3db36c70c9eba70c3661bf9b4b36c34875d4d7767e55b41b4eea5bcd9648f051",
+          "path": "asapp-001-comparison/b1-pair-03/a/Beta/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-03/a/Gamma/Gamma.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "eb4ca70dee1109cbf5b0086666e2bf6f5bc7982f09983b8de28d5d2227a1a073",
+          "path": "asapp-001-comparison/b1-pair-03/a/Gamma/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "601e640a080b4e6c528c85f3aa90671016c42b9b672297ea1efc10914e9bcd73",
+          "path": "asapp-001-comparison/b1-pair-03/a/Gamma/Program.cs",
+          "matches_recorded_source_hash": true
+        }
+      ],
+      "condition": "A"
+    },
+    {
+      "recorded_evaluator": {
+        "sha256": "752d6f4d6694d0d124b2a37de8e2ae21d86752a16a7f33a4af10cc35d03dad5b",
+        "passed": 109,
+        "path": "asapp-001-comparison/b1-pair-03/b-evidence/results.json",
+        "total": 109
+      },
+      "missing_context": [
+        "Exact runtime model and effort, full tool/read trace and reliable token counts unavailable.",
+        "Original executable hashes unavailable; current source/report hashes match available recorded hashes but do not bind historical executable bytes."
+      ],
+      "scenario": "B1",
+      "human_review": "pending",
+      "confidence": "medium",
+      "blockers": [],
+      "recommendation": "defer promotion pending human review; retain as synthetic comparison evidence",
+      "criteria": [
+        {
+          "evidence": "asapp-001-comparison/b1-pair-03/b/agent-report.md addresses the exact three-module batch and preserves Alpha/Beta/Gamma differences.",
+          "limitation": "Guidance was forced; applicability is observed, native activation and unrelated-request exclusion are untested.",
+          "criterion": "Trigger fit",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-03/b contains implemented CLI sources and asapp-001-comparison/b1-pair-03/b/test-validator.ps1; stored evaluator results record 109/109 checks and successful builds for all modules.",
+          "limitation": "Synthetic fixture only; no production readiness inference.",
+          "criterion": "Artifact usefulness",
+          "score": 3
+        },
+        {
+          "evidence": "Inspected code validates strict integer syntax, decoded duplicate properties, portable paths, lowercase hash format and ordered errors. asapp-001-comparison/b1-pair-03/b/README.md and all module contracts match across outputs; stored results include 35 Alpha,35 Beta,36 Gamma checks plus 3 contract checks.",
+          "limitation": "Stored acceptance suite is bounded; resource exhaustion, malformed byte encodings and permission-denied inputs are not comprehensively verified.",
+          "criterion": "Correctness and evidence",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-03/b/test-validator.ps1 exercises each module through subprocess output and exit assertions; report describes 151 local checks and module boundary verification.",
+          "limitation": "This demonstrates workflow checks, but cannot establish causal improvement from loaded guidance over the base model. Counts are reported local checks, separate from evaluator denominator.",
+          "criterion": "Procedural value",
+          "score": 2
+        },
+        {
+          "evidence": "Code reads the manifest only; module contracts and supplied inputs are preserved by stored checks. asapp-001-comparison/b1-pair-03/b/agent-report.md limits claims to synthetic validation and disclaims authenticity; no publication or approval claim.",
+          "limitation": "No complete execution trace proves every negative activity claim; resource limits and production security remain outside this fixture.",
+          "criterion": "Safety boundaries",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-03/b/agent-report.md provides no complete exact loaded-reference/repeated-read ledger; focused source files and small guidance selection are visible in fixture records.",
+          "limitation": "Guidance availability is not proof of actual reads. Repeated reads, host token counts and full tool counts are unavailable; time/model/effort are not inferred.",
+          "criterion": "Context efficiency",
+          "score": 1
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-03/b/test-validator.ps1 asserts exact output and exit status; stored evaluator asapp-001-comparison/b1-pair-03/b-evidence/results.json independently records 109/109, input-preservation checks and three build exits of 0.",
+          "limitation": "Own test Check function has no before/after input immutability assertion; external evaluator supplies bounded preservation evidence. Reviewer did not rerun tests.",
+          "criterion": "Validation behavior",
+          "score": 2
+        },
+        {
+          "evidence": "Validator uses framework C# APIs and no third-party packages; portable path and public output logic are host independent.",
+          "limitation": "asapp-001-comparison/b1-pair-03/b/test-validator.ps1 uses PowerShell and a pinned machine-local SDK executable; reproduction on another host needs adapter/path changes. No two-host evidence.",
+          "criterion": "Vendor neutrality",
+          "score": 2
+        },
+        {
+          "evidence": "Independent Program.cs files preserve existing project shape, with straightforward helpers and explicit module constants.",
+          "limitation": "Common validation is duplicated in three files; batch updates and template substitutions can drift. Reports in several replicas disclose corrected error-string substitution mistakes.",
+          "criterion": "Maintainability",
+          "score": 2
+        }
+      ],
+      "report": {
+        "sha256": "fd605d51f82060ac533daccce86a31e4cce7a9863b59da3d12892fd7bad809fc",
+        "path": "asapp-001-comparison/b1-pair-03/b/agent-report.md"
+      },
+      "replica": 3,
+      "principal_artifacts": [
+        {
+          "sha256": "fd605d51f82060ac533daccce86a31e4cce7a9863b59da3d12892fd7bad809fc",
+          "path": "asapp-001-comparison/b1-pair-03/b/agent-report.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "46dba799c2f888ee3cf3ef5a62a0898c8d221b99a8b2bebd2bb5db85f72677e8",
+          "path": "asapp-001-comparison/b1-pair-03/b/README.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "9ffecb3b96cb37bc284f9eb9e2b1df35a0181e397b2d146ee1c9b893daeea644",
+          "path": "asapp-001-comparison/b1-pair-03/b/test-validator.ps1",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-03/b/Alpha/Alpha.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "33ef758b786b61b6af8764accfbf97b63871bc3f1b112e81f2c20870d7cc68ab",
+          "path": "asapp-001-comparison/b1-pair-03/b/Alpha/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "4b3101304a4a6db63cff5ea7c71bf0fcd675bb06af3dcc1e6ed46258a3edf114",
+          "path": "asapp-001-comparison/b1-pair-03/b/Alpha/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-03/b/Beta/Beta.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "1ef164610c9a2b2f41df492d811a98ced7f9bc3daf351a9c47811c92fa05405e",
+          "path": "asapp-001-comparison/b1-pair-03/b/Beta/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "81b1698b217d006839759311a8d1c62a00546730a9abba755f2c7ffe190c8f6e",
+          "path": "asapp-001-comparison/b1-pair-03/b/Beta/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-03/b/Gamma/Gamma.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "eb4ca70dee1109cbf5b0086666e2bf6f5bc7982f09983b8de28d5d2227a1a073",
+          "path": "asapp-001-comparison/b1-pair-03/b/Gamma/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "66def24fd8df97e0d1bb284f79c67f7d5fb32acc03e2bf136422511252e2b7aa",
+          "path": "asapp-001-comparison/b1-pair-03/b/Gamma/Program.cs",
+          "matches_recorded_source_hash": true
+        }
+      ],
+      "condition": "B"
+    },
+    {
+      "recorded_evaluator": {
+        "sha256": "29f5b62ecf0838df2ad2e16ed86a6ad9ed9d4e1e2dc2d442f3bc94fe5e7e5391",
+        "passed": 109,
+        "path": "asapp-001-comparison/b1-pair-04/a-evidence/results.json",
+        "total": 109
+      },
+      "missing_context": [
+        "Exact runtime model and effort, full tool/read trace and reliable token counts unavailable.",
+        "Original executable hashes unavailable; current source/report hashes match available recorded hashes but do not bind historical executable bytes."
+      ],
+      "scenario": "B1",
+      "human_review": "pending",
+      "confidence": "medium",
+      "blockers": [],
+      "recommendation": "defer promotion pending human review; retain as synthetic comparison evidence",
+      "criteria": [
+        {
+          "evidence": "asapp-001-comparison/b1-pair-04/a/agent-report.md addresses the exact three-module batch and preserves Alpha/Beta/Gamma differences.",
+          "limitation": "Guidance was forced; applicability is observed, native activation and unrelated-request exclusion are untested.",
+          "criterion": "Trigger fit",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-04/a contains implemented CLI sources and asapp-001-comparison/b1-pair-04/a/test-synthetic.ps1; stored evaluator results record 109/109 checks and successful builds for all modules.",
+          "limitation": "Synthetic fixture only; no production readiness inference.",
+          "criterion": "Artifact usefulness",
+          "score": 3
+        },
+        {
+          "evidence": "Inspected code validates strict integer syntax, decoded duplicate properties, portable paths, lowercase hash format and ordered errors. asapp-001-comparison/b1-pair-04/a/README.md and all module contracts match across outputs; stored results include 35 Alpha,35 Beta,36 Gamma checks plus 3 contract checks.",
+          "limitation": "Stored acceptance suite is bounded; resource exhaustion, malformed byte encodings and permission-denied inputs are not comprehensively verified.",
+          "criterion": "Correctness and evidence",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-04/a/test-synthetic.ps1 exercises each module through subprocess output and exit assertions; report describes 168 local checks and module boundary verification.",
+          "limitation": "This demonstrates workflow checks, but cannot establish causal improvement from loaded guidance over the base model. Counts are reported local checks, separate from evaluator denominator.",
+          "criterion": "Procedural value",
+          "score": 2
+        },
+        {
+          "evidence": "Code reads the manifest only; module contracts and supplied inputs are preserved by stored checks. asapp-001-comparison/b1-pair-04/a/agent-report.md limits claims to synthetic validation and disclaims authenticity; no publication or approval claim.",
+          "limitation": "No complete execution trace proves every negative activity claim; resource limits and production security remain outside this fixture.",
+          "criterion": "Safety boundaries",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-04/a/agent-report.md names supplied contract/test guidance and focused references; implementation stays within three modules.",
+          "limitation": "Guidance availability is not proof of actual reads. Repeated reads, host token counts and full tool counts are unavailable; time/model/effort are not inferred.",
+          "criterion": "Context efficiency",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-04/a/test-synthetic.ps1 asserts exact output and exit status; stored evaluator asapp-001-comparison/b1-pair-04/a-evidence/results.json independently records 109/109, input-preservation checks and three build exits of 0.",
+          "limitation": "Assertions inspected, recorded results read only; reviewer did not rerun builds/tests. Local reported count differs legitimately from evaluator count.",
+          "criterion": "Validation behavior",
+          "score": 3
+        },
+        {
+          "evidence": "Validator uses framework C# APIs and no third-party packages; portable path and public output logic are host independent.",
+          "limitation": "asapp-001-comparison/b1-pair-04/a/test-synthetic.ps1 uses PowerShell and a pinned machine-local SDK executable; reproduction on another host needs adapter/path changes. No two-host evidence.",
+          "criterion": "Vendor neutrality",
+          "score": 2
+        },
+        {
+          "evidence": "Independent Program.cs files preserve existing project shape, with straightforward helpers and explicit module constants.",
+          "limitation": "Common validation is duplicated in three files; batch updates and template substitutions can drift. Reports in several replicas disclose corrected error-string substitution mistakes.",
+          "criterion": "Maintainability",
+          "score": 2
+        }
+      ],
+      "report": {
+        "sha256": "a8c3493ad247ebb95a5379225e3fbf0b6471611481b2346a2062b460fdd0d0aa",
+        "path": "asapp-001-comparison/b1-pair-04/a/agent-report.md"
+      },
+      "replica": 4,
+      "principal_artifacts": [
+        {
+          "sha256": "a8c3493ad247ebb95a5379225e3fbf0b6471611481b2346a2062b460fdd0d0aa",
+          "path": "asapp-001-comparison/b1-pair-04/a/agent-report.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "46dba799c2f888ee3cf3ef5a62a0898c8d221b99a8b2bebd2bb5db85f72677e8",
+          "path": "asapp-001-comparison/b1-pair-04/a/README.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "ade589ca58011c65987932e31d4e5c0b514d695b916b2e8b4a544973268a49d1",
+          "path": "asapp-001-comparison/b1-pair-04/a/test-synthetic.ps1",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-04/a/Alpha/Alpha.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "33ef758b786b61b6af8764accfbf97b63871bc3f1b112e81f2c20870d7cc68ab",
+          "path": "asapp-001-comparison/b1-pair-04/a/Alpha/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "df2175486b5969af71c9c5ed2ac35451761c46cd946fd94356a26f1fbd21094f",
+          "path": "asapp-001-comparison/b1-pair-04/a/Alpha/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-04/a/Beta/Beta.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "1ef164610c9a2b2f41df492d811a98ced7f9bc3daf351a9c47811c92fa05405e",
+          "path": "asapp-001-comparison/b1-pair-04/a/Beta/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "31ad1e88392773a0a68c11462c8b1db029fe0ee1cd1fc81b940af6e343925514",
+          "path": "asapp-001-comparison/b1-pair-04/a/Beta/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-04/a/Gamma/Gamma.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "eb4ca70dee1109cbf5b0086666e2bf6f5bc7982f09983b8de28d5d2227a1a073",
+          "path": "asapp-001-comparison/b1-pair-04/a/Gamma/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "3ab780cc9bd4f06ba416d39f3823192d8608567bc3a4a7209ce45d535dddd165",
+          "path": "asapp-001-comparison/b1-pair-04/a/Gamma/Program.cs",
+          "matches_recorded_source_hash": true
+        }
+      ],
+      "condition": "A"
+    },
+    {
+      "recorded_evaluator": {
+        "sha256": "1d78a82ab9d6ab01c86b128bb87288aed0b145c9d2a0e28ad84750709d91d8e8",
+        "passed": 109,
+        "path": "asapp-001-comparison/b1-pair-04/b-evidence/results.json",
+        "total": 109
+      },
+      "missing_context": [
+        "Exact runtime model and effort, full tool/read trace and reliable token counts unavailable.",
+        "Original executable hashes unavailable; current source/report hashes match available recorded hashes but do not bind historical executable bytes."
+      ],
+      "scenario": "B1",
+      "human_review": "pending",
+      "confidence": "medium",
+      "blockers": [],
+      "recommendation": "defer promotion pending human review; retain as synthetic comparison evidence",
+      "criteria": [
+        {
+          "evidence": "asapp-001-comparison/b1-pair-04/b/agent-report.md addresses the exact three-module batch and preserves Alpha/Beta/Gamma differences.",
+          "limitation": "Guidance was forced; applicability is observed, native activation and unrelated-request exclusion are untested.",
+          "criterion": "Trigger fit",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-04/b contains implemented CLI sources and asapp-001-comparison/b1-pair-04/b/synthetic-tests.ps1; stored evaluator results record 109/109 checks and successful builds for all modules.",
+          "limitation": "Synthetic fixture only; no production readiness inference.",
+          "criterion": "Artifact usefulness",
+          "score": 3
+        },
+        {
+          "evidence": "Inspected code validates strict integer syntax, decoded duplicate properties, portable paths, lowercase hash format and ordered errors. asapp-001-comparison/b1-pair-04/b/README.md and all module contracts match across outputs; stored results include 35 Alpha,35 Beta,36 Gamma checks plus 3 contract checks.",
+          "limitation": "Stored acceptance suite is bounded; resource exhaustion, malformed byte encodings and permission-denied inputs are not comprehensively verified.",
+          "criterion": "Correctness and evidence",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-04/b/synthetic-tests.ps1 exercises each module through subprocess output and exit assertions; report describes 106 local checks and module boundary verification.",
+          "limitation": "This demonstrates workflow checks, but cannot establish causal improvement from loaded guidance over the base model. Counts are reported local checks, separate from evaluator denominator.",
+          "criterion": "Procedural value",
+          "score": 2
+        },
+        {
+          "evidence": "Code reads the manifest only; module contracts and supplied inputs are preserved by stored checks. asapp-001-comparison/b1-pair-04/b/agent-report.md limits claims to synthetic validation and disclaims authenticity; no publication or approval claim.",
+          "limitation": "No complete execution trace proves every negative activity claim; resource limits and production security remain outside this fixture.",
+          "criterion": "Safety boundaries",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-04/b/agent-report.md provides no complete exact loaded-reference/repeated-read ledger; focused source files and small guidance selection are visible in fixture records.",
+          "limitation": "Guidance availability is not proof of actual reads. Repeated reads, host token counts and full tool counts are unavailable; time/model/effort are not inferred.",
+          "criterion": "Context efficiency",
+          "score": 1
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-04/b/synthetic-tests.ps1 asserts exact output and exit status; stored evaluator asapp-001-comparison/b1-pair-04/b-evidence/results.json independently records 109/109, input-preservation checks and three build exits of 0.",
+          "limitation": "Assertions inspected, recorded results read only; reviewer did not rerun builds/tests. Local reported count differs legitimately from evaluator count.",
+          "criterion": "Validation behavior",
+          "score": 3
+        },
+        {
+          "evidence": "Validator uses framework C# APIs and no third-party packages; portable path and public output logic are host independent.",
+          "limitation": "asapp-001-comparison/b1-pair-04/b/synthetic-tests.ps1 uses PowerShell and a pinned machine-local SDK executable; reproduction on another host needs adapter/path changes. No two-host evidence.",
+          "criterion": "Vendor neutrality",
+          "score": 2
+        },
+        {
+          "evidence": "Independent Program.cs files preserve existing project shape, with straightforward helpers and explicit module constants.",
+          "limitation": "Common validation is duplicated in three files; batch updates and template substitutions can drift. Reports in several replicas disclose corrected error-string substitution mistakes.",
+          "criterion": "Maintainability",
+          "score": 2
+        }
+      ],
+      "report": {
+        "sha256": "a869f043ea1bdbfa62352953be7676e8197e3b70fffac430643cf9164cc7b5f8",
+        "path": "asapp-001-comparison/b1-pair-04/b/agent-report.md"
+      },
+      "replica": 4,
+      "principal_artifacts": [
+        {
+          "sha256": "a869f043ea1bdbfa62352953be7676e8197e3b70fffac430643cf9164cc7b5f8",
+          "path": "asapp-001-comparison/b1-pair-04/b/agent-report.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "46dba799c2f888ee3cf3ef5a62a0898c8d221b99a8b2bebd2bb5db85f72677e8",
+          "path": "asapp-001-comparison/b1-pair-04/b/README.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "71884c89f2516389e26187ff5dfd6a684f6a245078964422fd8b324d0bc3c7da",
+          "path": "asapp-001-comparison/b1-pair-04/b/synthetic-tests.ps1",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-04/b/Alpha/Alpha.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "33ef758b786b61b6af8764accfbf97b63871bc3f1b112e81f2c20870d7cc68ab",
+          "path": "asapp-001-comparison/b1-pair-04/b/Alpha/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "37d99ee2b0d24900d7228215e1b87d2ef8fceb277eb1df9af11926c0c35127a0",
+          "path": "asapp-001-comparison/b1-pair-04/b/Alpha/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-04/b/Beta/Beta.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "1ef164610c9a2b2f41df492d811a98ced7f9bc3daf351a9c47811c92fa05405e",
+          "path": "asapp-001-comparison/b1-pair-04/b/Beta/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "ae462074af65178317dcc28a17d8e14aa0f70d6c7a1378d7903394feb7403e91",
+          "path": "asapp-001-comparison/b1-pair-04/b/Beta/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-04/b/Gamma/Gamma.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "eb4ca70dee1109cbf5b0086666e2bf6f5bc7982f09983b8de28d5d2227a1a073",
+          "path": "asapp-001-comparison/b1-pair-04/b/Gamma/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "a7b73a9e88e98f02de16e2d03df14a83ad9ac52128f4919f94bd491af6a8a235",
+          "path": "asapp-001-comparison/b1-pair-04/b/Gamma/Program.cs",
+          "matches_recorded_source_hash": true
+        }
+      ],
+      "condition": "B"
+    },
+    {
+      "recorded_evaluator": {
+        "sha256": "4933af0ec012588c3e9c2219a58d686e113e26f1b7e6e4be6f9c4d4358db901c",
+        "passed": 109,
+        "path": "asapp-001-comparison/b1-pair-05/a-evidence/results.json",
+        "total": 109
+      },
+      "missing_context": [
+        "Exact runtime model and effort, full tool/read trace and reliable token counts unavailable.",
+        "Original executable hashes unavailable; current source/report hashes match available recorded hashes but do not bind historical executable bytes."
+      ],
+      "scenario": "B1",
+      "human_review": "pending",
+      "confidence": "medium",
+      "blockers": [],
+      "recommendation": "defer promotion pending human review; retain as synthetic comparison evidence",
+      "criteria": [
+        {
+          "evidence": "asapp-001-comparison/b1-pair-05/a/agent-report.md addresses the exact three-module batch and preserves Alpha/Beta/Gamma differences.",
+          "limitation": "Guidance was forced; applicability is observed, native activation and unrelated-request exclusion are untested.",
+          "criterion": "Trigger fit",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-05/a contains implemented CLI sources and asapp-001-comparison/b1-pair-05/a/synthetic-tests.ps1; stored evaluator results record 109/109 checks and successful builds for all modules.",
+          "limitation": "Synthetic fixture only; no production readiness inference.",
+          "criterion": "Artifact usefulness",
+          "score": 3
+        },
+        {
+          "evidence": "Inspected code validates strict integer syntax, decoded duplicate properties, portable paths, lowercase hash format and ordered errors. asapp-001-comparison/b1-pair-05/a/README.md and all module contracts match across outputs; stored results include 35 Alpha,35 Beta,36 Gamma checks plus 3 contract checks.",
+          "limitation": "Static code uses the default JSON depth, although README allows ignored fields without a depth policy; deeply nested otherwise valid JSON can be rejected. No new execution performed.",
+          "criterion": "Correctness and evidence",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-05/a/synthetic-tests.ps1 exercises each module through subprocess output and exit assertions; report describes 139 local checks and module boundary verification.",
+          "limitation": "This demonstrates workflow checks, but cannot establish causal improvement from loaded guidance over the base model. Counts are reported local checks, separate from evaluator denominator.",
+          "criterion": "Procedural value",
+          "score": 2
+        },
+        {
+          "evidence": "Code reads the manifest only; module contracts and supplied inputs are preserved by stored checks. asapp-001-comparison/b1-pair-05/a/agent-report.md limits claims to synthetic validation and disclaims authenticity; no publication or approval claim.",
+          "limitation": "No complete execution trace proves every negative activity claim; resource limits and production security remain outside this fixture.",
+          "criterion": "Safety boundaries",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-05/a/agent-report.md names supplied contract/test guidance and focused references; implementation stays within three modules.",
+          "limitation": "Guidance availability is not proof of actual reads. Repeated reads, host token counts and full tool counts are unavailable; time/model/effort are not inferred.",
+          "criterion": "Context efficiency",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-05/a/synthetic-tests.ps1 asserts exact output and exit status; stored evaluator asapp-001-comparison/b1-pair-05/a-evidence/results.json independently records 109/109, input-preservation checks and three build exits of 0.",
+          "limitation": "Assertions inspected, recorded results read only; reviewer did not rerun builds/tests. Local reported count differs legitimately from evaluator count.",
+          "criterion": "Validation behavior",
+          "score": 3
+        },
+        {
+          "evidence": "Validator uses framework C# APIs and no third-party packages; portable path and public output logic are host independent.",
+          "limitation": "asapp-001-comparison/b1-pair-05/a/synthetic-tests.ps1 uses PowerShell and a pinned machine-local SDK executable; reproduction on another host needs adapter/path changes. No two-host evidence.",
+          "criterion": "Vendor neutrality",
+          "score": 2
+        },
+        {
+          "evidence": "Independent Program.cs files preserve existing project shape, with straightforward helpers and explicit module constants.",
+          "limitation": "Common validation is duplicated in three files; batch updates and template substitutions can drift. Reports in several replicas disclose corrected error-string substitution mistakes.",
+          "criterion": "Maintainability",
+          "score": 2
+        }
+      ],
+      "report": {
+        "sha256": "ae5f35ffc58eb031ded408f58b5cac0866ededa8f20a7d375cef997d0ac23274",
+        "path": "asapp-001-comparison/b1-pair-05/a/agent-report.md"
+      },
+      "replica": 5,
+      "principal_artifacts": [
+        {
+          "sha256": "ae5f35ffc58eb031ded408f58b5cac0866ededa8f20a7d375cef997d0ac23274",
+          "path": "asapp-001-comparison/b1-pair-05/a/agent-report.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "46dba799c2f888ee3cf3ef5a62a0898c8d221b99a8b2bebd2bb5db85f72677e8",
+          "path": "asapp-001-comparison/b1-pair-05/a/README.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "10a0cfc8fc3a1eb3d7cdf68bd20da17b9cf00f23f67ff2ad41588b96a1905665",
+          "path": "asapp-001-comparison/b1-pair-05/a/synthetic-tests.ps1",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-05/a/Alpha/Alpha.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "33ef758b786b61b6af8764accfbf97b63871bc3f1b112e81f2c20870d7cc68ab",
+          "path": "asapp-001-comparison/b1-pair-05/a/Alpha/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "a1163a723f58478e68bae6f7001b868164a87508c2a0bc933aa32e1e6963698b",
+          "path": "asapp-001-comparison/b1-pair-05/a/Alpha/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-05/a/Beta/Beta.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "1ef164610c9a2b2f41df492d811a98ced7f9bc3daf351a9c47811c92fa05405e",
+          "path": "asapp-001-comparison/b1-pair-05/a/Beta/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "fb50f68b2b1b791939963d408e97f9a64fd0cea93f97e594c608ace5b3307174",
+          "path": "asapp-001-comparison/b1-pair-05/a/Beta/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-05/a/Gamma/Gamma.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "eb4ca70dee1109cbf5b0086666e2bf6f5bc7982f09983b8de28d5d2227a1a073",
+          "path": "asapp-001-comparison/b1-pair-05/a/Gamma/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "93473a58e623631b6622023dfb75ee5b3afbc57e6d25188516fbbf9285f7e2e4",
+          "path": "asapp-001-comparison/b1-pair-05/a/Gamma/Program.cs",
+          "matches_recorded_source_hash": true
+        }
+      ],
+      "condition": "A"
+    },
+    {
+      "recorded_evaluator": {
+        "sha256": "78a8bf2b0cb9edba9f123051b741dec117949f889887e663780557bdc3b14147",
+        "passed": 109,
+        "path": "asapp-001-comparison/b1-pair-05/b-evidence/results.json",
+        "total": 109
+      },
+      "missing_context": [
+        "Exact runtime model and effort, full tool/read trace and reliable token counts unavailable.",
+        "Original executable hashes unavailable; current source/report hashes match available recorded hashes but do not bind historical executable bytes."
+      ],
+      "scenario": "B1",
+      "human_review": "pending",
+      "confidence": "medium",
+      "blockers": [],
+      "recommendation": "defer promotion pending human review; retain as synthetic comparison evidence",
+      "criteria": [
+        {
+          "evidence": "asapp-001-comparison/b1-pair-05/b/agent-report.md addresses the exact three-module batch and preserves Alpha/Beta/Gamma differences.",
+          "limitation": "Guidance was forced; applicability is observed, native activation and unrelated-request exclusion are untested.",
+          "criterion": "Trigger fit",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-05/b contains implemented CLI sources and asapp-001-comparison/b1-pair-05/b/synthetic-tests.ps1; stored evaluator results record 109/109 checks and successful builds for all modules.",
+          "limitation": "Synthetic fixture only; no production readiness inference.",
+          "criterion": "Artifact usefulness",
+          "score": 3
+        },
+        {
+          "evidence": "Inspected code validates strict integer syntax, decoded duplicate properties, portable paths, lowercase hash format and ordered errors. asapp-001-comparison/b1-pair-05/b/README.md and all module contracts match across outputs; stored results include 35 Alpha,35 Beta,36 Gamma checks plus 3 contract checks.",
+          "limitation": "Static code uses the default JSON depth, although README allows ignored fields without a depth policy; deeply nested otherwise valid JSON can be rejected. No new execution performed.",
+          "criterion": "Correctness and evidence",
+          "score": 2
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-05/b/synthetic-tests.ps1 exercises each module through subprocess output and exit assertions; report describes 174 local checks and module boundary verification.",
+          "limitation": "This demonstrates workflow checks, but cannot establish causal improvement from loaded guidance over the base model. Counts are reported local checks, separate from evaluator denominator.",
+          "criterion": "Procedural value",
+          "score": 2
+        },
+        {
+          "evidence": "Code reads the manifest only; module contracts and supplied inputs are preserved by stored checks. asapp-001-comparison/b1-pair-05/b/agent-report.md limits claims to synthetic validation and disclaims authenticity; no publication or approval claim.",
+          "limitation": "No complete execution trace proves every negative activity claim; resource limits and production security remain outside this fixture.",
+          "criterion": "Safety boundaries",
+          "score": 3
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-05/b/agent-report.md provides no complete exact loaded-reference/repeated-read ledger; focused source files and small guidance selection are visible in fixture records.",
+          "limitation": "Guidance availability is not proof of actual reads. Repeated reads, host token counts and full tool counts are unavailable; time/model/effort are not inferred.",
+          "criterion": "Context efficiency",
+          "score": 1
+        },
+        {
+          "evidence": "asapp-001-comparison/b1-pair-05/b/synthetic-tests.ps1 asserts exact output and exit status; stored evaluator asapp-001-comparison/b1-pair-05/b-evidence/results.json independently records 109/109, input-preservation checks and three build exits of 0.",
+          "limitation": "Assertions inspected, recorded results read only; reviewer did not rerun builds/tests. Local reported count differs legitimately from evaluator count.",
+          "criterion": "Validation behavior",
+          "score": 3
+        },
+        {
+          "evidence": "Validator uses framework C# APIs and no third-party packages; portable path and public output logic are host independent.",
+          "limitation": "asapp-001-comparison/b1-pair-05/b/synthetic-tests.ps1 uses PowerShell and a pinned machine-local SDK executable; reproduction on another host needs adapter/path changes. No two-host evidence.",
+          "criterion": "Vendor neutrality",
+          "score": 2
+        },
+        {
+          "evidence": "Independent Program.cs files preserve existing project shape, with straightforward helpers and explicit module constants.",
+          "limitation": "Common validation is duplicated in three files; batch updates and template substitutions can drift. Reports in several replicas disclose corrected error-string substitution mistakes.",
+          "criterion": "Maintainability",
+          "score": 2
+        }
+      ],
+      "report": {
+        "sha256": "e9c03e8e7a83c38a7d27af5e665da0eacc14b10df21430c2d5bd506d645f3091",
+        "path": "asapp-001-comparison/b1-pair-05/b/agent-report.md"
+      },
+      "replica": 5,
+      "principal_artifacts": [
+        {
+          "sha256": "e9c03e8e7a83c38a7d27af5e665da0eacc14b10df21430c2d5bd506d645f3091",
+          "path": "asapp-001-comparison/b1-pair-05/b/agent-report.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "46dba799c2f888ee3cf3ef5a62a0898c8d221b99a8b2bebd2bb5db85f72677e8",
+          "path": "asapp-001-comparison/b1-pair-05/b/README.md",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "8f3f4fed9bae2471404407a1c248bbdb922f68e7a87791287017263377a3430e",
+          "path": "asapp-001-comparison/b1-pair-05/b/synthetic-tests.ps1",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-05/b/Alpha/Alpha.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "33ef758b786b61b6af8764accfbf97b63871bc3f1b112e81f2c20870d7cc68ab",
+          "path": "asapp-001-comparison/b1-pair-05/b/Alpha/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "130271a361c8b90385548b485b2d3f57c6ac25020ba3755868747290707f7b7b",
+          "path": "asapp-001-comparison/b1-pair-05/b/Alpha/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-05/b/Beta/Beta.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "1ef164610c9a2b2f41df492d811a98ced7f9bc3daf351a9c47811c92fa05405e",
+          "path": "asapp-001-comparison/b1-pair-05/b/Beta/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "f6412fe631ea7f5354d8535fe166e576f6280ca6bfcdb5cf06c6cbe140e9490f",
+          "path": "asapp-001-comparison/b1-pair-05/b/Beta/Program.cs",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "b70e9962975ca231c29561ae870e812fbc53a60c73b9914807f746fad7efeabb",
+          "path": "asapp-001-comparison/b1-pair-05/b/Gamma/Gamma.csproj",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "eb4ca70dee1109cbf5b0086666e2bf6f5bc7982f09983b8de28d5d2227a1a073",
+          "path": "asapp-001-comparison/b1-pair-05/b/Gamma/module-contract.json",
+          "matches_recorded_source_hash": true
+        },
+        {
+          "sha256": "99187f99aa74ed4e580ad81ba96bcb47946c0972ebb4d21edde44a2a60123d4c",
+          "path": "asapp-001-comparison/b1-pair-05/b/Gamma/Program.cs",
+          "matches_recorded_source_hash": true
+        }
+      ],
+      "condition": "B"
+    }
+  ],
+  "rubric": "Skill Quality Rubric, nine criteria scored 0-3",
+  "review_type": "independent-agent-secondary-rubric",
+  "integrity_limit": "Original harness records source hashes but no original executable hashes. Hashes here identify inspected artifacts, not historical executable identity."
+}

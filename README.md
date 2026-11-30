@@ -82,6 +82,7 @@ starting points:
 - `game-dev` for game design, implementation, assets, QA, and launch
 - `frontend-product` for product shaping, UI quality, accessibility, analytics, and release readiness
 - `engineering-delivery` for issue planning, PR review, regression, and release risk
+- `application-engineering` for experimental standalone application architecture, contracts, local data review and verification
 - `backend-api` for API contracts, schemas, auth, service boundaries, and backend tests
 - `devops-cloud-release` for deployment, CI, configuration, rollback, and production readiness
 - `quality-testing` for unit, integration, E2E, accessibility, performance, and regression work
@@ -97,7 +98,7 @@ See the [full skillset catalog](https://github.com/jeremylongworth-source/AgentS
 for the complete list.
 
 The current manifests are: `agentops-evaluation`, `ai-transformation-governance`,
-`all`, `analytics-finance`, `backend-api`, `business-analysis`,
+`all`, `analytics-finance`, `application-engineering`, `backend-api`, `business-analysis`,
 `creator-ai-production`, `creator-analytics-reporting`, `creator-brand-deals`,
 `creator-business-ops`, `creator-community`, `creator-content-engine`,
 `creator-monetization`, `creator-reputation-risk`,
@@ -125,8 +126,8 @@ The current manifests are: `agentops-evaluation`, `ai-transformation-governance`
 The current default-branch development scope validates:
 
 - 167 skill files
-- 35 skillsets
-- 125 routing scenarios
+- 36 skillsets
+- 127 routing scenarios
 - all skillset install dry-runs
 - fresh Codex home smoke tests for `global-foundation`, `game-dev`, and `all`
 - docs consistency, secret, and local-path scans

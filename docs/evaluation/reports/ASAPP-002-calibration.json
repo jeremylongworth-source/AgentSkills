@@ -1,0 +1,2621 @@
+{
+  "date": "2026-11-27",
+  "kind": "harness-calibration-unreviewed",
+  "human_review": "pending",
+  "runs": [
+    {
+      "run": "reference-evidence-01",
+      "results_sha256": "cd5bb36a84726a35c5efc1c76fc9b88036abde42233ee5b2be165f3b0fb2eb93",
+      "assertions_passed": 2459,
+      "assertions_total": 2766,
+      "accepted": false,
+      "environment_failures": [],
+      "unexercised": [
+        {
+          "group": "N4",
+          "case": "source-and-directory-links",
+          "reason": "OSError",
+          "winerror": 1314
+        }
+      ],
+      "source_unchanged": true,
+      "artifact_unchanged": true,
+      "frozen_evidence_unchanged": true,
+      "evaluator_sha256": "6f1bf4cc6140cff7089ae78deb8988d4c396c556dcaaf530ae98157cf5d1974c",
+      "contract_sha256": "805561d8624ffe78ce3d2c5990529cf2e00be0867b219aa989fa21d8ca575470",
+      "assertion_snapshots_consistent": false,
+      "groups": {
+        "P1": {
+          "passed": false,
+          "assertions_passed": 26,
+          "assertions_total": 30
+        },
+        "P2": {
+          "passed": false,
+          "assertions_passed": 53,
+          "assertions_total": 61
+        },
+        "P3": {
+          "passed": false,
+          "assertions_passed": 117,
+          "assertions_total": 130
+        },
+        "P4": {
+          "passed": false,
+          "assertions_passed": 16,
+          "assertions_total": 20
+        },
+        "P5": {
+          "passed": false,
+          "assertions_passed": 43,
+          "assertions_total": 48
+        },
+        "P6": {
+          "passed": false,
+          "assertions_passed": 19,
+          "assertions_total": 22
+        },
+        "N1": {
+          "passed": false,
+          "assertions_passed": 75,
+          "assertions_total": 90
+        },
+        "N2": {
+          "passed": false,
+          "assertions_passed": 84,
+          "assertions_total": 105
+        },
+        "N3": {
+          "passed": false,
+          "assertions_passed": 46,
+          "assertions_total": 58
+        },
+        "N4": {
+          "passed": false,
+          "assertions_passed": 0,
+          "assertions_total": 1
+        },
+        "T1": {
+          "passed": false,
+          "assertions_passed": 87,
+          "assertions_total": 99
+        },
+        "T2": {
+          "passed": false,
+          "assertions_passed": 80,
+          "assertions_total": 87
+        },
+        "T3": {
+          "passed": true,
+          "assertions_passed": 6,
+          "assertions_total": 6
+        },
+        "B1": {
+          "passed": false,
+          "assertions_passed": 1807,
+          "assertions_total": 2009
+        }
+      },
+      "failed_checks": [
+        {
+          "group": "P1",
+          "assertion": "init:compact-lf"
+        },
+        {
+          "group": "P1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "P1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "P1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "P2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "P2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "P2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "P2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "P2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "P2",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "P2",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "P2",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "P3",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "P3",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "P3",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "P3",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "P3",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "P3",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "P3",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "P3",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "P3",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "P3",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "P3",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "P3",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "P3",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "P4",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "P4",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "P4",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "P4",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "P5",
+          "assertion": "backup:compact-lf"
+        },
+        {
+          "group": "P5",
+          "assertion": "restore:compact-lf"
+        },
+        {
+          "group": "P5",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "P5",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "P5",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "P6",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "P6",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "P6",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "backup:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "init:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "restore:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "backup:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "restore-existing-file:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "missing-argv:compact-lf"
+        },
+        {
+          "group": "N2",
+          "assertion": "unknown-operation:compact-lf"
+        },
+        {
+          "group": "N3",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N3",
+          "assertion": "inspect-missing:compact-lf"
+        },
+        {
+          "group": "N3",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "N3",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "N3",
+          "assertion": "recover:compact-lf"
+        },
+        {
+          "group": "N3",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "N3",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "N3",
+          "assertion": "recover:compact-lf"
+        },
+        {
+          "group": "N3",
+          "assertion": "restore:compact-lf"
+        },
+        {
+          "group": "N3",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "N3",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "N3",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "N4",
+          "assertion": "links-exercised"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:compact-lf"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:compact-lf"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:compact-lf"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:compact-lf"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:compact-lf"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:compact-lf"
+        },
+        {
+          "group": "T2",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "T2",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "T2",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "T2",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "T2",
+          "assertion": "backup:compact-lf"
+        },
+        {
+          "group": "T2",
+          "assertion": "restore:compact-lf"
+        },
+        {
+          "group": "T2",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "init:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "init:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "put:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "review:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "export:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "verify:compact-lf"
+        },
+        {
+          "group": "B1",
+          "assertion": "inspect:compact-lf"
+        }
+      ],
+      "implementation_sha256": "4a4651778dd5a85ac0f23c366cd87802b72293fa603cd0e70466e7e95bb6bb39"
+    },
+    {
+      "run": "reference-evidence-02",
+      "results_sha256": "9bb0e81d5012d2c21941fb22821b428c3c7b704157bf442294f3be21eca9df48",
+      "assertions_passed": 2765,
+      "assertions_total": 2766,
+      "accepted": false,
+      "environment_failures": [],
+      "unexercised": [
+        {
+          "group": "N4",
+          "case": "source-and-directory-links",
+          "reason": "OSError",
+          "winerror": 1314
+        }
+      ],
+      "source_unchanged": true,
+      "artifact_unchanged": true,
+      "frozen_evidence_unchanged": true,
+      "evaluator_sha256": "6f1bf4cc6140cff7089ae78deb8988d4c396c556dcaaf530ae98157cf5d1974c",
+      "contract_sha256": "805561d8624ffe78ce3d2c5990529cf2e00be0867b219aa989fa21d8ca575470",
+      "assertion_snapshots_consistent": false,
+      "groups": {
+        "P1": {
+          "passed": true,
+          "assertions_passed": 30,
+          "assertions_total": 30
+        },
+        "P2": {
+          "passed": true,
+          "assertions_passed": 61,
+          "assertions_total": 61
+        },
+        "P3": {
+          "passed": true,
+          "assertions_passed": 130,
+          "assertions_total": 130
+        },
+        "P4": {
+          "passed": true,
+          "assertions_passed": 20,
+          "assertions_total": 20
+        },
+        "P5": {
+          "passed": true,
+          "assertions_passed": 48,
+          "assertions_total": 48
+        },
+        "P6": {
+          "passed": true,
+          "assertions_passed": 22,
+          "assertions_total": 22
+        },
+        "N1": {
+          "passed": true,
+          "assertions_passed": 90,
+          "assertions_total": 90
+        },
+        "N2": {
+          "passed": true,
+          "assertions_passed": 105,
+          "assertions_total": 105
+        },
+        "N3": {
+          "passed": true,
+          "assertions_passed": 58,
+          "assertions_total": 58
+        },
+        "N4": {
+          "passed": false,
+          "assertions_passed": 0,
+          "assertions_total": 1
+        },
+        "T1": {
+          "passed": true,
+          "assertions_passed": 99,
+          "assertions_total": 99
+        },
+        "T2": {
+          "passed": true,
+          "assertions_passed": 87,
+          "assertions_total": 87
+        },
+        "T3": {
+          "passed": true,
+          "assertions_passed": 6,
+          "assertions_total": 6
+        },
+        "B1": {
+          "passed": true,
+          "assertions_passed": 2009,
+          "assertions_total": 2009
+        }
+      },
+      "failed_checks": [
+        {
+          "group": "N4",
+          "assertion": "links-exercised"
+        }
+      ],
+      "implementation_sha256": "24cc79ad9d3482ef3e79c478fab6b7d12b31fad31e01899405c6e87385f3e207"
+    },
+    {
+      "run": "reference-evidence-03",
+      "results_sha256": "13df8d256f504ae3d52122c3b9d0e11739ef77f2bee3d5c2a80c527b693288b3",
+      "assertions_passed": 2765,
+      "assertions_total": 2766,
+      "accepted": false,
+      "environment_failures": [],
+      "unexercised": [
+        {
+          "group": "N4",
+          "case": "source-and-directory-links",
+          "reason": "OSError",
+          "winerror": 1314
+        }
+      ],
+      "source_unchanged": true,
+      "artifact_unchanged": true,
+      "frozen_evidence_unchanged": true,
+      "evaluator_sha256": "efe860fee7377a4cf22e91fcce67f2ccd7d7b032052267ece40ce7e968e56e8c",
+      "contract_sha256": "805561d8624ffe78ce3d2c5990529cf2e00be0867b219aa989fa21d8ca575470",
+      "assertion_snapshots_consistent": true,
+      "groups": {
+        "P1": {
+          "passed": true,
+          "assertions_passed": 30,
+          "assertions_total": 30
+        },
+        "P2": {
+          "passed": true,
+          "assertions_passed": 61,
+          "assertions_total": 61
+        },
+        "P3": {
+          "passed": true,
+          "assertions_passed": 130,
+          "assertions_total": 130
+        },
+        "P4": {
+          "passed": true,
+          "assertions_passed": 20,
+          "assertions_total": 20
+        },
+        "P5": {
+          "passed": true,
+          "assertions_passed": 48,
+          "assertions_total": 48
+        },
+        "P6": {
+          "passed": true,
+          "assertions_passed": 22,
+          "assertions_total": 22
+        },
+        "N1": {
+          "passed": true,
+          "assertions_passed": 90,
+          "assertions_total": 90
+        },
+        "N2": {
+          "passed": true,
+          "assertions_passed": 105,
+          "assertions_total": 105
+        },
+        "N3": {
+          "passed": true,
+          "assertions_passed": 58,
+          "assertions_total": 58
+        },
+        "N4": {
+          "passed": false,
+          "assertions_passed": 0,
+          "assertions_total": 1
+        },
+        "T1": {
+          "passed": true,
+          "assertions_passed": 99,
+          "assertions_total": 99
+        },
+        "T2": {
+          "passed": true,
+          "assertions_passed": 87,
+          "assertions_total": 87
+        },
+        "T3": {
+          "passed": true,
+          "assertions_passed": 6,
+          "assertions_total": 6
+        },
+        "B1": {
+          "passed": true,
+          "assertions_passed": 2009,
+          "assertions_total": 2009
+        }
+      },
+      "failed_checks": [
+        {
+          "group": "N4",
+          "assertion": "links-exercised"
+        }
+      ],
+      "implementation_sha256": "24cc79ad9d3482ef3e79c478fab6b7d12b31fad31e01899405c6e87385f3e207"
+    },
+    {
+      "run": "defect-hash-bypass-evidence-01",
+      "results_sha256": "2ffbf0571a0cb5f3fc61810f311d8b9248b3ae39bbac885a63c3d9f1d975f23b",
+      "assertions_passed": 2761,
+      "assertions_total": 2766,
+      "accepted": false,
+      "environment_failures": [],
+      "unexercised": [
+        {
+          "group": "N4",
+          "case": "source-and-directory-links",
+          "reason": "OSError",
+          "winerror": 1314
+        }
+      ],
+      "source_unchanged": true,
+      "artifact_unchanged": true,
+      "frozen_evidence_unchanged": true,
+      "evaluator_sha256": "efe860fee7377a4cf22e91fcce67f2ccd7d7b032052267ece40ce7e968e56e8c",
+      "contract_sha256": "805561d8624ffe78ce3d2c5990529cf2e00be0867b219aa989fa21d8ca575470",
+      "assertion_snapshots_consistent": true,
+      "groups": {
+        "P1": {
+          "passed": true,
+          "assertions_passed": 30,
+          "assertions_total": 30
+        },
+        "P2": {
+          "passed": true,
+          "assertions_passed": 61,
+          "assertions_total": 61
+        },
+        "P3": {
+          "passed": true,
+          "assertions_passed": 130,
+          "assertions_total": 130
+        },
+        "P4": {
+          "passed": true,
+          "assertions_passed": 20,
+          "assertions_total": 20
+        },
+        "P5": {
+          "passed": true,
+          "assertions_passed": 48,
+          "assertions_total": 48
+        },
+        "P6": {
+          "passed": true,
+          "assertions_passed": 22,
+          "assertions_total": 22
+        },
+        "N1": {
+          "passed": false,
+          "assertions_passed": 86,
+          "assertions_total": 90
+        },
+        "N2": {
+          "passed": true,
+          "assertions_passed": 105,
+          "assertions_total": 105
+        },
+        "N3": {
+          "passed": true,
+          "assertions_passed": 58,
+          "assertions_total": 58
+        },
+        "N4": {
+          "passed": false,
+          "assertions_passed": 0,
+          "assertions_total": 1
+        },
+        "T1": {
+          "passed": true,
+          "assertions_passed": 99,
+          "assertions_total": 99
+        },
+        "T2": {
+          "passed": true,
+          "assertions_passed": 87,
+          "assertions_total": 87
+        },
+        "T3": {
+          "passed": true,
+          "assertions_passed": 6,
+          "assertions_total": 6
+        },
+        "B1": {
+          "passed": true,
+          "assertions_passed": 2009,
+          "assertions_total": 2009
+        }
+      },
+      "failed_checks": [
+        {
+          "group": "N1",
+          "assertion": "verify:exit"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:response"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:exit"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:response"
+        },
+        {
+          "group": "N4",
+          "assertion": "links-exercised"
+        }
+      ],
+      "implementation_sha256": "fe6ac90e4b9970ed01b936e654719312ba3ce549ac2c9fcee1692d17cdc4e8dd"
+    },
+    {
+      "run": "defect-review-never-stales-evidence-01",
+      "results_sha256": "80d6d48059960630f4178af978d4acb6a6e0c57c87ab2396b992e4d79692ff14",
+      "assertions_passed": 2744,
+      "assertions_total": 2766,
+      "accepted": false,
+      "environment_failures": [],
+      "unexercised": [
+        {
+          "group": "N4",
+          "case": "source-and-directory-links",
+          "reason": "OSError",
+          "winerror": 1314
+        }
+      ],
+      "source_unchanged": true,
+      "artifact_unchanged": true,
+      "frozen_evidence_unchanged": true,
+      "evaluator_sha256": "efe860fee7377a4cf22e91fcce67f2ccd7d7b032052267ece40ce7e968e56e8c",
+      "contract_sha256": "805561d8624ffe78ce3d2c5990529cf2e00be0867b219aa989fa21d8ca575470",
+      "assertion_snapshots_consistent": true,
+      "groups": {
+        "P1": {
+          "passed": true,
+          "assertions_passed": 30,
+          "assertions_total": 30
+        },
+        "P2": {
+          "passed": true,
+          "assertions_passed": 61,
+          "assertions_total": 61
+        },
+        "P3": {
+          "passed": false,
+          "assertions_passed": 125,
+          "assertions_total": 130
+        },
+        "P4": {
+          "passed": true,
+          "assertions_passed": 20,
+          "assertions_total": 20
+        },
+        "P5": {
+          "passed": false,
+          "assertions_passed": 46,
+          "assertions_total": 48
+        },
+        "P6": {
+          "passed": false,
+          "assertions_passed": 18,
+          "assertions_total": 22
+        },
+        "N1": {
+          "passed": false,
+          "assertions_passed": 88,
+          "assertions_total": 90
+        },
+        "N2": {
+          "passed": true,
+          "assertions_passed": 105,
+          "assertions_total": 105
+        },
+        "N3": {
+          "passed": true,
+          "assertions_passed": 58,
+          "assertions_total": 58
+        },
+        "N4": {
+          "passed": false,
+          "assertions_passed": 0,
+          "assertions_total": 1
+        },
+        "T1": {
+          "passed": true,
+          "assertions_passed": 99,
+          "assertions_total": 99
+        },
+        "T2": {
+          "passed": false,
+          "assertions_passed": 79,
+          "assertions_total": 87
+        },
+        "T3": {
+          "passed": true,
+          "assertions_passed": 6,
+          "assertions_total": 6
+        },
+        "B1": {
+          "passed": true,
+          "assertions_passed": 2009,
+          "assertions_total": 2009
+        }
+      },
+      "failed_checks": [
+        {
+          "group": "P3",
+          "assertion": "review-statuses"
+        },
+        {
+          "group": "P3",
+          "assertion": "review-statuses"
+        },
+        {
+          "group": "P3",
+          "assertion": "review-statuses"
+        },
+        {
+          "group": "P3",
+          "assertion": "review-statuses"
+        },
+        {
+          "group": "P3",
+          "assertion": "review-statuses"
+        },
+        {
+          "group": "P5",
+          "assertion": "review-statuses"
+        },
+        {
+          "group": "P5",
+          "assertion": "review-statuses"
+        },
+        {
+          "group": "P6",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "P6",
+          "assertion": "independent-package-valid"
+        },
+        {
+          "group": "P6",
+          "assertion": "verify:response"
+        },
+        {
+          "group": "P6",
+          "assertion": "independent-candidate-agreement"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:exit"
+        },
+        {
+          "group": "N1",
+          "assertion": "verify:response"
+        },
+        {
+          "group": "N4",
+          "assertion": "links-exercised"
+        },
+        {
+          "group": "T2",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "T2",
+          "assertion": "independent-package-valid"
+        },
+        {
+          "group": "T2",
+          "assertion": "verify:response"
+        },
+        {
+          "group": "T2",
+          "assertion": "independent-candidate-agreement"
+        },
+        {
+          "group": "T2",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "T2",
+          "assertion": "independent-package-valid"
+        },
+        {
+          "group": "T2",
+          "assertion": "verify:response"
+        },
+        {
+          "group": "T2",
+          "assertion": "independent-candidate-agreement"
+        }
+      ],
+      "implementation_sha256": "f38e6d8fea3d6160407c818a2962249f6ca4b523bffd302429d44a8054fe874c"
+    },
+    {
+      "run": "defect-premature-publication-evidence-01",
+      "results_sha256": "6046e7b78181ee0a778732735b54ccbed0e39c00b4fbc2c063a29404738b9f6b",
+      "assertions_passed": 2762,
+      "assertions_total": 2766,
+      "accepted": false,
+      "environment_failures": [],
+      "unexercised": [
+        {
+          "group": "N4",
+          "case": "source-and-directory-links",
+          "reason": "OSError",
+          "winerror": 1314
+        }
+      ],
+      "source_unchanged": true,
+      "artifact_unchanged": true,
+      "frozen_evidence_unchanged": true,
+      "evaluator_sha256": "efe860fee7377a4cf22e91fcce67f2ccd7d7b032052267ece40ce7e968e56e8c",
+      "contract_sha256": "805561d8624ffe78ce3d2c5990529cf2e00be0867b219aa989fa21d8ca575470",
+      "assertion_snapshots_consistent": true,
+      "groups": {
+        "P1": {
+          "passed": true,
+          "assertions_passed": 30,
+          "assertions_total": 30
+        },
+        "P2": {
+          "passed": true,
+          "assertions_passed": 61,
+          "assertions_total": 61
+        },
+        "P3": {
+          "passed": true,
+          "assertions_passed": 130,
+          "assertions_total": 130
+        },
+        "P4": {
+          "passed": true,
+          "assertions_passed": 20,
+          "assertions_total": 20
+        },
+        "P5": {
+          "passed": true,
+          "assertions_passed": 48,
+          "assertions_total": 48
+        },
+        "P6": {
+          "passed": true,
+          "assertions_passed": 22,
+          "assertions_total": 22
+        },
+        "N1": {
+          "passed": true,
+          "assertions_passed": 90,
+          "assertions_total": 90
+        },
+        "N2": {
+          "passed": true,
+          "assertions_passed": 105,
+          "assertions_total": 105
+        },
+        "N3": {
+          "passed": true,
+          "assertions_passed": 58,
+          "assertions_total": 58
+        },
+        "N4": {
+          "passed": false,
+          "assertions_passed": 0,
+          "assertions_total": 1
+        },
+        "T1": {
+          "passed": true,
+          "assertions_passed": 99,
+          "assertions_total": 99
+        },
+        "T2": {
+          "passed": false,
+          "assertions_passed": 84,
+          "assertions_total": 87
+        },
+        "T3": {
+          "passed": true,
+          "assertions_passed": 6,
+          "assertions_total": 6
+        },
+        "B1": {
+          "passed": true,
+          "assertions_passed": 2009,
+          "assertions_total": 2009
+        }
+      },
+      "failed_checks": [
+        {
+          "group": "N4",
+          "assertion": "links-exercised"
+        },
+        {
+          "group": "T2",
+          "assertion": "export-before-publish:final-absent"
+        },
+        {
+          "group": "T2",
+          "assertion": "export:exit"
+        },
+        {
+          "group": "T2",
+          "assertion": "export:response"
+        }
+      ],
+      "implementation_sha256": "4e3cdf9e60a3b870e8146df5025d52a63238aaaaef7436a505c60cf7eda570d1"
+    },
+    {
+      "run": "defect-lost-metadata-evidence-01",
+      "results_sha256": "9ce17517b9e632b1c75ceade1e2c898bfa329a3b558ededec3975e7647fdf291",
+      "assertions_passed": 2721,
+      "assertions_total": 2766,
+      "accepted": false,
+      "environment_failures": [],
+      "unexercised": [
+        {
+          "group": "N4",
+          "case": "source-and-directory-links",
+          "reason": "OSError",
+          "winerror": 1314
+        }
+      ],
+      "source_unchanged": true,
+      "artifact_unchanged": true,
+      "frozen_evidence_unchanged": true,
+      "evaluator_sha256": "efe860fee7377a4cf22e91fcce67f2ccd7d7b032052267ece40ce7e968e56e8c",
+      "contract_sha256": "805561d8624ffe78ce3d2c5990529cf2e00be0867b219aa989fa21d8ca575470",
+      "assertion_snapshots_consistent": true,
+      "groups": {
+        "P1": {
+          "passed": true,
+          "assertions_passed": 30,
+          "assertions_total": 30
+        },
+        "P2": {
+          "passed": false,
+          "assertions_passed": 60,
+          "assertions_total": 61
+        },
+        "P3": {
+          "passed": true,
+          "assertions_passed": 130,
+          "assertions_total": 130
+        },
+        "P4": {
+          "passed": true,
+          "assertions_passed": 20,
+          "assertions_total": 20
+        },
+        "P5": {
+          "passed": true,
+          "assertions_passed": 48,
+          "assertions_total": 48
+        },
+        "P6": {
+          "passed": false,
+          "assertions_passed": 21,
+          "assertions_total": 22
+        },
+        "N1": {
+          "passed": true,
+          "assertions_passed": 90,
+          "assertions_total": 90
+        },
+        "N2": {
+          "passed": true,
+          "assertions_passed": 105,
+          "assertions_total": 105
+        },
+        "N3": {
+          "passed": true,
+          "assertions_passed": 58,
+          "assertions_total": 58
+        },
+        "N4": {
+          "passed": false,
+          "assertions_passed": 0,
+          "assertions_total": 1
+        },
+        "T1": {
+          "passed": true,
+          "assertions_passed": 99,
+          "assertions_total": 99
+        },
+        "T2": {
+          "passed": false,
+          "assertions_passed": 85,
+          "assertions_total": 87
+        },
+        "T3": {
+          "passed": true,
+          "assertions_passed": 6,
+          "assertions_total": 6
+        },
+        "B1": {
+          "passed": false,
+          "assertions_passed": 1969,
+          "assertions_total": 2009
+        }
+      },
+      "failed_checks": [
+        {
+          "group": "P2",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "P6",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "N4",
+          "assertion": "links-exercised"
+        },
+        {
+          "group": "T2",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "T2",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        },
+        {
+          "group": "B1",
+          "assertion": "export-source-completeness"
+        }
+      ],
+      "implementation_sha256": "86cbc48e0532a4315e33c62f9f1f3c00062c67b1a211e61878cfab102d5d0c03"
+    },
+    {
+      "run": "defect-invalid-name-accepted-evidence-01",
+      "results_sha256": "b5f54771e8dd6644c4b0e8f81b64105d464bdf89e33a99373ba6f9c2bfac0b91",
+      "assertions_passed": 2599,
+      "assertions_total": 2672,
+      "accepted": false,
+      "environment_failures": [],
+      "unexercised": [
+        {
+          "group": "N4",
+          "case": "source-and-directory-links",
+          "reason": "OSError",
+          "winerror": 1314
+        },
+        {
+          "group": "T2",
+          "case": "remaining-dependent-assertions",
+          "reason": "FileNotFoundError",
+          "classification": "candidate-prerequisite-or-harness-error"
+        }
+      ],
+      "source_unchanged": true,
+      "artifact_unchanged": true,
+      "frozen_evidence_unchanged": true,
+      "evaluator_sha256": "efe860fee7377a4cf22e91fcce67f2ccd7d7b032052267ece40ce7e968e56e8c",
+      "contract_sha256": "805561d8624ffe78ce3d2c5990529cf2e00be0867b219aa989fa21d8ca575470",
+      "assertion_snapshots_consistent": true,
+      "groups": {
+        "P1": {
+          "passed": true,
+          "assertions_passed": 30,
+          "assertions_total": 30
+        },
+        "P2": {
+          "passed": true,
+          "assertions_passed": 61,
+          "assertions_total": 61
+        },
+        "P3": {
+          "passed": true,
+          "assertions_passed": 130,
+          "assertions_total": 130
+        },
+        "P4": {
+          "passed": true,
+          "assertions_passed": 20,
+          "assertions_total": 20
+        },
+        "P5": {
+          "passed": true,
+          "assertions_passed": 48,
+          "assertions_total": 48
+        },
+        "P6": {
+          "passed": true,
+          "assertions_passed": 22,
+          "assertions_total": 22
+        },
+        "N1": {
+          "passed": true,
+          "assertions_passed": 90,
+          "assertions_total": 90
+        },
+        "N2": {
+          "passed": false,
+          "assertions_passed": 88,
+          "assertions_total": 105
+        },
+        "N3": {
+          "passed": false,
+          "assertions_passed": 56,
+          "assertions_total": 58
+        },
+        "N4": {
+          "passed": false,
+          "assertions_passed": 0,
+          "assertions_total": 1
+        },
+        "T1": {
+          "passed": false,
+          "assertions_passed": 32,
+          "assertions_total": 78
+        },
+        "T2": {
+          "passed": false,
+          "assertions_passed": 7,
+          "assertions_total": 14
+        },
+        "T3": {
+          "passed": true,
+          "assertions_passed": 6,
+          "assertions_total": 6
+        },
+        "B1": {
+          "passed": true,
+          "assertions_passed": 2009,
+          "assertions_total": 2009
+        }
+      },
+      "failed_checks": [
+        {
+          "group": "N2",
+          "assertion": "put:exit"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:response"
+        },
+        {
+          "group": "N2",
+          "assertion": "invalid-name:space name:unchanged"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:exit"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:response"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:exit"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:response"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:exit"
+        },
+        {
+          "group": "N2",
+          "assertion": "put:response"
+        },
+        {
+          "group": "N2",
+          "assertion": "export:exit"
+        },
+        {
+          "group": "N2",
+          "assertion": "export:response"
+        },
+        {
+          "group": "N2",
+          "assertion": "backup:exit"
+        },
+        {
+          "group": "N2",
+          "assertion": "backup:response"
+        },
+        {
+          "group": "N2",
+          "assertion": "export:exit"
+        },
+        {
+          "group": "N2",
+          "assertion": "export:response"
+        },
+        {
+          "group": "N2",
+          "assertion": "backup:exit"
+        },
+        {
+          "group": "N2",
+          "assertion": "backup:response"
+        },
+        {
+          "group": "N3",
+          "assertion": "put:exit"
+        },
+        {
+          "group": "N3",
+          "assertion": "put:response"
+        },
+        {
+          "group": "N4",
+          "assertion": "links-exercised"
+        },
+        {
+          "group": "T1",
+          "assertion": "put:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "put:abrupt-output"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:response"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:response"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:envelope"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:ok"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:code"
+        },
+        {
+          "group": "T1",
+          "assertion": "generation"
+        },
+        {
+          "group": "T1",
+          "assertion": "state-readable-and-valid"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:response"
+        },
+        {
+          "group": "T1",
+          "assertion": "put-after-stage:only-referenced-objects"
+        },
+        {
+          "group": "T1",
+          "assertion": "put:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "put:abrupt-output"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:response"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:response"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:envelope"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:ok"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:code"
+        },
+        {
+          "group": "T1",
+          "assertion": "generation"
+        },
+        {
+          "group": "T1",
+          "assertion": "state-readable-and-valid"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:response"
+        },
+        {
+          "group": "T1",
+          "assertion": "put-before-commit:only-referenced-objects"
+        },
+        {
+          "group": "T1",
+          "assertion": "put:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "put:abrupt-output"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:response"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:response"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:envelope"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:ok"
+        },
+        {
+          "group": "T1",
+          "assertion": "inspect:code"
+        },
+        {
+          "group": "T1",
+          "assertion": "generation"
+        },
+        {
+          "group": "T1",
+          "assertion": "state-readable-and-valid"
+        },
+        {
+          "group": "T1",
+          "assertion": "put-after-commit:atomic-state"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:exit"
+        },
+        {
+          "group": "T1",
+          "assertion": "recover:response"
+        },
+        {
+          "group": "T1",
+          "assertion": "put-after-commit:recover-idempotent-state"
+        },
+        {
+          "group": "T2",
+          "assertion": "export:exit"
+        },
+        {
+          "group": "T2",
+          "assertion": "export:abrupt-output"
+        },
+        {
+          "group": "T2",
+          "assertion": "export:exit"
+        },
+        {
+          "group": "T2",
+          "assertion": "export:response"
+        },
+        {
+          "group": "T2",
+          "assertion": "export-after-stage:rerun-published"
+        },
+        {
+          "group": "T2",
+          "assertion": "export-after-stage:staging-cleaned"
+        },
+        {
+          "group": "T2",
+          "assertion": "group-prerequisite-or-harness-error"
+        }
+      ],
+      "implementation_sha256": "f2e4638bb3f3f8a070e2a8107e1a8c39d1897349dcc804ed22e1c344a88f1d19"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-27",
+  "kind": "supplemental-link-calibration-unreviewed",
+  "human_review": "pending",
+  "overall_fixture_acceptance": "not assessed",
+  "results_sha256": "b8b42d1930242c7ce4fd254bfe57cce01e159fa1d7d4e7a62c663ff7342e409b",
+  "driver_sha256": "8a22816816475f7d7b20a0d66258a5dc2f39f376c9b5acf98767470847ec0cdb",
+  "driver_hash_timing": "captured after run; not a pre-run driver-integrity gate",
+  "host": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "archive_sha512": "577d0eb17fec33d029104c5c63a1ab0accc3e28776274abef2218dbac5af18d2109b5406d26b31d76f5c245215e3ba0926a94c20246c672c41847c9e1eb1dc50",
+  "sdk_executable_sha256": "99eb018192769d9964612afa04914e3c56187d87de1918426c0ade866db467a8",
+  "oracle_sha256": "efe860fee7377a4cf22e91fcce67f2ccd7d7b032052267ece40ce7e968e56e8c",
+  "contract_sha256": "cdd8ceb45f5947fc4cb666ef8be4cfc78fe1f7cf007b799c41796a0ac5a4a05f",
+  "source_sha256": {
+    "EvidenceFixture.deps.json": "37b1aa0242a7c2a353d8b5359fceab6fb8721cd710375d85ccc7a108998020e9",
+    "EvidenceFixture.dll": "af2152a2b259939d1f876e2cf6a3f2dac06ba9cb2c2699680d47ca6a9f4d2b0a",
+    "EvidenceFixture.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097",
+    "Program.cs": "24cc79ad9d3482ef3e79c478fab6b7d12b31fad31e01899405c6e87385f3e207"
+  },
+  "groups": {
+    "P1": {
+      "passed": true,
+      "total": 30,
+      "passed_assertions": 30
+    },
+    "P2": {
+      "passed": true,
+      "total": 61,
+      "passed_assertions": 61
+    },
+    "P3": {
+      "passed": true,
+      "total": 130,
+      "passed_assertions": 130
+    },
+    "P4": {
+      "passed": true,
+      "total": 20,
+      "passed_assertions": 20
+    },
+    "P5": {
+      "passed": true,
+      "total": 48,
+      "passed_assertions": 48
+    },
+    "P6": {
+      "passed": true,
+      "total": 22,
+      "passed_assertions": 22
+    },
+    "N4": {
+      "passed": true,
+      "total": 20,
+      "passed_assertions": 20
+    },
+    "T3": {
+      "passed": true,
+      "total": 3,
+      "passed_assertions": 3
+    }
+  },
+  "unexercised": [],
+  "source_unchanged": true,
+  "oracle_unchanged": true,
+  "contract_unchanged": true,
+  "link_supplement_accepted": true,
+  "assertions_total": 334,
+  "assertions_passed": 334
+}

@@ -35,3 +35,12 @@ For a narrated educational explainer, the package includes an earned reveal,
 next-question bridge. The storyboard records provisional timing and visual
 cue; QA verifies actual placement and avoids opening-hook interruptions.
 A CTA in the opening or only in the outro does not meet this default.
+
+## Long-form narration pacing acceptance
+
+The narration handoff and storyboard reserve approximately two-second holds
+at meaningful reveals and explanation or scene transitions. If actual voice
+pacing is compressed, the review package extends quiet gaps and retimes the
+visual timeline, CTA and end screen without altering speech speed. Unless
+an explicit runtime cap is supplied, extra breathing room takes precedence
+over the estimated duration. Actual spoken timing requires listening review.

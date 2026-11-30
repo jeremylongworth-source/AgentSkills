@@ -57,3 +57,23 @@ timing at master QA. After release, review the retention curve before,
 during and after the CTA and subscribers gained where available; separate
 observations from causal hypotheses and do not claim guaranteed retention
 improvement. This rule is for long-form, not an automatic Shorts requirement.
+
+## Long-form narration breathing room
+
+Prioritize comprehension, cinematic pacing and natural spoken delivery over
+an arbitrary runtime target. Deliberately reserve approximately two seconds
+of narration-free time after major discoveries, important statements,
+completed explanation blocks and scene transitions; use shorter natural
+phrase gaps where appropriate and longer holds when the visual or idea needs
+time to register. Do not automatically fill these gaps with another spoken
+line. Music and sound design may continue underneath if appropriate.
+
+After recording, inspect the real narration and review scene transitions and
+concept boundaries. Extend existing quiet gaps at safe phrase boundaries,
+rather than slowing the voice or cutting speech. Retiming the picture,
+captions, CTA cues and end screen is preferred to compressing narration
+pauses to fit an estimated runtime. Preserve adequate breathing room and
+extend the long-form runtime unless an explicit duration constraint applies.
+Record the pause map and perform a listening and audiovisual sync review;
+waveform-only estimates are provisional. The earned-reveal CTA retains its
+reaction hold and the next-question bridge.

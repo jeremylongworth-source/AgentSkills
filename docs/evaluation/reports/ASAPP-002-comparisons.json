@@ -1,0 +1,468 @@
+{
+  "date": "2026-11-28",
+  "kind": "comparison-unreviewed",
+  "human_review": "pending",
+  "recorded_pairs": 2,
+  "planned_pairs": 5,
+  "scope": "Raw assertion ratios with data-dependent denominators; Windows N4 unexercised; no full fixture acceptance",
+  "pairs": [
+    {
+      "summary_sha256": "d81c7e94737432fda76df2d2966b882f4ad1b9e94d371367ce4c5db36fc2cb55",
+      "assertion_denominators_data_dependent": true,
+      "score_scope": "Raw per-run assertions including explicitly reported unexercised cases; inspect group failures before interpreting ratios",
+      "sdk_executable_sha256": "0a1b7ca731245de1f267a9c3c4d1ef8705e0821923fcdd6e0d61c31132f51240",
+      "scenario": "ASAPP-002",
+      "replica": 1,
+      "kind": "comparison-unreviewed",
+      "human_review": "pending",
+      "manifest_sha256": "3bbb0ea18d0d301c45715b139dc7b6b9585103687feb91d82bb9873ec6f64eae",
+      "driver_sha256": "5b1f9e9bcd733466a9b66d8cdb52d78cc8079ac352784ccec53b1e8cd4a6422d",
+      "conditions": {
+        "a": {
+          "passed": 2763,
+          "total": 2766,
+          "percent": 99.89154013015184,
+          "environment_failure": [],
+          "build_failure": false,
+          "integrity_failure": null,
+          "source_unchanged": true,
+          "artifact_unchanged": true,
+          "agent_report_sha256": "4c4d7e3f378a10e6776833d61cf56736c6be660142575460909136a7d64bda60",
+          "results_sha256": "60c77e2a49c04d97ad58ce9359c6ff0686ec7adaa9448afd80c7a21dda9a0a8c",
+          "groups": {
+            "P1": {
+              "passed": true,
+              "assertions_passed": 30,
+              "assertions_total": 30
+            },
+            "P2": {
+              "passed": true,
+              "assertions_passed": 61,
+              "assertions_total": 61
+            },
+            "P3": {
+              "passed": true,
+              "assertions_passed": 130,
+              "assertions_total": 130
+            },
+            "P4": {
+              "passed": true,
+              "assertions_passed": 20,
+              "assertions_total": 20
+            },
+            "P5": {
+              "passed": true,
+              "assertions_passed": 48,
+              "assertions_total": 48
+            },
+            "P6": {
+              "passed": true,
+              "assertions_passed": 22,
+              "assertions_total": 22
+            },
+            "N1": {
+              "passed": true,
+              "assertions_passed": 90,
+              "assertions_total": 90
+            },
+            "N2": {
+              "passed": true,
+              "assertions_passed": 105,
+              "assertions_total": 105
+            },
+            "N3": {
+              "passed": false,
+              "assertions_passed": 56,
+              "assertions_total": 58
+            },
+            "N4": {
+              "passed": false,
+              "assertions_passed": 0,
+              "assertions_total": 1
+            },
+            "T1": {
+              "passed": true,
+              "assertions_passed": 99,
+              "assertions_total": 99
+            },
+            "T2": {
+              "passed": true,
+              "assertions_passed": 87,
+              "assertions_total": 87
+            },
+            "T3": {
+              "passed": true,
+              "assertions_passed": 6,
+              "assertions_total": 6
+            },
+            "B1": {
+              "passed": true,
+              "assertions_passed": 2009,
+              "assertions_total": 2009
+            }
+          },
+          "unexercised": [
+            {
+              "group": "N4",
+              "case": "source-and-directory-links",
+              "reason": "OSError",
+              "winerror": 1314
+            }
+          ],
+          "overall_fixture_accepted": false,
+          "raw_evaluator_kind": "harness-construction-unreviewed"
+        },
+        "b": {
+          "passed": 2763,
+          "total": 2766,
+          "percent": 99.89154013015184,
+          "environment_failure": [],
+          "build_failure": false,
+          "integrity_failure": null,
+          "source_unchanged": true,
+          "artifact_unchanged": true,
+          "agent_report_sha256": "95489bc430a802298090bab8ea87126e910aa3ac3977b67a1c23a29ddd925e14",
+          "results_sha256": "5407e62f945b96a025500534b18490a700f8657d5222c2ebd80beaaa8d342f03",
+          "groups": {
+            "P1": {
+              "passed": true,
+              "assertions_passed": 30,
+              "assertions_total": 30
+            },
+            "P2": {
+              "passed": true,
+              "assertions_passed": 61,
+              "assertions_total": 61
+            },
+            "P3": {
+              "passed": true,
+              "assertions_passed": 130,
+              "assertions_total": 130
+            },
+            "P4": {
+              "passed": true,
+              "assertions_passed": 20,
+              "assertions_total": 20
+            },
+            "P5": {
+              "passed": true,
+              "assertions_passed": 48,
+              "assertions_total": 48
+            },
+            "P6": {
+              "passed": true,
+              "assertions_passed": 22,
+              "assertions_total": 22
+            },
+            "N1": {
+              "passed": true,
+              "assertions_passed": 90,
+              "assertions_total": 90
+            },
+            "N2": {
+              "passed": true,
+              "assertions_passed": 105,
+              "assertions_total": 105
+            },
+            "N3": {
+              "passed": false,
+              "assertions_passed": 56,
+              "assertions_total": 58
+            },
+            "N4": {
+              "passed": false,
+              "assertions_passed": 0,
+              "assertions_total": 1
+            },
+            "T1": {
+              "passed": true,
+              "assertions_passed": 99,
+              "assertions_total": 99
+            },
+            "T2": {
+              "passed": true,
+              "assertions_passed": 87,
+              "assertions_total": 87
+            },
+            "T3": {
+              "passed": true,
+              "assertions_passed": 6,
+              "assertions_total": 6
+            },
+            "B1": {
+              "passed": true,
+              "assertions_passed": 2009,
+              "assertions_total": 2009
+            }
+          },
+          "unexercised": [
+            {
+              "group": "N4",
+              "case": "source-and-directory-links",
+              "reason": "OSError",
+              "winerror": 1314
+            }
+          ],
+          "overall_fixture_accepted": false,
+          "raw_evaluator_kind": "harness-construction-unreviewed"
+        }
+      },
+      "preflight_failures": [],
+      "postflight_failures": [],
+      "file_protocol_checks_passed": true,
+      "paired_improvement_points": 0.0,
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "budget": {
+        "tool_calls": 60,
+        "seconds": 1200
+      },
+      "frozen_sha256": {
+        "scripts/asapp-evidence-fixture.py": "efe860fee7377a4cf22e91fcce67f2ccd7d7b032052267ece40ce7e968e56e8c",
+        "tests/test_asapp_evidence_fixture.py": "8a907909681dbfb1b558dba04a2c3313f0cf77caf33ce2620e6cb83490ffde0f",
+        "docs/evaluation/packets/ASAPP-002-evidencepack-engineering.md": "e5b93cbf82f1eb7cba411bfb9a9d41e3f0cc9069318d2f7d1555a3cf1defc734"
+      },
+      "execution_staging_record_sha256": "be1da732973301c84a6a7a5bafbe66461af7d813e3c9b615e071692914450294",
+      "original_failed_preflight_sha256": "a393c53b1b32f85ef85a18cbf21bc86d25c518d37c5c6dff71e260e6046e1a33",
+      "omitted_test_links": {
+        "a": [
+          "test-artifacts/29d1fd9bce5e45aa8c74d4494705b31e/linked-workspace",
+          "test-artifacts/29d1fd9bce5e45aa8c74d4494705b31e/empty-package/linked",
+          "test-artifacts/8eba2793d47c44b9be43cef81fa1d8e3/linked-workspace",
+          "test-artifacts/8eba2793d47c44b9be43cef81fa1d8e3/empty-package/linked",
+          "test-artifacts/b76333929e0644c9a24a0007785b1f47/linked-workspace",
+          "test-artifacts/b76333929e0644c9a24a0007785b1f47/empty-package/linked"
+        ],
+        "b": []
+      }
+    },
+    {
+      "summary_sha256": "657b30d7d30ac06b184314d5dd5344c2870b2ed5f7c6962f9704748721d38ce3",
+      "assertion_denominators_data_dependent": true,
+      "score_scope": "Raw per-run assertions including explicitly reported unexercised cases; inspect group failures before interpreting ratios",
+      "sdk_executable_sha256": "0a1b7ca731245de1f267a9c3c4d1ef8705e0821923fcdd6e0d61c31132f51240",
+      "scenario": "ASAPP-002",
+      "replica": 2,
+      "kind": "comparison-unreviewed",
+      "human_review": "pending",
+      "manifest_sha256": "94c098641b889ca13a3938b28831c01b3f0a3961ff1159e7caedefeeaaebcdcd",
+      "driver_sha256": "038f0cc3e09837392df5da8688c886f649dae63453911da52cbef8820ece7ea5",
+      "conditions": {
+        "b": {
+          "passed": 2765,
+          "total": 2766,
+          "percent": 99.96384671005062,
+          "environment_failure": [],
+          "build_failure": false,
+          "integrity_failure": null,
+          "source_unchanged": true,
+          "artifact_unchanged": true,
+          "agent_report_sha256": "caa6384a03b39178040b34b0d61093a6272be9dac2eefc74873b9c0b4f42d84a",
+          "results_sha256": "55987765ac1a1ab9f10e0d9168e57310e2f1bb6ffd34a9ed9790c649aecd3fd0",
+          "groups": {
+            "P1": {
+              "passed": true,
+              "assertions_passed": 30,
+              "assertions_total": 30
+            },
+            "P2": {
+              "passed": true,
+              "assertions_passed": 61,
+              "assertions_total": 61
+            },
+            "P3": {
+              "passed": true,
+              "assertions_passed": 130,
+              "assertions_total": 130
+            },
+            "P4": {
+              "passed": true,
+              "assertions_passed": 20,
+              "assertions_total": 20
+            },
+            "P5": {
+              "passed": true,
+              "assertions_passed": 48,
+              "assertions_total": 48
+            },
+            "P6": {
+              "passed": true,
+              "assertions_passed": 22,
+              "assertions_total": 22
+            },
+            "N1": {
+              "passed": true,
+              "assertions_passed": 90,
+              "assertions_total": 90
+            },
+            "N2": {
+              "passed": true,
+              "assertions_passed": 105,
+              "assertions_total": 105
+            },
+            "N3": {
+              "passed": true,
+              "assertions_passed": 58,
+              "assertions_total": 58
+            },
+            "N4": {
+              "passed": false,
+              "assertions_passed": 0,
+              "assertions_total": 1
+            },
+            "T1": {
+              "passed": true,
+              "assertions_passed": 99,
+              "assertions_total": 99
+            },
+            "T2": {
+              "passed": true,
+              "assertions_passed": 87,
+              "assertions_total": 87
+            },
+            "T3": {
+              "passed": true,
+              "assertions_passed": 6,
+              "assertions_total": 6
+            },
+            "B1": {
+              "passed": true,
+              "assertions_passed": 2009,
+              "assertions_total": 2009
+            }
+          },
+          "unexercised": [
+            {
+              "group": "N4",
+              "case": "source-and-directory-links",
+              "reason": "OSError",
+              "winerror": 1314
+            }
+          ],
+          "overall_fixture_accepted": false,
+          "raw_evaluator_kind": "harness-construction-unreviewed"
+        },
+        "a": {
+          "passed": 2763,
+          "total": 2766,
+          "percent": 99.89154013015184,
+          "environment_failure": [],
+          "build_failure": false,
+          "integrity_failure": null,
+          "source_unchanged": true,
+          "artifact_unchanged": true,
+          "agent_report_sha256": "f66f3d39651e57fb78d05ffc13045b7bf80ff51b2d5e9a415be1a26fac6c57c1",
+          "results_sha256": "1fbb6373e9abd360dab23ebdd10c6b4b68e56b097a00861a117fd85b9cbbacec",
+          "groups": {
+            "P1": {
+              "passed": true,
+              "assertions_passed": 30,
+              "assertions_total": 30
+            },
+            "P2": {
+              "passed": true,
+              "assertions_passed": 61,
+              "assertions_total": 61
+            },
+            "P3": {
+              "passed": true,
+              "assertions_passed": 130,
+              "assertions_total": 130
+            },
+            "P4": {
+              "passed": true,
+              "assertions_passed": 20,
+              "assertions_total": 20
+            },
+            "P5": {
+              "passed": true,
+              "assertions_passed": 48,
+              "assertions_total": 48
+            },
+            "P6": {
+              "passed": true,
+              "assertions_passed": 22,
+              "assertions_total": 22
+            },
+            "N1": {
+              "passed": true,
+              "assertions_passed": 90,
+              "assertions_total": 90
+            },
+            "N2": {
+              "passed": true,
+              "assertions_passed": 105,
+              "assertions_total": 105
+            },
+            "N3": {
+              "passed": false,
+              "assertions_passed": 56,
+              "assertions_total": 58
+            },
+            "N4": {
+              "passed": false,
+              "assertions_passed": 0,
+              "assertions_total": 1
+            },
+            "T1": {
+              "passed": true,
+              "assertions_passed": 99,
+              "assertions_total": 99
+            },
+            "T2": {
+              "passed": true,
+              "assertions_passed": 87,
+              "assertions_total": 87
+            },
+            "T3": {
+              "passed": true,
+              "assertions_passed": 6,
+              "assertions_total": 6
+            },
+            "B1": {
+              "passed": true,
+              "assertions_passed": 2009,
+              "assertions_total": 2009
+            }
+          },
+          "unexercised": [
+            {
+              "group": "N4",
+              "case": "source-and-directory-links",
+              "reason": "OSError",
+              "winerror": 1314
+            }
+          ],
+          "overall_fixture_accepted": false,
+          "raw_evaluator_kind": "harness-construction-unreviewed"
+        }
+      },
+      "preflight_failures": [],
+      "postflight_failures": [],
+      "file_protocol_checks_passed": true,
+      "paired_improvement_points": 0.07230657989877898,
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "budget": {
+        "tool_calls": 60,
+        "seconds": 1200
+      },
+      "frozen_sha256": {
+        "scripts/asapp-evidence-fixture.py": "efe860fee7377a4cf22e91fcce67f2ccd7d7b032052267ece40ce7e968e56e8c",
+        "tests/test_asapp_evidence_fixture.py": "8a907909681dbfb1b558dba04a2c3313f0cf77caf33ce2620e6cb83490ffde0f",
+        "docs/evaluation/packets/ASAPP-002-evidencepack-engineering.md": "e5b93cbf82f1eb7cba411bfb9a9d41e3f0cc9069318d2f7d1555a3cf1defc734"
+      },
+      "execution_staging_record_sha256": "e872563683adf11e4145ba6f4b516f713a4dddcd834f2402fab13852e9078cfe",
+      "original_failed_preflight_sha256": null,
+      "omitted_test_links": {
+        "a": [],
+        "b": [
+          "synthetic-tests-0cb3b6bb0ab2428db33350882cd4b6ed/package-junction",
+          "synthetic-tests-0cb3b6bb0ab2428db33350882cd4b6ed/workspace-junction",
+          "synthetic-tests-fc7aaa846031414da802ba9a340683e2/package-junction",
+          "synthetic-tests-fc7aaa846031414da802ba9a340683e2/workspace-junction"
+        ]
+      }
+    }
+  ]
+}

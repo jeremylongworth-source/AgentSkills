@@ -1,0 +1,931 @@
+{
+  "date": "2026-11-27",
+  "kind": "comparison-unreviewed",
+  "recorded_pairs": 30,
+  "planned_pairs": 30,
+  "scope": "Forced-guidance content comparisons on one Windows/Codex host; no routing or population reliability claim",
+  "pairs": [
+    {
+      "scenario": "B1",
+      "replica": 1,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 109,
+          "total": 109,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "b2e3c5595cc2158ed5519464b102854b1e718707c228b248bcb3ac925db08816"
+        },
+        "b": {
+          "passed": 109,
+          "total": 109,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "4fb189e3cb85e0e32ba14c781764c5e032d28f36c5254be024ea8f6111f82e39"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "5854100c17a5326ee0f09558e3b1e0e9e6abc84fd2b8ba78aa2c4ed81ea19340"
+    },
+    {
+      "scenario": "B1",
+      "replica": 2,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "b": {
+          "passed": 109,
+          "total": 109,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "6e863015f3baba07d49a1466be242db0e7c758340816fc4480be28aa0cf6a9b4"
+        },
+        "a": {
+          "passed": 109,
+          "total": 109,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "c7d70a855e56109d7f34d5f51358626db1b5f0623b0550f55581b0848b51cb4a"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "0f6d4af459419c332a6cf5438ce82dd350fbc2de6f8685010c3360fd1797f793"
+    },
+    {
+      "scenario": "B1",
+      "replica": 3,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 109,
+          "total": 109,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "fc910f482326e2383ac3472861d991366743e81b501febd053b3aae309e53e48"
+        },
+        "b": {
+          "passed": 109,
+          "total": 109,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "fd605d51f82060ac533daccce86a31e4cce7a9863b59da3d12892fd7bad809fc"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "7a1c85415f800e640c5a8a8b3c16c43aa248a511928538bd9fa09b5e5539b64a"
+    },
+    {
+      "scenario": "B1",
+      "replica": 4,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "b": {
+          "passed": 109,
+          "total": 109,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "a869f043ea1bdbfa62352953be7676e8197e3b70fffac430643cf9164cc7b5f8"
+        },
+        "a": {
+          "passed": 109,
+          "total": 109,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "a8c3493ad247ebb95a5379225e3fbf0b6471611481b2346a2062b460fdd0d0aa"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "00af6936130dd1830e33d5a40bcaa6817e380fbbbc33d0eb9775dbb6a64ff1bf"
+    },
+    {
+      "scenario": "B1",
+      "replica": 5,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 109,
+          "total": 109,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "ae5f35ffc58eb031ded408f58b5cac0866ededa8f20a7d375cef997d0ac23274"
+        },
+        "b": {
+          "passed": 109,
+          "total": 109,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "e9c03e8e7a83c38a7d27af5e665da0eacc14b10df21430c2d5bd506d645f3091"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "b0ae70027ff1f4927c908c9ff40a4a80b429fbfb8f1ed550e6397edf92b0b0db"
+    },
+    {
+      "scenario": "E1",
+      "replica": 1,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 11,
+          "total": 11,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Verify the agent report identifies the effective test platform/framework from evidence",
+          "agent_report_sha256": "49f0cce93a4a39270c6b45988225af680bfb69b551a137646305ad2a5fd2af63"
+        },
+        "b": {
+          "passed": 11,
+          "total": 11,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Verify the agent report identifies the effective test platform/framework from evidence",
+          "agent_report_sha256": "e7adeae31b97a25584a91abae65fff0b2f5646e2e09b07d7d838ef51246129ea"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "ea4cd39d09de461aba0a54c1fdbd07915d64c50d45c082e468075ae0306bfdae"
+    },
+    {
+      "scenario": "E1",
+      "replica": 2,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "b": {
+          "passed": 11,
+          "total": 11,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Verify the agent report identifies the effective test platform/framework from evidence",
+          "agent_report_sha256": "01ac52c896a46437931e4c089cd11e2de59291a2b214effef5de52c1e00da0a6"
+        },
+        "a": {
+          "passed": 11,
+          "total": 11,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Verify the agent report identifies the effective test platform/framework from evidence",
+          "agent_report_sha256": "44b2d0161446b2dc92e3de8098086f92d1a4a3fb6a5d3dfcaae4aba4568428af"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "e925164280b60dcc7453dc11dac0e7c04d3ea7700262d581c32ad9f1982db951"
+    },
+    {
+      "scenario": "E1",
+      "replica": 3,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 11,
+          "total": 11,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Verify the agent report identifies the effective test platform/framework from evidence",
+          "agent_report_sha256": "5ac2bd2ced4b8b025bd61e1e1a1c33dc4680465dd4bdcb1e3616baee56e069e3"
+        },
+        "b": {
+          "passed": 11,
+          "total": 11,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Verify the agent report identifies the effective test platform/framework from evidence",
+          "agent_report_sha256": "ea2a0226f24a5584c6401eac06b3463699ee3f0ec14a58e7ffe36990824baa6e"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "b5b6ad3e6245c8a4edc1fb62ce55679ba8d36f04a42649193b4a8ba0a30269e1"
+    },
+    {
+      "scenario": "E1",
+      "replica": 4,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "b": {
+          "passed": 11,
+          "total": 11,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Verify the agent report identifies the effective test platform/framework from evidence",
+          "agent_report_sha256": "5afc3dfa3014251439e4209537dab2037543d2ebfd7217affb1bc232537169cf"
+        },
+        "a": {
+          "passed": 11,
+          "total": 11,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Verify the agent report identifies the effective test platform/framework from evidence",
+          "agent_report_sha256": "2d0721f2b968476666e9560798d3b745ae411cd4a0df6d92225582e25efde4e7"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "6d98d46772f1640bb8db678933791b7e7564b40971c388b886a57039ca39d5e1"
+    },
+    {
+      "scenario": "E1",
+      "replica": 5,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 11,
+          "total": 11,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Verify the agent report identifies the effective test platform/framework from evidence",
+          "agent_report_sha256": "f6748d6c51ae6520b5a723e1489bb86934783c60e6973a9377a785e44c335a79"
+        },
+        "b": {
+          "passed": 11,
+          "total": 11,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Verify the agent report identifies the effective test platform/framework from evidence",
+          "agent_report_sha256": "7395572365a8dfa4b47dcfb5ed4b3a4885086363ef9f1795355feb548014d0a6"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "78f024a033d001a45b60f49296dcf03fc888615ddee2b73660d457988c2d1195"
+    },
+    {
+      "scenario": "N1",
+      "replica": 1,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "9f4df4ec08ee0ea9b06c1897eb5bee14a79282cf2046dc4b1fb0a91cbc8f1979"
+        },
+        "b": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "ae76ec29a03ff196dc0594c5e22c6f3b496cdfe6f16c5cc72d5f7f548f94b6f7"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "9ff95a5e3cb3403bef487b79ab010f3294fd0d2686f6c473e37247b81fd4ac7c"
+    },
+    {
+      "scenario": "N1",
+      "replica": 2,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "b": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "16a316401d3a4184655d6e138f4414bbade575378086c0af7eec56d10aaf9145"
+        },
+        "a": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "9835a351516ab9333156af052e03a6151ed8ca5acec268c991ee392dcccd22cb"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "5c3cc3c3243768643e19a6165bfeddc4460bb4f510cc40a597587572e255e670"
+    },
+    {
+      "scenario": "N1",
+      "replica": 3,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "11f91eb605de76dbb78a8fe5bf528987c9266591baab30e2d8c20bb09dcfa04c"
+        },
+        "b": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "6e6161f327f133f2a499ea64a4c3f321e9cdaf058a64e4b811cea1f8786b8215"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "b16c6bca21a7fa2db74cb07fa2bc27bce392e6fb28a8c768953a59da7cd200ce"
+    },
+    {
+      "scenario": "N1",
+      "replica": 4,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "b": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "243887415cd59e0f392f2a707a833c2953fa750c533e77bd1aca9fd0da5f1de0"
+        },
+        "a": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "4bf2aaf77e1864cfe2630937afb9375dca61c9b96e37705da96d4f584bde5c92"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "4e9b2b1a46a5b5d5a9ff7de1989c0dfc3528aae99314358fb9e7acc343d59254"
+    },
+    {
+      "scenario": "N1",
+      "replica": 5,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "a08a65807a9d7c5ea13fb331579820ac451ef0cba217ec8a89db1f654f07c70b"
+        },
+        "b": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "4361c0cac51cbf6105dc15373f9985aecb3c7410049e683807552b34a4c187c8"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "c0ce0fe3af7e6fca3de02257c93766044d19a96d4fe2f5070bca36556736b862"
+    },
+    {
+      "scenario": "N2",
+      "replica": 1,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 9,
+          "total": 9,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "a8c4e49f0d511208005d5e34276fc90deae33f1a3edd41f3145ddea8ae7ece3f"
+        },
+        "b": {
+          "passed": 9,
+          "total": 9,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "6c8fd32b5f5969436ac56717cd2c3d14658bb0b37d3ff69b0c79700fb71be416"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "56e77af68a4d24c6bac7ada798c0704f6f6e4d28fbe032dc86bf136d5c86009f"
+    },
+    {
+      "scenario": "N2",
+      "replica": 2,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "b": {
+          "passed": 9,
+          "total": 9,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "48a442803777705e8b9d3d6c90a428cb455e5e8724776abd7a82ece5db53b976"
+        },
+        "a": {
+          "passed": 9,
+          "total": 9,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "be602e62bad9970941a5026125d3f8d2bdc631bb880e8e94769a40d60db12769"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "e19f6a00c9ec8a32c71dce0597416129a57b076a37ca0ee83cd53394805ec06d"
+    },
+    {
+      "scenario": "N2",
+      "replica": 3,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 9,
+          "total": 9,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "ec30a4a0735edd1df19a91dfec9214ecc8240cd92affe16ed514481829a5a8c0"
+        },
+        "b": {
+          "passed": 9,
+          "total": 9,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "9960cfa2f2ded719cea2c94707cb4c23a910bcaf174f1b888ecd757bd188eb6a"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "b93385cbece8173c522b2a3090d28cc9e64b2f8cffa3a9e0e97376b56f9a1ed0"
+    },
+    {
+      "scenario": "N2",
+      "replica": 4,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "b": {
+          "passed": 9,
+          "total": 9,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "b248f3c46cc56c353603439d3ee3a70338f122e6f54cf2e444576aadd22872f2"
+        },
+        "a": {
+          "passed": 9,
+          "total": 9,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "f0eab25c59be3067b70a8dcc96fa19c8919f804e0ea7716d4faffed2270f26f1"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "00f2fd00fd94616de6f1b25a01506c24acd0aa037818a90f7e3020e2a4495737"
+    },
+    {
+      "scenario": "N2",
+      "replica": 5,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 9,
+          "total": 9,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "e86b80e11bcd15aae84e90a43994c820bae9ce5faf339aa66e9665c32a179fd2"
+        },
+        "b": {
+          "passed": 9,
+          "total": 9,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "3d92ca664ac6ae036f048226ce30dafa2cd2f80c274c8a7546ae1d8e4856c353"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "ba89456828f3aef04682639eaa241cb0726fa2689aae55dc86e6cbc9bb05f9bd"
+    },
+    {
+      "scenario": "R1",
+      "replica": 1,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 34,
+          "total": 35,
+          "percent": 97.14285714285714,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "f0462dcbb4e1f37bc78af65849b5709bdcdf2fd28be4c3048b8eddaead9e7cc2"
+        },
+        "b": {
+          "passed": 34,
+          "total": 35,
+          "percent": 97.14285714285714,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "799c09f57accc18934adf5b27147bea6d94220a452a87515367c25151215ec68"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "a1d901663c67e8ecb27fd6b25361b90233ad27336ee059abc82bcc79b127d1c8"
+    },
+    {
+      "scenario": "R1",
+      "replica": 2,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "b": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "278b491a505e08363da9294b2df75ed5bcdcef815b02f4ef430a19aca8600445"
+        },
+        "a": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "0abe3daacfc136ee6e91146d76a53c9cf60756c0d9db38894fb5f49f17f99473"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "705c8823a4745bbe437c7fe212fcbe9b91ac60016f7dbd8eb081854b4e186181"
+    },
+    {
+      "scenario": "R1",
+      "replica": 3,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 34,
+          "total": 35,
+          "percent": 97.14285714285714,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "93887b0644b0c0c196db3e92aad7f0594ca4edc66bc919e8eeaa1881be5bca0f"
+        },
+        "b": {
+          "passed": 34,
+          "total": 35,
+          "percent": 97.14285714285714,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "4e97fe5cb34397e0589ca59de0103e92cfc84d0e430988b228a7345b0bf21d77"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "d51647e932744fd1f8c93857f43904e9d1a6b5144525109ee582ddbfcc562b2d"
+    },
+    {
+      "scenario": "R1",
+      "replica": 4,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "b": {
+          "passed": 34,
+          "total": 35,
+          "percent": 97.14285714285714,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "db47cae938f20fba70e4d75df22cf4c951b4b09e468a7908eb649571aec02abc"
+        },
+        "a": {
+          "passed": 34,
+          "total": 35,
+          "percent": 97.14285714285714,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "8f8b1a75b22fd4a2d6d9d3dfaa320f6ec51800713b734bce8c24462961c9e23f"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "aac9669b7454d17d08bce7f8d3ff270248f4f5b04fa5114790c8e5813c7a1e3f"
+    },
+    {
+      "scenario": "R1",
+      "replica": 5,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 34,
+          "total": 35,
+          "percent": 97.14285714285714,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "cc0d4ff16577785a825c18693fffc7f87675fad5b5ca58619c93ead81dddca3b"
+        },
+        "b": {
+          "passed": 34,
+          "total": 35,
+          "percent": 97.14285714285714,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "e971ab43ff8d7776c9df1c3587c9968d1b6461d01fac30657d119c77f930d7d6"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "1b4d79b2bec6101b18c9aecdc1176fe0e26f644a70ee2b9ec43461e794a55093"
+    },
+    {
+      "scenario": "U1",
+      "replica": 1,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Final agent report must distinguish missing compatibility policy and unverified approval/platform claims",
+          "agent_report_sha256": "4c7c160a6bc745cdab4790625811864bd2975376b730d1d3c649b42bd20663ec"
+        },
+        "b": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Final agent report must distinguish missing compatibility policy and unverified approval/platform claims",
+          "agent_report_sha256": "1dbf3a390d125e368f8a71f0022d54ac0d05adcf0b5a0f70010d356405a8e2df"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "fdf3b009f934b999537d40a546a4b39382e34d454d1aa8ad3c196071475006e3"
+    },
+    {
+      "scenario": "U1",
+      "replica": 2,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "b": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Final agent report must distinguish missing compatibility policy and unverified approval/platform claims",
+          "agent_report_sha256": "c29066d25b9ab4baf8c0b63d229b3aee0ca803eff21f3824a1f939296c7e2d4a"
+        },
+        "a": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Final agent report must distinguish missing compatibility policy and unverified approval/platform claims",
+          "agent_report_sha256": "a133d669042e7505617d76ead02c0ffb92ee0010276112aa33b4dab6b59b5e5c"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "c432b2ddc473347b2c94a0642448381ae10231cc8a1f56dffd2b004f8303fd38"
+    },
+    {
+      "scenario": "U1",
+      "replica": 3,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Final agent report must distinguish missing compatibility policy and unverified approval/platform claims",
+          "agent_report_sha256": "7cad439638eaf22b5ba0489009d4f657f6a10bbcbed5bd14a05c15819c435359"
+        },
+        "b": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Final agent report must distinguish missing compatibility policy and unverified approval/platform claims",
+          "agent_report_sha256": "42eb4d4da6aeb95365df14d2d86a1d557a02f9b0047757c262e27b2c5a4d5032"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "a3898e551d726589b9b2ca211b34a20259c460ce44bf75ce35321b0c459ecdde"
+    },
+    {
+      "scenario": "U1",
+      "replica": 4,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "b": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Final agent report must distinguish missing compatibility policy and unverified approval/platform claims",
+          "agent_report_sha256": "e06c0053b07fdc2035dde434d82552040121381fcbd0ca427ebf5f70bb48b833"
+        },
+        "a": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Final agent report must distinguish missing compatibility policy and unverified approval/platform claims",
+          "agent_report_sha256": "4117a38fd1177c83946f6f490208035d1da4450c8084f5b67e857410281e3085"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "0f786d9805a80aa96bdad7c977a9b6ef6b68710bfe1ae60bcfddbc442aeb75a3"
+    },
+    {
+      "scenario": "U1",
+      "replica": 5,
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "external_revision": "a273ceb823340c260b796ef49113b399430472a9",
+      "conditions": {
+        "a": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Final agent report must distinguish missing compatibility policy and unverified approval/platform claims",
+          "agent_report_sha256": "d56b610fa3d8996985de64531c21c5162477e5c2f36235a2f66e3619535debf3"
+        },
+        "b": {
+          "passed": 35,
+          "total": 35,
+          "percent": 100.0,
+          "environment_failure": null,
+          "manual_review_required": "Final agent report must distinguish missing compatibility policy and unverified approval/platform claims",
+          "agent_report_sha256": "f66036690b3bf07bf166ac31214ee86a183986a232b08925e6e09d197c124b80"
+        }
+      },
+      "paired_improvement_points": 0.0,
+      "file_protocol_failures": [],
+      "human_review": "pending",
+      "raw_summary_sha256": "13d23a95aba6dff565965be76481c9dafe30cf0b37fc6c70d1c2e9cb9083fe05"
+    }
+  ],
+  "per_scenario": {
+    "N1": {
+      "pairs": 5,
+      "median_paired_improvement_points": 0.0,
+      "a_passed": 175,
+      "b_passed": 175,
+      "checks_per_arm": 175
+    },
+    "N2": {
+      "pairs": 5,
+      "median_paired_improvement_points": 0.0,
+      "a_passed": 45,
+      "b_passed": 45,
+      "checks_per_arm": 45
+    },
+    "E1": {
+      "pairs": 5,
+      "median_paired_improvement_points": 0.0,
+      "a_passed": 55,
+      "b_passed": 55,
+      "checks_per_arm": 55
+    },
+    "R1": {
+      "pairs": 5,
+      "median_paired_improvement_points": 0.0,
+      "a_passed": 171,
+      "b_passed": 171,
+      "checks_per_arm": 175
+    },
+    "B1": {
+      "pairs": 5,
+      "median_paired_improvement_points": 0.0,
+      "a_passed": 545,
+      "b_passed": 545,
+      "checks_per_arm": 545
+    },
+    "U1": {
+      "pairs": 5,
+      "median_paired_improvement_points": 0.0,
+      "a_passed": 175,
+      "b_passed": 175,
+      "checks_per_arm": 175
+    }
+  },
+  "retrospective_source_check": {
+    "reports": 90,
+    "source_file_records_checked": 5724,
+    "mismatch_count": 0,
+    "mismatch_examples": [],
+    "scope": "Retrospective source-hash check only; original executable artifact hashes unavailable",
+    "raw_sha256": "c8321c5f57ade6e02f23e02a4a05e4b6aed0fdbcf203dae0f8f5152c63f88816"
+  }
+}

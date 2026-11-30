@@ -60,6 +60,9 @@ function Invoke-PowerShellFile {
   $psArgs += @('-File', $Path)
   $psArgs += $Arguments
   & $PowerShellHost @psArgs
+  if ($LASTEXITCODE -ne 0) {
+    throw "PowerShell check failed: $Path (exit code $LASTEXITCODE)."
+  }
 }
 
 function Invoke-Check {
@@ -98,6 +101,7 @@ function Invoke-RgNoMatches {
 
 Invoke-Check "git diff whitespace" {
   git -C $RepoRoot diff --check
+  if ($LASTEXITCODE -ne 0) { throw "Git whitespace check failed." }
 }
 
 Invoke-Check "skill and skillset validation" {
@@ -123,6 +127,16 @@ Invoke-Check "installer scope and preservation regression tests" {
   if ($LASTEXITCODE -ne 0) { throw "Installer regression tests failed." }
 }
 
+Invoke-Check "application engineering harness regression tests" {
+  python -m unittest discover -s (Join-Path $RepoRoot 'tests') -p 'test_asapp*.py'
+  if ($LASTEXITCODE -ne 0) { throw "Application engineering harness regression tests failed." }
+}
+
+Invoke-Check "release check failure propagation regression tests" {
+  python (Join-Path $RepoRoot 'tests/test_release_check.py')
+  if ($LASTEXITCODE -ne 0) { throw "Release check regression tests failed." }
+}
+
 Invoke-Check "skillset listing" {
   Invoke-PowerShellFile (Join-Path $RepoRoot 'scripts/list-skillsets.ps1') @('-RepoRoot', $RepoRoot, '-Markdown')
 }
@@ -141,11 +155,13 @@ if (-not $SkipPublishDryRun) {
   Invoke-Check "gh skill publish dry run" {
     $gh = Find-GitHubCli
     & $gh skill publish --dry-run
+    if ($LASTEXITCODE -ne 0) { throw "gh skill publish dry run failed." }
   }
 }
 
 Invoke-Check "git status summary" {
   $status = git -C $RepoRoot status --short
+  if ($LASTEXITCODE -ne 0) { throw "Git status failed." }
   if ($status) {
     Write-Host "Working tree has changes:"
     $status | ForEach-Object { Write-Host $_ }

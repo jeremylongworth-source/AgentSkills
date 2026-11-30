@@ -1,3 +1,10 @@
+application-contract-validation:
+  - api-contract-design
+  - error-handling-contracts
+  - unit-test-generation
+  - integration-test-plan
+application-scope-boundary:
+  - unit-test-generation
 browser-game-build:
   - product-brainstorming-planning
   - game-skill-orchestration

@@ -21,12 +21,17 @@ $skills = Get-ChildItem -Path $skillsDir -Directory | Sort-Object Name
 if (Test-Path $Validator) {
   foreach ($skill in $skills) {
     python $Validator $skill.FullName | Out-Null
+    if ($LASTEXITCODE -ne 0) {
+      throw "External skill validation failed for $($skill.Name) (exit code $LASTEXITCODE)."
+    }
   }
 } else {
   Write-Host "External skill validator not found; using repo-local skill checks."
 }
 
-python (Join-Path $RepoRoot 'scripts/validate-skill-files.py') --repo-root $RepoRoot
-python (Join-Path $RepoRoot 'scripts/validate-skillsets.py') --repo-root $RepoRoot
-python (Join-Path $RepoRoot 'scripts/validate-scenarios.py') --repo-root $RepoRoot
-python (Join-Path $RepoRoot 'scripts/validate-docs.py') --repo-root $RepoRoot
+foreach ($name in @('validate-skill-files.py', 'validate-skillsets.py', 'validate-scenarios.py', 'validate-docs.py')) {
+  python (Join-Path $RepoRoot "scripts/$name") --repo-root $RepoRoot
+  if ($LASTEXITCODE -ne 0) {
+    throw "$name failed (exit code $LASTEXITCODE)."
+  }
+}

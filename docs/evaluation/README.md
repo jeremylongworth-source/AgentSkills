@@ -16,6 +16,11 @@ Start here:
 
 Validation packets:
 
+- [ASAPP-001 .NET reuse experiment (initial live pilots; repeated trials pending)](packets/ASAPP-001-dotnet-reuse.md)
+- [ASAPP-002 EvidencePack engineering contract](packets/ASAPP-002-evidencepack-engineering.md)
+- [ASAPP-003 calculation kernel calibration](packets/ASAPP-003-calculation-kernel.md)
+- [ASAPP-004 .NET/Python exchange calibration](packets/ASAPP-004-dotnet-python-interop.md)
+- [ASAPP-005 accepted-format composition follow-up](packets/ASAPP-005-accepted-format-followup.md)
 - [packet index](packets/README.md)
 - [AGENTOPS-001](packets/AGENTOPS-001-agentops-evaluation.md)
 - [AGENTOPS-002](packets/AGENTOPS-002-skill-security-audit.md)
@@ -30,6 +35,14 @@ Validation packets:
 
 Validation reports:
 
+- [ASAPP-001 harness calibration (six scenarios; human review pending)](reports/ASAPP-001-harness-calibration.md)
+- [ASAPP-001 initial exploratory screening (live pilot; promotion pending)](reports/ASAPP-001-exploratory-screening.md)
+- [ASAPP-001 controlled comparisons (all 30 pairs; review pending)](reports/ASAPP-001-controlled-comparisons.md)
+- [ASAPP-001 experimental composition and task-level routing](reports/ASAPP-001-composition-validation.md)
+- [ASAPP-002 EvidencePack harness calibration](reports/ASAPP-002-harness-calibration.md)
+- [ASAPP-003 bounded upstream parity](reports/ASAPP-003-upstream-parity.md)
+- [ASAPP-004 interoperability harness calibration](reports/ASAPP-004-harness-calibration.md)
+- [AS-APP context measurements and host evidence](reports/ASAPP-context-and-host-evidence.md)
 - [agentops-evaluation AGENTOPS-001](reports/agentops-evaluation-AGENTOPS-001.md)
 - [agentops-evaluation AGENTOPS-002](reports/agentops-evaluation-AGENTOPS-002.md)
 - [agentops-evaluation AGENTOPS-003](reports/agentops-evaluation-AGENTOPS-003.md)

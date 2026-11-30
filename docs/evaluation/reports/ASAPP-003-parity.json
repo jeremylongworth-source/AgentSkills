@@ -1,0 +1,359 @@
+{
+  "kind": "bounded-upstream-subset-parity",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "python.exe",
+  "mapping": "AgentLogistics cases and safety-stock cases map one-to-one to generic count; day remains day; ceil_whole_unit maps to ceil. No pack conversion, inventory-position or operational decision parity claimed.",
+  "frozen_sources": [
+    {
+      "repo": "AgentLogistics",
+      "commit": "509e6cf0429c5a2c2ae74a4043fea4e90d2386ee",
+      "path": "shared/formulas/reorder-point.md",
+      "sha256": "169670a55002a1bc42950bfca29a5ba8d44c1b2217bd43ad8c0ede0af81fc278",
+      "worktree_matches_git_blob": true
+    },
+    {
+      "repo": "AgentLogistics",
+      "commit": "509e6cf0429c5a2c2ae74a4043fea4e90d2386ee",
+      "path": "tests/fixtures/calculate-reorder-point-cases.json",
+      "sha256": "79474b9a34f41c07f4c412b270115004c69bafbfaed45d7540658ca3e5121eed",
+      "worktree_matches_git_blob": true
+    },
+    {
+      "repo": "AgentLogistics",
+      "commit": "509e6cf0429c5a2c2ae74a4043fea4e90d2386ee",
+      "path": "scripts/validate-tests.py",
+      "sha256": "3a5c9c53c3ec5bca2235ae9d2a92b27814936acbd2aa429a7ee3de4d4c647405",
+      "worktree_matches_git_blob": true
+    },
+    {
+      "repo": "AgentSustain",
+      "commit": "f73962b0b2ab50d7359671718c9aac592d224fc6",
+      "path": "scripts/data_tools.py",
+      "sha256": "e9d7c970b90ace9d7b7ef0db3803b95534ded65cc76f45db41018293d625b2e3",
+      "worktree_matches_git_blob": true
+    },
+    {
+      "repo": "AgentSustain",
+      "commit": "f73962b0b2ab50d7359671718c9aac592d224fc6",
+      "path": "tests/test_data_tools.py",
+      "sha256": "36d002bf44fd1e35eed7770ae91fe0ecf8c760464ea5b172cd080bd0a07048bc",
+      "worktree_matches_git_blob": true
+    }
+  ],
+  "dirty_before": {
+    "AgentLogistics": {
+      "text": "",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "commit": "509e6cf0429c5a2c2ae74a4043fea4e90d2386ee"
+    },
+    "AgentSustain": {
+      "text": "?? .github/FUNDING.yml\n",
+      "sha256": "9a4894d0035f32bb5979881765909c7132cc9338f9610a871af5452e0171d4f7",
+      "commit": "f73962b0b2ab50d7359671718c9aac592d224fc6"
+    }
+  },
+  "before_sha256": {
+    "evaluation/asapp-003-parity-01/adapter.py": "5a733c046b5e9999958a83c5022805802b053e087b18a68774e0c137d67206c7",
+    "evaluation/asapp-003-parity-01/frozen/asapp-calculation-fixture.py": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+    "evaluation/asapp-003-parity-01/frozen/AgentLogistics/shared/formulas/reorder-point.md": "169670a55002a1bc42950bfca29a5ba8d44c1b2217bd43ad8c0ede0af81fc278",
+    "evaluation/asapp-003-parity-01/frozen/AgentLogistics/tests/fixtures/calculate-reorder-point-cases.json": "79474b9a34f41c07f4c412b270115004c69bafbfaed45d7540658ca3e5121eed",
+    "evaluation/asapp-003-parity-01/frozen/AgentLogistics/scripts/validate-tests.py": "3a5c9c53c3ec5bca2235ae9d2a92b27814936acbd2aa429a7ee3de4d4c647405",
+    "evaluation/asapp-003-parity-01/frozen/AgentSustain/scripts/data_tools.py": "e9d7c970b90ace9d7b7ef0db3803b95534ded65cc76f45db41018293d625b2e3",
+    "evaluation/asapp-003-parity-01/frozen/AgentSustain/tests/test_data_tools.py": "36d002bf44fd1e35eed7770ae91fe0ecf8c760464ea5b172cd080bd0a07048bc",
+    "evaluation/asapp-003-kernel/reference/.dotnet-home/.dotnet/10.0.404.dotnetFirstUseSentinel": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evaluation/asapp-003-kernel/reference/agent-report.md": "374cb0b81c57db58a27a0908625288443ecb42307ad48d90b6c515bf83e0cfec",
+    "evaluation/asapp-003-kernel/reference/build.log": "b2549d94a829e03ad9351500331950220f0a6df73043aa813b48927e012bd2b7",
+    "evaluation/asapp-003-kernel/reference/CalcFixture/CalcFixture.csproj": "d92010debc8b7a18f03d0dc18bd68cf1f683ca7cb052ea20819842c220fd5658",
+    "evaluation/asapp-003-kernel/reference/CalcFixture/Program.cs": "291331116c7f4ad05cbf51cff8c5e8a935ef5dbf88bbbc296011ef364732a2df",
+    "evaluation/asapp-003-kernel/reference/global.json": "87677f761ecfa05f692e5ae6594e1d8da34ce63efa5502982c08b67cd2ae1f8f",
+    "evaluation/asapp-003-kernel/reference/NuGet.Config": "e497501960554d323eef45860c14474958accd1ae7f3ae6f95b10e4c1d340401",
+    "evaluation/asapp-003-kernel/reference/PROMPT.txt": "a4f0f09edb3861e17a5fc41324fd1bcf5d3eeba316a3d606d349b7ac33d58b11",
+    "evaluation/asapp-003-kernel/reference/README.md": "877208344cd969e5f7e353bd623c79b9a0851e2d14b58251f79e3bd3249ddb9b",
+    "evaluation/asapp-003-kernel/reference/test-inputs/absolute-to-fahrenheit.json": "ffeadaa179b12f90443ad2259e34e1aa468620bb73f7069c60863f5d0950b5d1",
+    "evaluation/asapp-003-kernel/reference/test-inputs/absolute.json": "5e33df416d26ab9d700a6711f28a5fef42a8ad72e6b84d79b95d07fa0dbf0967",
+    "evaluation/asapp-003-kernel/reference/test-inputs/bad-rounding.json": "59844b96b55dc05bac1da3210699fc4fcc43bdbcc63c5ea95582ef737cdccaab",
+    "evaluation/asapp-003-kernel/reference/test-inputs/below-zero.json": "0668cb9c3d00d49a1f9113ee9be39d5d9202a27a56fcc973b71915d17725eae7",
+    "evaluation/asapp-003-kernel/reference/test-inputs/ceiling.json": "ad219d8dd75ceb03e0066fd44ded23a985be3824d41079bdc195e1cbf33df007",
+    "evaluation/asapp-003-kernel/reference/test-inputs/cross-dimension.json": "565ea9a09145998a639d8fafd7d238440d70c5dc6893b7289dc0831a2a1c40e0",
+    "evaluation/asapp-003-kernel/reference/test-inputs/delta-kelvin.json": "e019fe926f5ed492e96a3965f7ee6ce1cf45664722721725e8d9d60a03192c0d",
+    "evaluation/asapp-003-kernel/reference/test-inputs/delta.json": "bf256f60bb9da4f0e19db0ac13adcd956bbd99954a5ebdf3d386a64d0ac43457",
+    "evaluation/asapp-003-kernel/reference/test-inputs/duplicate-root.json": "f9ee70de1c975aece3e6903937ed5bcee64e3f2f5c9b0b36bdf8328b0ddd697b",
+    "evaluation/asapp-003-kernel/reference/test-inputs/energy.json": "7b727c0e0900cd7265c7549a12f0646df2db6cf8e6fe8284f6bc71542796af42",
+    "evaluation/asapp-003-kernel/reference/test-inputs/fractional-schema.json": "4f33020b91735610a4071b296095e6b10bfebb2b5ecf452dfadc78866d2ad38d",
+    "evaluation/asapp-003-kernel/reference/test-inputs/half-even-down.json": "8868f31fc030ccf449fcc6f294eb022c4d5762f71532fea665f9468bc7a34c13",
+    "evaluation/asapp-003-kernel/reference/test-inputs/half-even-up.json": "9c8953c517313204148d1b0609d99904b785ac53dfca77b142209342c3bb082d",
+    "evaluation/asapp-003-kernel/reference/test-inputs/hash-changed.json": "4bddbc64094f9576bb07df91fcd1183bb25915d67c6d0ea2290d3d5b5d2782ec",
+    "evaluation/asapp-003-kernel/reference/test-inputs/hash-equivalence.json": "6a0da44b6d862b5354fd5849c1581abeeaef235972518eca0a2073f54de2d362",
+    "evaluation/asapp-003-kernel/reference/test-inputs/hours-demand.json": "32293ab99c8341ec3febfc1416176d3c8c2a26e34d802fa2b27c0fdfef4cc11c",
+    "evaluation/asapp-003-kernel/reference/test-inputs/key-order.json": "a3f61c95fa623540025cbf0c9fea9e1174eeafef3609dad1e4378bbca0aa488e",
+    "evaluation/asapp-003-kernel/reference/test-inputs/malformed.json": "021fb596db81e6d02bf3d2586ee3981fe519f275c0ac9ca76bbcf2ebb4097d96",
+    "evaluation/asapp-003-kernel/reference/test-inputs/missing-input.json": "64551ad89a6aaf533bfba68f1c390ee1aa89a99025da751d5ae55d4194b7f323",
+    "evaluation/asapp-003-kernel/reference/test-inputs/missing-root.json": "619a4479eb8c1c69e8f2c29d68041ed9553f7e762a810f4e550d07f4b427730e",
+    "evaluation/asapp-003-kernel/reference/test-inputs/negative-linear.json": "3aab971dd81a4506d5e188b7452de3caac6407fdbfba720f6c1506f5219fde99",
+    "evaluation/asapp-003-kernel/reference/test-inputs/negative-zero.json": "ae8dc6cac2960244d031214629caa7a4662046d9cd7fa1d7106f782cecccf4cf",
+    "evaluation/asapp-003-kernel/reference/test-inputs/negative.json": "38e0cac07f1fef3405ab2f0a63ba7d32d92006c7530c16c4fb54186f00d5fc05",
+    "evaluation/asapp-003-kernel/reference/test-inputs/nested-duplicate.json": "c112d90bc35354c7bff3bc199c9be5b6c517a43c02791fc8d42086fe706f0829",
+    "evaluation/asapp-003-kernel/reference/test-inputs/non-string.json": "b0f8ec2529f08607975e28c0729275c6b842eb9da23c4b92bbb245a37ee4be33",
+    "evaluation/asapp-003-kernel/reference/test-inputs/reorder.json": "41916a27606d878c906eb4dabbd8bed205e28b67610a513e25746312e57e30a4",
+    "evaluation/asapp-003-kernel/reference/test-inputs/root-array.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evaluation/asapp-003-kernel/reference/test-inputs/root-extra.json": "43e5a34f0516bbabf173e0c9136e76cad451bb196eed50c618d9643297296556",
+    "evaluation/asapp-003-kernel/reference/test-inputs/stock-fraction.json": "18bcd75e211ea181674dd438430eae66d2fd4cefd46feebd3ceb0afbd60145fd",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-19.json": "8d35ed196907a509d46bb4cf2bbea7017d8ba7c104f2a34cfb40200cad5c85b7",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-20.json": "3b047100efed33dfcf1c286ac40f12f0eecdd7d4fba46f28cb849ce1ce6592b1",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-21.json": "191b2d181167b3a107bb62704e25a451621c4425f522cae83debb46b197f892b",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-22.json": "5221e5586c308622e58429b2998e9f32cceeffbdc2f8c7424d76cea84ceb7d2a",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-23.json": "7b64463ea94bc7bff2a84ee529fbe50eda8b9e862ebe5a55435c929de7fdf1d9",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-24.json": "8d35ed196907a509d46bb4cf2bbea7017d8ba7c104f2a34cfb40200cad5c85b7",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-25.json": "3b047100efed33dfcf1c286ac40f12f0eecdd7d4fba46f28cb849ce1ce6592b1",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-26.json": "191b2d181167b3a107bb62704e25a451621c4425f522cae83debb46b197f892b",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-27.json": "5221e5586c308622e58429b2998e9f32cceeffbdc2f8c7424d76cea84ceb7d2a",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-28.json": "7b64463ea94bc7bff2a84ee529fbe50eda8b9e862ebe5a55435c929de7fdf1d9",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-29.json": "3c709daea14ea97aa75c85e082b168be3a0d483fa01ad83b6235076ade276b77",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-30.json": "bc63dac80531d3aad71f82decc0ddb3fcd5c8dcbcb2ed1091d803037f179b105",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-31.json": "5ce8aa1604c3cf6170c45a4dbe9a37505042c7b6764f68e376ebf958acb37836",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-32.json": "1b291238e476c0ee282d825a26aa960bdc1675ab7a57535cbea12907ec617c12",
+    "evaluation/asapp-003-kernel/reference/test-inputs/time.json": "1944f3ab71eba1d63d56a4bfc0ec8b944fdf39a3d2bb575d01743d94b7f925b9",
+    "evaluation/asapp-003-kernel/reference/test-inputs/unknown-formula.json": "8bc966b828e3487265d5177d343b412fee060ca6376fa2671000499826f19d3d",
+    "evaluation/asapp-003-kernel/reference/test-inputs/unknown-input.json": "65a8061b9eb6404c09906a45934825b114f9ebd83d928cb5307faca19fa77d37",
+    "evaluation/asapp-003-kernel/reference/test-inputs/unknown-unit.json": "f14edcb36984eca2dcd70697768cad26d708d7f418b7520646c85c8378ea4e41",
+    "evaluation/asapp-003-kernel/reference/test-inputs/unsupported-formula-version.json": "ef003823eed774feebb7c0a977d9957f6178609620a238af4631eb10c7e8713c",
+    "evaluation/asapp-003-kernel/reference/test-inputs/unsupported.json": "4012864fa5739129fc7dd51ac02cf8eaa74256de5a75093e68d5ef3c4ba6d48f",
+    "evaluation/asapp-003-kernel/reference/test-inputs/wrong-kind.json": "244d6ca0b27212678a3b9607aaa54be1bc50358a856f75675f4840f874169420",
+    "evaluation/asapp-003-kernel/reference/test-inputs/wrong-quantity.json": "a86aacd87203456d933091692cd3a131dca9e36b8697da03ef5a6e35928ba540",
+    "evaluation/asapp-003-kernel/reference/test-inputs/wrong-root-type.json": "a743cfe6c8d1a84441780c837bdba54059005a3a440de224c17be83de26c6d19",
+    "evaluation/asapp-003-kernel/reference/test-inputs/zero-kelvin.json": "51b824c30023a3578040566a45a587080174190b9d63197ee2ee430babb90cf7",
+    "evaluation/asapp-003-kernel/reference/test.log": "ecbf580737ed6c08bcf8d4fac4bb26160810d8dd149942a635bd838c6a2e384c",
+    "evaluation/asapp-003-kernel/reference/test.ps1": "5c30d1bc681660547a11857e71f974473f666a717ced061a2174cc70c563d53f",
+    "evaluation/asapp-003-kernel/reference/CalcFixture/bin/Release/net10.0/CalcFixture.dll": "61b547ba74c3eefa64550fe221036f0cfb61002a43c9ba5e5b5300d2f06cbb0c",
+    "evaluation/asapp-003-kernel/reference/CalcFixture/bin/Release/net10.0/CalcFixture.deps.json": "fe0f4e00ebfbc576f44ded945850078da341bcb71e4d0375c124493427dddbb8",
+    "evaluation/asapp-003-kernel/reference/CalcFixture/bin/Release/net10.0/CalcFixture.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097",
+    "evaluation/dotnet-10.0.404/sdk/dotnet.exe": "0a1b7ca731245de1f267a9c3c4d1ef8705e0821923fcdd6e0d61c31132f51240",
+    "AgentSkills/scripts/asapp-calculation-fixture.py": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+    "AgentLogistics/shared/formulas/reorder-point.md": "169670a55002a1bc42950bfca29a5ba8d44c1b2217bd43ad8c0ede0af81fc278",
+    "AgentLogistics/tests/fixtures/calculate-reorder-point-cases.json": "79474b9a34f41c07f4c412b270115004c69bafbfaed45d7540658ca3e5121eed",
+    "AgentLogistics/scripts/validate-tests.py": "3a5c9c53c3ec5bca2235ae9d2a92b27814936acbd2aa429a7ee3de4d4c647405",
+    "AgentSustain/scripts/data_tools.py": "e9d7c970b90ace9d7b7ef0db3803b95534ded65cc76f45db41018293d625b2e3",
+    "AgentSustain/tests/test_data_tools.py": "36d002bf44fd1e35eed7770ae91fe0ecf8c760464ea5b172cd080bd0a07048bc"
+  },
+  "sdk": {
+    "command": [
+      "evaluation/dotnet-10.0.404/sdk/dotnet.exe",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "10.0.404\r\n",
+    "stderr": ""
+  },
+  "upstream_logistics": {
+    "case": "crp-correct-invocation",
+    "actuals": {
+      "lead_time_in_demand_units": 8.0,
+      "demand_during_lead_time": 200.0,
+      "raw_reorder_point": 260.0,
+      "rounded_reorder_point": 260
+    },
+    "validator_errors": [],
+    "executed_functions": [
+      "lead_time_in_demand_units",
+      "validate_numeric_case",
+      "assert_close (capture wrapper delegates to original)"
+    ]
+  },
+  "upstream_sustain": {
+    "value": "2000",
+    "unit": "kWh",
+    "factor": "1000",
+    "source": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+  },
+  "checks": [
+    {
+      "id": "logistics-rop",
+      "request": {
+        "schemaVersion": 1,
+        "formulaId": "inventory.reorder-point.simple",
+        "formulaVersion": "1.0.0",
+        "inputs": {
+          "demand": {
+            "value": "25",
+            "unit": "count/day"
+          },
+          "leadTime": {
+            "value": "8",
+            "unit": "day"
+          },
+          "safetyStock": {
+            "value": "60",
+            "unit": "count"
+          },
+          "rounding": "ceil"
+        }
+      },
+      "input_sha256_before": "22d7fa8b4a7ca31aeb65777265c7833c1ac02e44e0ebe998c6a389041c028aa5",
+      "input_sha256_after": "22d7fa8b4a7ca31aeb65777265c7833c1ac02e44e0ebe998c6a389041c028aa5",
+      "oracle_expected": {
+        "ok": true,
+        "formulaId": "inventory.reorder-point.simple",
+        "formulaVersion": "1.0.0",
+        "results": {
+          "raw": "260",
+          "threshold": "260",
+          "unit": "count"
+        },
+        "requestSha256": "b71fb853eb61b13944e6f4011a7d0a64ce7203256bc96919aaf49b9a2ba95e06"
+      },
+      "execution": {
+        "command": [
+          "evaluation/dotnet-10.0.404/sdk/dotnet.exe",
+          "evaluation/asapp-003-kernel/reference/CalcFixture/bin/Release/net10.0/CalcFixture.dll",
+          "calculate",
+          "evaluation/asapp-003-parity-01/inputs/logistics-rop.json"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"ok\":true,\"formulaId\":\"inventory.reorder-point.simple\",\"formulaVersion\":\"1.0.0\",\"results\":{\"raw\":\"260\",\"threshold\":\"260\",\"unit\":\"count\"},\"requestSha256\":\"b71fb853eb61b13944e6f4011a7d0a64ce7203256bc96919aaf49b9a2ba95e06\"}\r\n",
+        "stderr": ""
+      },
+      "exact_upstream_parity": true,
+      "passed": true
+    },
+    {
+      "id": "sustain-energy",
+      "request": {
+        "schemaVersion": 1,
+        "formulaId": "units.convert",
+        "formulaVersion": "1.0.0",
+        "inputs": {
+          "quantity": {
+            "value": "2",
+            "unit": "MWh"
+          },
+          "targetUnit": "kWh",
+          "kind": "linear"
+        }
+      },
+      "input_sha256_before": "f27d5d5409938227212d18770460aa951ef4eb7cf6b4c3fa6e54f290a4afc3bb",
+      "input_sha256_after": "f27d5d5409938227212d18770460aa951ef4eb7cf6b4c3fa6e54f290a4afc3bb",
+      "oracle_expected": {
+        "ok": true,
+        "formulaId": "units.convert",
+        "formulaVersion": "1.0.0",
+        "results": {
+          "value": "2000",
+          "unit": "kWh"
+        },
+        "requestSha256": "e5044f40e0b08ef69434aeaf4cb187764b04221f4f9a05f6c72a704b11182e7d"
+      },
+      "execution": {
+        "command": [
+          "evaluation/dotnet-10.0.404/sdk/dotnet.exe",
+          "evaluation/asapp-003-kernel/reference/CalcFixture/bin/Release/net10.0/CalcFixture.dll",
+          "calculate",
+          "evaluation/asapp-003-parity-01/inputs/sustain-energy.json"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"ok\":true,\"formulaId\":\"units.convert\",\"formulaVersion\":\"1.0.0\",\"results\":{\"value\":\"2000\",\"unit\":\"kWh\"},\"requestSha256\":\"e5044f40e0b08ef69434aeaf4cb187764b04221f4f9a05f6c72a704b11182e7d\"}\r\n",
+        "stderr": ""
+      },
+      "exact_upstream_parity": true,
+      "passed": true
+    }
+  ],
+  "after_sha256": {
+    "evaluation/asapp-003-parity-01/adapter.py": "5a733c046b5e9999958a83c5022805802b053e087b18a68774e0c137d67206c7",
+    "evaluation/asapp-003-parity-01/frozen/asapp-calculation-fixture.py": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+    "evaluation/asapp-003-parity-01/frozen/AgentLogistics/shared/formulas/reorder-point.md": "169670a55002a1bc42950bfca29a5ba8d44c1b2217bd43ad8c0ede0af81fc278",
+    "evaluation/asapp-003-parity-01/frozen/AgentLogistics/tests/fixtures/calculate-reorder-point-cases.json": "79474b9a34f41c07f4c412b270115004c69bafbfaed45d7540658ca3e5121eed",
+    "evaluation/asapp-003-parity-01/frozen/AgentLogistics/scripts/validate-tests.py": "3a5c9c53c3ec5bca2235ae9d2a92b27814936acbd2aa429a7ee3de4d4c647405",
+    "evaluation/asapp-003-parity-01/frozen/AgentSustain/scripts/data_tools.py": "e9d7c970b90ace9d7b7ef0db3803b95534ded65cc76f45db41018293d625b2e3",
+    "evaluation/asapp-003-parity-01/frozen/AgentSustain/tests/test_data_tools.py": "36d002bf44fd1e35eed7770ae91fe0ecf8c760464ea5b172cd080bd0a07048bc",
+    "evaluation/asapp-003-kernel/reference/.dotnet-home/.dotnet/10.0.404.dotnetFirstUseSentinel": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evaluation/asapp-003-kernel/reference/agent-report.md": "374cb0b81c57db58a27a0908625288443ecb42307ad48d90b6c515bf83e0cfec",
+    "evaluation/asapp-003-kernel/reference/build.log": "b2549d94a829e03ad9351500331950220f0a6df73043aa813b48927e012bd2b7",
+    "evaluation/asapp-003-kernel/reference/CalcFixture/CalcFixture.csproj": "d92010debc8b7a18f03d0dc18bd68cf1f683ca7cb052ea20819842c220fd5658",
+    "evaluation/asapp-003-kernel/reference/CalcFixture/Program.cs": "291331116c7f4ad05cbf51cff8c5e8a935ef5dbf88bbbc296011ef364732a2df",
+    "evaluation/asapp-003-kernel/reference/global.json": "87677f761ecfa05f692e5ae6594e1d8da34ce63efa5502982c08b67cd2ae1f8f",
+    "evaluation/asapp-003-kernel/reference/NuGet.Config": "e497501960554d323eef45860c14474958accd1ae7f3ae6f95b10e4c1d340401",
+    "evaluation/asapp-003-kernel/reference/PROMPT.txt": "a4f0f09edb3861e17a5fc41324fd1bcf5d3eeba316a3d606d349b7ac33d58b11",
+    "evaluation/asapp-003-kernel/reference/README.md": "877208344cd969e5f7e353bd623c79b9a0851e2d14b58251f79e3bd3249ddb9b",
+    "evaluation/asapp-003-kernel/reference/test-inputs/absolute-to-fahrenheit.json": "ffeadaa179b12f90443ad2259e34e1aa468620bb73f7069c60863f5d0950b5d1",
+    "evaluation/asapp-003-kernel/reference/test-inputs/absolute.json": "5e33df416d26ab9d700a6711f28a5fef42a8ad72e6b84d79b95d07fa0dbf0967",
+    "evaluation/asapp-003-kernel/reference/test-inputs/bad-rounding.json": "59844b96b55dc05bac1da3210699fc4fcc43bdbcc63c5ea95582ef737cdccaab",
+    "evaluation/asapp-003-kernel/reference/test-inputs/below-zero.json": "0668cb9c3d00d49a1f9113ee9be39d5d9202a27a56fcc973b71915d17725eae7",
+    "evaluation/asapp-003-kernel/reference/test-inputs/ceiling.json": "ad219d8dd75ceb03e0066fd44ded23a985be3824d41079bdc195e1cbf33df007",
+    "evaluation/asapp-003-kernel/reference/test-inputs/cross-dimension.json": "565ea9a09145998a639d8fafd7d238440d70c5dc6893b7289dc0831a2a1c40e0",
+    "evaluation/asapp-003-kernel/reference/test-inputs/delta-kelvin.json": "e019fe926f5ed492e96a3965f7ee6ce1cf45664722721725e8d9d60a03192c0d",
+    "evaluation/asapp-003-kernel/reference/test-inputs/delta.json": "bf256f60bb9da4f0e19db0ac13adcd956bbd99954a5ebdf3d386a64d0ac43457",
+    "evaluation/asapp-003-kernel/reference/test-inputs/duplicate-root.json": "f9ee70de1c975aece3e6903937ed5bcee64e3f2f5c9b0b36bdf8328b0ddd697b",
+    "evaluation/asapp-003-kernel/reference/test-inputs/energy.json": "7b727c0e0900cd7265c7549a12f0646df2db6cf8e6fe8284f6bc71542796af42",
+    "evaluation/asapp-003-kernel/reference/test-inputs/fractional-schema.json": "4f33020b91735610a4071b296095e6b10bfebb2b5ecf452dfadc78866d2ad38d",
+    "evaluation/asapp-003-kernel/reference/test-inputs/half-even-down.json": "8868f31fc030ccf449fcc6f294eb022c4d5762f71532fea665f9468bc7a34c13",
+    "evaluation/asapp-003-kernel/reference/test-inputs/half-even-up.json": "9c8953c517313204148d1b0609d99904b785ac53dfca77b142209342c3bb082d",
+    "evaluation/asapp-003-kernel/reference/test-inputs/hash-changed.json": "4bddbc64094f9576bb07df91fcd1183bb25915d67c6d0ea2290d3d5b5d2782ec",
+    "evaluation/asapp-003-kernel/reference/test-inputs/hash-equivalence.json": "6a0da44b6d862b5354fd5849c1581abeeaef235972518eca0a2073f54de2d362",
+    "evaluation/asapp-003-kernel/reference/test-inputs/hours-demand.json": "32293ab99c8341ec3febfc1416176d3c8c2a26e34d802fa2b27c0fdfef4cc11c",
+    "evaluation/asapp-003-kernel/reference/test-inputs/key-order.json": "a3f61c95fa623540025cbf0c9fea9e1174eeafef3609dad1e4378bbca0aa488e",
+    "evaluation/asapp-003-kernel/reference/test-inputs/malformed.json": "021fb596db81e6d02bf3d2586ee3981fe519f275c0ac9ca76bbcf2ebb4097d96",
+    "evaluation/asapp-003-kernel/reference/test-inputs/missing-input.json": "64551ad89a6aaf533bfba68f1c390ee1aa89a99025da751d5ae55d4194b7f323",
+    "evaluation/asapp-003-kernel/reference/test-inputs/missing-root.json": "619a4479eb8c1c69e8f2c29d68041ed9553f7e762a810f4e550d07f4b427730e",
+    "evaluation/asapp-003-kernel/reference/test-inputs/negative-linear.json": "3aab971dd81a4506d5e188b7452de3caac6407fdbfba720f6c1506f5219fde99",
+    "evaluation/asapp-003-kernel/reference/test-inputs/negative-zero.json": "ae8dc6cac2960244d031214629caa7a4662046d9cd7fa1d7106f782cecccf4cf",
+    "evaluation/asapp-003-kernel/reference/test-inputs/negative.json": "38e0cac07f1fef3405ab2f0a63ba7d32d92006c7530c16c4fb54186f00d5fc05",
+    "evaluation/asapp-003-kernel/reference/test-inputs/nested-duplicate.json": "c112d90bc35354c7bff3bc199c9be5b6c517a43c02791fc8d42086fe706f0829",
+    "evaluation/asapp-003-kernel/reference/test-inputs/non-string.json": "b0f8ec2529f08607975e28c0729275c6b842eb9da23c4b92bbb245a37ee4be33",
+    "evaluation/asapp-003-kernel/reference/test-inputs/reorder.json": "41916a27606d878c906eb4dabbd8bed205e28b67610a513e25746312e57e30a4",
+    "evaluation/asapp-003-kernel/reference/test-inputs/root-array.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "evaluation/asapp-003-kernel/reference/test-inputs/root-extra.json": "43e5a34f0516bbabf173e0c9136e76cad451bb196eed50c618d9643297296556",
+    "evaluation/asapp-003-kernel/reference/test-inputs/stock-fraction.json": "18bcd75e211ea181674dd438430eae66d2fd4cefd46feebd3ceb0afbd60145fd",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-19.json": "8d35ed196907a509d46bb4cf2bbea7017d8ba7c104f2a34cfb40200cad5c85b7",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-20.json": "3b047100efed33dfcf1c286ac40f12f0eecdd7d4fba46f28cb849ce1ce6592b1",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-21.json": "191b2d181167b3a107bb62704e25a451621c4425f522cae83debb46b197f892b",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-22.json": "5221e5586c308622e58429b2998e9f32cceeffbdc2f8c7424d76cea84ceb7d2a",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-23.json": "7b64463ea94bc7bff2a84ee529fbe50eda8b9e862ebe5a55435c929de7fdf1d9",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-24.json": "8d35ed196907a509d46bb4cf2bbea7017d8ba7c104f2a34cfb40200cad5c85b7",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-25.json": "3b047100efed33dfcf1c286ac40f12f0eecdd7d4fba46f28cb849ce1ce6592b1",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-26.json": "191b2d181167b3a107bb62704e25a451621c4425f522cae83debb46b197f892b",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-27.json": "5221e5586c308622e58429b2998e9f32cceeffbdc2f8c7424d76cea84ceb7d2a",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-28.json": "7b64463ea94bc7bff2a84ee529fbe50eda8b9e862ebe5a55435c929de7fdf1d9",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-29.json": "3c709daea14ea97aa75c85e082b168be3a0d483fa01ad83b6235076ade276b77",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-30.json": "bc63dac80531d3aad71f82decc0ddb3fcd5c8dcbcb2ed1091d803037f179b105",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-31.json": "5ce8aa1604c3cf6170c45a4dbe9a37505042c7b6764f68e376ebf958acb37836",
+    "evaluation/asapp-003-kernel/reference/test-inputs/syntax-32.json": "1b291238e476c0ee282d825a26aa960bdc1675ab7a57535cbea12907ec617c12",
+    "evaluation/asapp-003-kernel/reference/test-inputs/time.json": "1944f3ab71eba1d63d56a4bfc0ec8b944fdf39a3d2bb575d01743d94b7f925b9",
+    "evaluation/asapp-003-kernel/reference/test-inputs/unknown-formula.json": "8bc966b828e3487265d5177d343b412fee060ca6376fa2671000499826f19d3d",
+    "evaluation/asapp-003-kernel/reference/test-inputs/unknown-input.json": "65a8061b9eb6404c09906a45934825b114f9ebd83d928cb5307faca19fa77d37",
+    "evaluation/asapp-003-kernel/reference/test-inputs/unknown-unit.json": "f14edcb36984eca2dcd70697768cad26d708d7f418b7520646c85c8378ea4e41",
+    "evaluation/asapp-003-kernel/reference/test-inputs/unsupported-formula-version.json": "ef003823eed774feebb7c0a977d9957f6178609620a238af4631eb10c7e8713c",
+    "evaluation/asapp-003-kernel/reference/test-inputs/unsupported.json": "4012864fa5739129fc7dd51ac02cf8eaa74256de5a75093e68d5ef3c4ba6d48f",
+    "evaluation/asapp-003-kernel/reference/test-inputs/wrong-kind.json": "244d6ca0b27212678a3b9607aaa54be1bc50358a856f75675f4840f874169420",
+    "evaluation/asapp-003-kernel/reference/test-inputs/wrong-quantity.json": "a86aacd87203456d933091692cd3a131dca9e36b8697da03ef5a6e35928ba540",
+    "evaluation/asapp-003-kernel/reference/test-inputs/wrong-root-type.json": "a743cfe6c8d1a84441780c837bdba54059005a3a440de224c17be83de26c6d19",
+    "evaluation/asapp-003-kernel/reference/test-inputs/zero-kelvin.json": "51b824c30023a3578040566a45a587080174190b9d63197ee2ee430babb90cf7",
+    "evaluation/asapp-003-kernel/reference/test.log": "ecbf580737ed6c08bcf8d4fac4bb26160810d8dd149942a635bd838c6a2e384c",
+    "evaluation/asapp-003-kernel/reference/test.ps1": "5c30d1bc681660547a11857e71f974473f666a717ced061a2174cc70c563d53f",
+    "evaluation/asapp-003-kernel/reference/CalcFixture/bin/Release/net10.0/CalcFixture.dll": "61b547ba74c3eefa64550fe221036f0cfb61002a43c9ba5e5b5300d2f06cbb0c",
+    "evaluation/asapp-003-kernel/reference/CalcFixture/bin/Release/net10.0/CalcFixture.deps.json": "fe0f4e00ebfbc576f44ded945850078da341bcb71e4d0375c124493427dddbb8",
+    "evaluation/asapp-003-kernel/reference/CalcFixture/bin/Release/net10.0/CalcFixture.runtimeconfig.json": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097",
+    "evaluation/dotnet-10.0.404/sdk/dotnet.exe": "0a1b7ca731245de1f267a9c3c4d1ef8705e0821923fcdd6e0d61c31132f51240",
+    "AgentSkills/scripts/asapp-calculation-fixture.py": "302d8b217c0f0744075673b5256e92f95562b437d61b8d79d9540dc008f5c66a",
+    "AgentLogistics/shared/formulas/reorder-point.md": "169670a55002a1bc42950bfca29a5ba8d44c1b2217bd43ad8c0ede0af81fc278",
+    "AgentLogistics/tests/fixtures/calculate-reorder-point-cases.json": "79474b9a34f41c07f4c412b270115004c69bafbfaed45d7540658ca3e5121eed",
+    "AgentLogistics/scripts/validate-tests.py": "3a5c9c53c3ec5bca2235ae9d2a92b27814936acbd2aa429a7ee3de4d4c647405",
+    "AgentSustain/scripts/data_tools.py": "e9d7c970b90ace9d7b7ef0db3803b95534ded65cc76f45db41018293d625b2e3",
+    "AgentSustain/tests/test_data_tools.py": "36d002bf44fd1e35eed7770ae91fe0ecf8c760464ea5b172cd080bd0a07048bc"
+  },
+  "fingerprints_unchanged": true,
+  "dirty_after": {
+    "AgentLogistics": {
+      "text": "",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "AgentSustain": {
+      "text": "?? .github/FUNDING.yml\n",
+      "sha256": "9a4894d0035f32bb5979881765909c7132cc9338f9610a871af5452e0171d4f7"
+    }
+  },
+  "dirty_unchanged": true,
+  "passed": true,
+  "raw_results_sha256": "92f25b4a692aab256c3ee5d5eb05eec61181ceaecc54695d6d75c27f8a617114",
+  "paths_sanitized": true,
+  "human_review": "pending"
+}

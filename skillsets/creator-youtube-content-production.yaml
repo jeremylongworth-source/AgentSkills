@@ -1,0 +1,26 @@
+name: creator-youtube-content-production
+description: Modular Shorts and long-form YouTube creator production, thumbnail delivery, technically validated outputs, human-controlled publishing and performance-driven improvement.
+skills:
+  - content-pillars
+  - short-form-hooks
+  - content-calendar
+  - video-script
+  - thumbnail-title-brief
+  - ai-media-prompt-brief
+  - ai-video-prompt-pack
+  - social-asset-production
+  - local-video-assembly
+  - longform-to-shorts
+  - caption-writer
+  - creator-production-ops-brief
+  - publishing-checklist
+  - usage-rights-checklist
+  - creator-reputation-risk-review
+  - creator-content-performance-review
+  - youtube-delivery-profiles
+  - youtube-thumbnail-production
+  - youtube-performance-feedback
+  - concise-technical-writing
+mcp_presets:
+  - docs-research
+agents_file: agents/AGENTS.creator-youtube-content-production.md

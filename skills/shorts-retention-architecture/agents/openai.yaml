@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Retention Architecture"
+  short_description: "Design the first frame, scene pacing, escalating tension, payoff a"
+  default_prompt: "Use $shorts-retention-architecture for a reviewable, original vertical Shorts production task. Observe human publication approval gates."

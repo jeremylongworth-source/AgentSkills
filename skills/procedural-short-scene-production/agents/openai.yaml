@@ -1,0 +1,4 @@
+interface:
+  display_name: "Procedural Short Scene Production"
+  short_description: "Build reproducible vertical 3D shorts scenes with Blender or Three"
+  default_prompt: "Use $procedural-short-scene-production for a reviewable, original vertical Shorts production task. Observe human publication approval gates."

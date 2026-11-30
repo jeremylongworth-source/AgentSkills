@@ -90,6 +90,8 @@ starting points:
 - `skill-security-audit` for review-only install and publish security checks
 - `creator-content-engine` for content strategy, scripts, calendars, captions, and repurposing
 - `creator-brand-deals` for pitches, media kits, sponsorships, rights, and campaign recaps
+- `creator-youtube-content-production` for YouTube delivery, thumbnails, and performance feedback
+- `creator-youtube-viral-cinematic` for timed Shorts storyboards, procedural scenes, and draft review
 - `creator-youtube-local-production` for human-reviewed local narrated video production
 
 See the [full skillset catalog](https://github.com/jeremylongworth-source/AgentSkills/wiki/Skillset-Catalog) and the
@@ -101,7 +103,8 @@ The current manifests are: `agentops-evaluation`, `ai-transformation-governance`
 `creator-ai-production`, `creator-analytics-reporting`, `creator-brand-deals`,
 `creator-business-ops`, `creator-community`, `creator-content-engine`,
 `creator-monetization`, `creator-reputation-risk`,
-`creator-youtube-local-production`, `data-analytics-bi`,
+`creator-youtube-content-production`, `creator-youtube-local-production`,
+`creator-youtube-viral-cinematic`, `data-analytics-bi`,
 `devops-cloud-release`, `engineering-delivery`, `executive-command-center`,
 `founder-fundraising-ir`, `frontend-product`, `game-dev`, `global-foundation`,
 `html5-game-publishing`, `llm-skill-authoring`, `operating-cadence`,
@@ -124,9 +127,9 @@ The current manifests are: `agentops-evaluation`, `ai-transformation-governance`
 
 The current default-branch development scope validates:
 
-- 167 skill files
-- 35 skillsets
-- 128 routing scenarios
+- 175 skill files
+- 37 skillsets
+- 130 routing scenarios
 - all skillset install dry-runs
 - fresh Codex home smoke tests for `global-foundation`, `game-dev`, and `all`
 - docs consistency, secret, and local-path scans

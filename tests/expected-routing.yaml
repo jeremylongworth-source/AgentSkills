@@ -676,3 +676,51 @@ global-foundation:
   - safe-install-checklist
   - acceptance-criteria-mapper
   - concise-technical-writing
+
+creator-youtube-content-production:
+  - content-pillars
+  - short-form-hooks
+  - content-calendar
+  - video-script
+  - thumbnail-title-brief
+  - ai-media-prompt-brief
+  - ai-video-prompt-pack
+  - social-asset-production
+  - local-video-assembly
+  - longform-to-shorts
+  - caption-writer
+  - creator-production-ops-brief
+  - publishing-checklist
+  - usage-rights-checklist
+  - creator-reputation-risk-review
+  - creator-content-performance-review
+  - youtube-delivery-profiles
+  - youtube-thumbnail-production
+  - youtube-performance-feedback
+  - concise-technical-writing
+
+creator-youtube-viral-cinematic:
+  - content-pillars
+  - short-form-hooks
+  - video-script
+  - thumbnail-title-brief
+  - ai-media-prompt-brief
+  - ai-video-prompt-pack
+  - game-threejs-development
+  - game-cinematic-cutscene-design
+  - game-3d-asset-design
+  - social-asset-production
+  - local-video-assembly
+  - publishing-checklist
+  - usage-rights-checklist
+  - creator-reputation-risk-review
+  - creator-content-performance-review
+  - youtube-delivery-profiles
+  - youtube-thumbnail-production
+  - youtube-performance-feedback
+  - shorts-viral-concept-lab
+  - shorts-retention-architecture
+  - cinematic-scene-routing
+  - procedural-short-scene-production
+  - shorts-scene-quality-gate
+  - concise-technical-writing

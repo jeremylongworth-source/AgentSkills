@@ -5,6 +5,9 @@ is cut.
 
 ## Unreleased
 
+- Added two YouTube skillsets for delivery, thumbnail review, performance
+  feedback, and cinematic Shorts production.
+
 - Added sourced Astra setup guidance, an instruction source review, and eight
   prompt regression cases. Live model effectiveness remains unmeasured.
 - Clarified authorized follow-through, material clarification questions,
@@ -16,7 +19,7 @@ is cut.
 - Codex installation now supports explicit project scope, opt-in MCP setup,
   and opt-in project routing; global `AGENTS.md` is never changed.
 - Added installer regression coverage for scope, preservation and preflight
-  failure. Current development inventory: 167 skills, 35 skillsets, and 128
+  failure. Current development inventory: 175 skills, 37 skillsets, and 130
   routing scenarios.
 
 - Added `local-video-assembly` for FFMPEG render manifests, local video

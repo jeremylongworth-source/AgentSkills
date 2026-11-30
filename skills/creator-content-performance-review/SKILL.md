@@ -20,6 +20,14 @@ license: MIT
 6. Recommend next content actions, tests, repurposing opportunities, and
    follow-up checks.
 
+## Long-form YouTube CTA review
+
+When the episode log identifies a reveal-triggered like-and-subscribe CTA,
+inspect retention before, during and after the cue and subscribers gained
+where supplied. Compare similar videos or equivalent narrative positions
+where feasible; log confounders such as pacing, audience mix and packaging.
+Do not infer CTA causality from a single retention dip or spike.
+
 ## Safety Rules
 
 - Do not invent platform analytics, screenshots, comments, watch-time curves,

@@ -31,8 +31,9 @@ Future bundle:
 ## Long-form CTA acceptance
 
 For a narrated educational explainer, the package includes an earned reveal,
-1–2 second reaction hold, a concise explicit like-and-subscribe CTA, and a
-next-question bridge. The storyboard records provisional timing and visual
+natural reaction hold (typically about 2–3 seconds), a concise explicit
+like-and-subscribe CTA, and a next-question bridge. The storyboard records
+provisional timing and visual
 cue; QA verifies actual placement and avoids opening-hook interruptions.
 A CTA in the opening or only in the outro does not meet this default.
 

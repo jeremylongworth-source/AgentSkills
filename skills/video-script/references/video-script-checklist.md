@@ -34,7 +34,8 @@
 
 For narrated educational YouTube long-form videos, plan one primary spoken
 "Like and Subscribe" reminder immediately after a meaningful earned reveal,
-not before delivering value. Preserve a natural reaction hold (typically about 2–3 seconds)
+not before delivering value. Preserve a natural reaction hold
+(typically about 2–3 seconds)
 after the reveal; then use a brief (approximately 4–7 second) contextual CTA
 and transition into the next genuine unanswered question. Avoid interrupting
 proof, explanations, or the opening hook. Use restrained on-screen motion

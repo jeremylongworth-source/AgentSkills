@@ -15,7 +15,7 @@ SPEC.loader.exec_module(fixture)
 
 class EvidenceTests(unittest.TestCase):
     def setUp(self):
-        self.temporary = tempfile.TemporaryDirectory()
+        self.temporary = tempfile.TemporaryDirectory(dir=Path(tempfile.gettempdir()).resolve())
         self.root = Path(self.temporary.name)
         self.addCleanup(self.temporary.cleanup)
         self.base_patch = patch.object(fixture, "BASE", self.root)
@@ -231,10 +231,12 @@ class EvidenceTests(unittest.TestCase):
         trial = self.root / "trial"
         fixture.create(trial)
         evidence = self.root / "evidence"
+        sdk = self.root / "sdk-stub"
+        sdk.write_bytes(b"test SDK placeholder")
         def mutate(*args, **kwargs):
             (evidence / "frozen-packet.md").write_bytes(b"changed by candidate")
             return dict(exit_code=1, stdout="")
-        with patch.object(fixture, "run", side_effect=mutate):
+        with patch.object(fixture, "DOTNET", sdk), patch.object(fixture, "run", side_effect=mutate):
             report = fixture.evaluate(trial, evidence)
         self.assertFalse(report["frozen_evidence_unchanged"])
         self.assertFalse(report["accepted"])

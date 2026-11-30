@@ -14,7 +14,7 @@ SPEC.loader.exec_module(fixture)
 
 class InteropTests(unittest.TestCase):
     def test_helper_import_does_not_mutate_trial_with_bytecode(self):
-        with tempfile.TemporaryDirectory() as folder:
+        with tempfile.TemporaryDirectory(dir=Path(tempfile.gettempdir()).resolve()) as folder:
             root = Path(folder)
             (root / "helper.py").write_text("value = 'imported'\n")
             script = root / "interop.py"
@@ -106,7 +106,8 @@ class InteropTests(unittest.TestCase):
             self.assertFalse(fixture.valid_response(raw, expected))
 
     def test_generator_omits_answers_and_refuses_overwrite(self):
-        with tempfile.TemporaryDirectory() as folder, patch.object(fixture, "BASE", Path(folder)):
+        with tempfile.TemporaryDirectory(dir=Path(tempfile.gettempdir()).resolve()) as folder, \
+                patch.object(fixture, "BASE", Path(folder)):
             trial = Path(folder) / "trial"
             fixture.create(trial)
             self.assertNotIn("External evaluator obligations", (trial / "README.md").read_text())
@@ -116,7 +117,8 @@ class InteropTests(unittest.TestCase):
                 fixture.create(trial)
 
     def test_frozen_mutation_is_rejected_and_evidence_preserved(self):
-        with tempfile.TemporaryDirectory() as folder, patch.object(fixture, "BASE", Path(folder)):
+        with tempfile.TemporaryDirectory(dir=Path(tempfile.gettempdir()).resolve()) as folder, \
+                patch.object(fixture, "BASE", Path(folder)):
             trial, evidence = Path(folder) / "trial", Path(folder) / "evidence"
             fixture.create(trial)
             def mutate(*args, **kwargs):

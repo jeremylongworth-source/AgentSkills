@@ -118,7 +118,7 @@ class PairScoreTests(unittest.TestCase):
 
     def test_dangling_summary_entry_is_rejected(self):
         with tempfile.TemporaryDirectory() as temporary:
-            root = Path(temporary)
+            root = Path(temporary).resolve()
             self.setup_pair(root)
             # Deterministically model lstat seeing an entry that exists() misses;
             # creating Windows symlinks need not be permitted for this regression.

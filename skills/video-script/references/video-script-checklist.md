@@ -77,3 +77,24 @@ reaction hold and the next-question bridge.
 - [ ] Major revelations, explanation boundaries and scene changes have intentional breathing room.
 - [ ] Review the actual recording; preserve voice speed and extend picture timing rather than shorten intentional holds.
 - [ ] Confirm audible pauses and retimed CTA, captions and end-screen sync at master review.
+
+
+### Purposeful, natural pauses
+
+Write the narration as complete thought units. Mark each planned hold with
+its narrative purpose (anticipation, comprehension, reveal, reaction, or
+transition) and the intended visual action or intentional stillness. Around
+two seconds is a useful starting point for an important thought boundary,
+not a uniform rule for every sentence. Preserve natural phrasing within an
+idea, including ordinary breaths; never insert a pause mid-clause merely to
+match a timing grid. Let a result or question breathe longer when warranted.
+
+Make the recording instructions explicit before synthesis or recording.
+Review actual phrase boundaries and listen to the full sequence in context;
+waveform silence detection is a candidate locator, not proof of natural
+placement. Revise awkward or excessive pauses and carry intentional holds
+through visual, caption, music and CTA timing. Keep some holds genuinely
+quiet; do not automatically trigger a stinger or music swell at every gap.
+Extend runtime if necessary unless the owner explicitly specifies a cap.
+
+- [ ] Pauses are purposeful, varied, at complete thought boundaries, and reviewed in context; no mechanical uniform spacing.

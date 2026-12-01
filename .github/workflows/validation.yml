@@ -31,6 +31,43 @@ jobs:
         with:
           python-version: "3.x"
 
+      - name: Ensure ripgrep is available
+        shell: pwsh
+        run: |
+          if (-not (Get-Command rg -ErrorAction SilentlyContinue)) {
+            if ($IsWindows) {
+              choco install ripgrep --yes --no-progress
+              if ($LASTEXITCODE -ne 0) {
+                throw "Ripgrep installation failed."
+              }
+            } elseif ($IsLinux) {
+              sudo apt-get update
+              if ($LASTEXITCODE -ne 0) {
+                throw "Package index update failed."
+              }
+              sudo apt-get install -y ripgrep
+              if ($LASTEXITCODE -ne 0) {
+                throw "Ripgrep installation failed."
+              }
+            } elseif ($IsMacOS) {
+              brew install ripgrep
+              if ($LASTEXITCODE -ne 0) {
+                throw "Ripgrep installation failed."
+              }
+            } else {
+              throw "Unsupported CI operating system."
+            }
+          }
+
+          if (-not (Get-Command rg -ErrorAction SilentlyContinue)) {
+            throw "Ripgrep is not available on PATH."
+          }
+
+          rg --version
+          if ($LASTEXITCODE -ne 0) {
+            throw "Ripgrep verification failed."
+          }
+
       - name: Run release gate
         shell: pwsh
         run: |

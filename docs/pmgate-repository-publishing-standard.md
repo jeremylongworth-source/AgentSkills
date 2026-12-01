@@ -42,3 +42,7 @@ Hold public publication for unresolved ownership or licensing, material privacy/
 ## Rollout
 
 Pilot the package against a single public PMGate repository in preview mode, reconcile existing equivalents without overwrites, and review findings with the owner. Then roll out to the remaining public repositories incrementally. Private and commercial projects stay outside this package unless a separate profile is approved.
+
+## Portfolio monitoring
+
+Use the [public repository compliance audit](pmgate-portfolio-audit.md) for ongoing baseline verification and documented equivalents for existing repositories.

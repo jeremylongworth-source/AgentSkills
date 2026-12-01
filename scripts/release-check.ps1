@@ -137,6 +137,11 @@ Invoke-Check "PMGate publishing package regression tests" {
   if ($LASTEXITCODE -ne 0) { throw "Publishing package regression tests failed." }
 }
 
+Invoke-Check "PMGate portfolio audit regression tests" {
+  python (Join-Path $RepoRoot 'tests/test_pmgate_portfolio_audit.py')
+  if ($LASTEXITCODE -ne 0) { throw "Portfolio audit regression tests failed." }
+}
+
 Invoke-Check "skillset listing" {
   Invoke-PowerShellFile (Join-Path $RepoRoot 'scripts/list-skillsets.ps1') @('-RepoRoot', $RepoRoot, '-Markdown')
 }

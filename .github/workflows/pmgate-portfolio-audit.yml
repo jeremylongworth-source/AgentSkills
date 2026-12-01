@@ -1,0 +1,31 @@
+name: PMGate public repository audit
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 13 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    if: github.repository == 'jeremylongworth-source/AgentSkills'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Run read-only portfolio audit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/pmgate-portfolio-audit.py --output pmgate-portfolio-audit.json
+      - name: Upload public audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pmgate-public-repository-audit
+          path: pmgate-portfolio-audit.json
+          if-no-files-found: warn
+          retention-days: 30

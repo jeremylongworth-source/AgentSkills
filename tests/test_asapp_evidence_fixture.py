@@ -16,7 +16,7 @@ SPEC.loader.exec_module(fixture)
 class EvidenceTests(unittest.TestCase):
     def setUp(self):
         self.temporary = tempfile.TemporaryDirectory()
-        self.root = Path(self.temporary.name)
+        self.root = Path(self.temporary.name).resolve()
         self.addCleanup(self.temporary.cleanup)
         self.base_patch = patch.object(fixture, "BASE", self.root)
         self.base_patch.start()

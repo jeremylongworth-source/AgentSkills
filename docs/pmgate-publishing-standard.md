@@ -27,6 +27,16 @@ Preserve other approved funding entries where applicable; do not create a compet
 
 Missing or incorrect funding configuration is a no-go for public open-source publishing until corrected or an explicit release-owner exception is recorded. If the repository is not yet public, verify the configuration and applicable settings during Publishing Prep and verify the rendered button immediately after publication; do not report an unverified button as passing.
 
+## Automated configuration check
+
+Run from a checkout with PowerShell:
+
+```powershell
+./scripts/validate-github-funding.ps1 -RepoRoot . -ExpectedAccount jeremylongworth-source
+```
+
+The reusable validator checks the canonical top-level scalar entry and exits unsuccessfully if the file or entry is missing or incorrect. The canonical AgentSkills release gate invokes it automatically when the origin matches the PMGate-owned AgentSkills repository; downstream repositories are not automatically bound to the PMGate account. Other PMGate repositories can adopt the same validator in their own CI or run it explicitly during Publishing Prep. The check does not validate the full YAML schema, the remote file, repository settings, or the rendered Sponsor button; those remain separate release-owner checks.
+
 ## Maintenance
 
 Retain the funding file across releases and repository renames. Recheck the link after visibility or funding changes. Changes to the canonical sponsorship destination require owner approval.

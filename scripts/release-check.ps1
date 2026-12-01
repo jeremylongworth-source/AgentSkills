@@ -100,6 +100,70 @@ Invoke-Check "git diff whitespace" {
   git -C $RepoRoot diff --check
 }
 
+# Apply the PMGate-specific gate only to the canonical AgentSkills repository.
+$origin = git -C $RepoRoot remote get-url origin 2>$null
+if ($LASTEXITCODE -eq 0 -and $origin -match '^(https://github\.com/|git@github\.com:|ssh://git@github\.com/)jeremylongworth-source/AgentSkills(\.git)?/?
+  Invoke-PowerShellFile (Join-Path $RepoRoot 'scripts/validate-skills.ps1') @('-RepoRoot', $RepoRoot)
+}
+
+Invoke-Check "skillset install dry runs" {
+  $dryRunHome = Join-Path ([System.IO.Path]::GetTempPath()) 'agentskills-release-check-codex-home'
+  $skillsets = Get-ChildItem -Path (Join-Path $RepoRoot 'skillsets') -Filter '*.yaml' -File | Sort-Object Name
+  foreach ($skillset in $skillsets) {
+    $name = [System.IO.Path]::GetFileNameWithoutExtension($skillset.Name)
+    Write-Host "Dry run: $name"
+    Invoke-PowerShellFile (Join-Path $RepoRoot 'scripts/install-skillset.ps1') @($name, '-RepoRoot', $RepoRoot, '-CodexHome', $dryRunHome, '-DryRun') | Out-Null
+  }
+}
+
+Invoke-Check "fresh Codex home install smoke" {
+  Invoke-PowerShellFile (Join-Path $RepoRoot 'scripts/test-fresh-codex-home.ps1') @('-RepoRoot', $RepoRoot)
+}
+
+Invoke-Check "installer scope and preservation regression tests" {
+  python (Join-Path $RepoRoot 'tests/test_install_skillset.py')
+  if ($LASTEXITCODE -ne 0) { throw "Installer regression tests failed." }
+}
+
+Invoke-Check "skillset listing" {
+  Invoke-PowerShellFile (Join-Path $RepoRoot 'scripts/list-skillsets.ps1') @('-RepoRoot', $RepoRoot, '-Markdown')
+}
+
+Invoke-Check "secret scan" {
+  $secretPattern = '-----BEGIN (RSA|OPENSSH|DSA|EC|PGP) PRIVATE KEY-----|ghp_[A-Za-z0-9_]{30,}|github_pat_[A-Za-z0-9_]{30,}|sk-proj-[A-Za-z0-9_-]{20,}|sk-[A-Za-z0-9]{32,}|xox[baprs]-[A-Za-z0-9-]{20,}'
+  Invoke-RgNoMatches "secret scan" $secretPattern
+}
+
+Invoke-Check "local path scan" {
+  $pathPattern = 'C:\\Users\\[A-Za-z0-9._-]+|/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+|D:\\CodexProject'
+  Invoke-RgNoMatches "local path scan" $pathPattern
+}
+
+if (-not $SkipPublishDryRun) {
+  Invoke-Check "gh skill publish dry run" {
+    $gh = Find-GitHubCli
+    & $gh skill publish --dry-run
+  }
+}
+
+Invoke-Check "git status summary" {
+  $status = git -C $RepoRoot status --short
+  if ($status) {
+    Write-Host "Working tree has changes:"
+    $status | ForEach-Object { Write-Host $_ }
+  } else {
+    Write-Host "Working tree is clean."
+  }
+}
+
+Write-Host "Release check complete."
+) {
+  Invoke-Check "PMGate GitHub funding configuration" {
+    Invoke-PowerShellFile (Join-Path $RepoRoot 'scripts/validate-github-funding.ps1') @('-RepoRoot', $RepoRoot, '-ExpectedAccount', 'jeremylongworth-source')
+    if ($LASTEXITCODE -ne 0) { throw "GitHub funding validation failed." }
+  }
+}
+
 Invoke-Check "skill and skillset validation" {
   Invoke-PowerShellFile (Join-Path $RepoRoot 'scripts/validate-skills.ps1') @('-RepoRoot', $RepoRoot)
 }

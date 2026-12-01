@@ -234,8 +234,11 @@ class EvidenceTests(unittest.TestCase):
         def mutate(*args, **kwargs):
             (evidence / "frozen-packet.md").write_bytes(b"changed by candidate")
             return dict(exit_code=1, stdout="")
-        with patch.object(fixture, "run", side_effect=mutate):
+        fake_sdk = self.root / "fake-dotnet"
+        fake_sdk.write_bytes(b"synthetic SDK fixture")
+        with patch.object(fixture, "DOTNET", fake_sdk), patch.object(fixture, "run", side_effect=mutate) as run:
             report = fixture.evaluate(trial, evidence)
+        run.assert_called()
         self.assertFalse(report["frozen_evidence_unchanged"])
         self.assertFalse(report["accepted"])
 

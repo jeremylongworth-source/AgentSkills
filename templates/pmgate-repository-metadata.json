@@ -1,0 +1,128 @@
+{
+  "owner": "jeremylongworth-source",
+  "homepage": "https://pmgate.ai/",
+  "repositories": {
+    "AgentSkills": {
+      "add_topics": [
+        "pmgate"
+      ]
+    },
+    "AgentAgriculture": {
+      "add_topics": [
+        "pmgate"
+      ]
+    },
+    "AgentCADCAM": {
+      "add_topics": [
+        "pmgate"
+      ]
+    },
+    "AgentCannabis": {
+      "add_topics": [
+        "pmgate"
+      ]
+    },
+    "AgentInvestigate": {
+      "add_topics": [
+        "pmgate"
+      ]
+    },
+    "AgentLogistics": {
+      "add_topics": [
+        "pmgate"
+      ]
+    },
+    "AgentManufacturing": {
+      "add_topics": [
+        "pmgate"
+      ]
+    },
+    "AgentSustain": {
+      "add_topics": [
+        "pmgate"
+      ]
+    },
+    "ChefSkills": {
+      "add_topics": [
+        "pmgate"
+      ]
+    },
+    "Flux": {
+      "expected_description": "PMGate Flux Application",
+      "description": "Open-source Windows tool for CSV and TSV inventory mapping, row validation, quarantine review, traceable data lineage, and Quantix request export.",
+      "add_topics": [
+        "pmgate",
+        "open-source",
+        "python",
+        "dotnet",
+        "windows",
+        "csv",
+        "tsv",
+        "data-mapping",
+        "data-validation",
+        "data-lineage",
+        "inventory-management",
+        "data-quality",
+        "etl",
+        "data-transformation"
+      ]
+    },
+    "Dossier": {
+      "expected_description": "PMGate Dossier Application",
+      "description": "Open-source evidence packaging tool for creating, verifying and publishing local BagIt packages with SHA-256 integrity checks, expected pins and checklist review.",
+      "add_topics": [
+        "pmgate",
+        "open-source",
+        "python",
+        "dotnet",
+        "windows",
+        "bagit",
+        "evidence-management",
+        "digital-preservation",
+        "data-integrity",
+        "sha256",
+        "checksums",
+        "audit-trail",
+        "file-verification"
+      ]
+    },
+    "Quantix": {
+      "expected_description": "PMGate Quantix Application",
+      "description": "Open-source calculation workbench for reproducible engineering and operations calculations, exact fractions, method provenance, and replayable calculation records.",
+      "add_topics": [
+        "pmgate",
+        "open-source",
+        "python",
+        "dotnet",
+        "windows",
+        "engineering-calculations",
+        "reproducibility",
+        "exact-arithmetic",
+        "unit-conversion",
+        "operations-management",
+        "inventory-management",
+        "oee",
+        "calculator"
+      ]
+    },
+    "Narrate": {
+      "expected_description": "PMGate Narrate Application",
+      "description": "Open-source local JSON-to-HTML reporting tool with claim-level evidence attribution, SHA-256 source digests, and reproducible report export verification.",
+      "add_topics": [
+        "pmgate",
+        "open-source",
+        "python",
+        "dotnet",
+        "windows",
+        "report-generation",
+        "html",
+        "json",
+        "evidence-management",
+        "data-provenance",
+        "audit-trail",
+        "reproducibility",
+        "reporting"
+      ]
+    }
+  }
+}

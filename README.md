@@ -196,3 +196,5 @@ AgentSkills is available under the [MIT License](LICENSE).
 
 If AgentSkills is useful to your workflow, [sponsor the project](https://github.com/sponsors/jeremylongworth-source)
 or [star the repository](https://github.com/jeremylongworth-source/AgentSkills).
+
+Part of the [PMGate ecosystem](https://pmgate.ai/).

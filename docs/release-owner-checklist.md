@@ -6,6 +6,7 @@ aid, not an automated release system.
 ## Prechecks
 
 - Confirm the release version and intended tag.
+- For PMGate public open-source repositories, complete the [GitHub Sponsors publishing gate](pmgate-publishing-standard.md), including remote funding-file verification and applicable Sponsor button checks.
 - For a normal release, review `docs/stable-release-plan.md` and confirm
   release stability is not being confused with alpha bundle promotion.
 - Review `docs/v0.2-release-handoff.md` for the latest local gate result,
@@ -46,6 +47,8 @@ aid, not an automated release system.
 5. Verify the release page, tag, default branch, and install path.
 
 ## Hold Conditions
+
+- Missing or incorrect PMGate GitHub Sponsors configuration for an in-scope public open-source release, unless the release owner records an explicit exception.
 
 - Any release-check failure.
 - Any failed skillset install dry-run or fresh-home smoke test.

@@ -4,6 +4,7 @@
 2. Run `scripts/release-check.ps1` for the standard release gate.
 3. Confirm scenario checks from `tests/scenarios/` are covered by validation.
 4. Review `docs/release-owner-checklist.md` before tagging or publishing.
+   - For PMGate public open-source repositories, complete the mandatory [PMGate GitHub Sponsors publishing standard](pmgate-publishing-standard.md) during Publishing Prep.
 5. Update bundle manifests if skills are added or renamed.
 6. Run `scripts/list-skillsets.ps1 -Markdown` when README or docs tables need to reflect bundle changes.
 7. Update `agents/` routing templates if globally relevant.

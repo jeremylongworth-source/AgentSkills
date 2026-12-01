@@ -5,6 +5,8 @@ aid, not an automated release system.
 
 ## Prechecks
 
+- For PMGate public open-source projects, review the [repository publishing standard](pmgate-repository-publishing-standard.md) and record the applicable local preflight and release-owner evidence.
+
 - Confirm the release version and intended tag.
 - For PMGate public open-source repositories, complete the [GitHub Sponsors publishing gate](pmgate-publishing-standard.md), including remote funding-file verification and applicable Sponsor button checks.
 - For a normal release, review `docs/stable-release-plan.md` and confirm

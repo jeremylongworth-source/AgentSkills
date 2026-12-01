@@ -2,6 +2,8 @@
 
 Status: Approved ecosystem practice (2026-12-01).
 
+For the complete repository launch package, see the [PMGate repository publishing standard](pmgate-repository-publishing-standard.md).
+
 ## Scope
 
 This is a PMGate-specific requirement for all new and existing PMGate public open-source GitHub repositories, including repositories being prepared for their first public release. Apply during **Publishing Prep**, before Publishing, and recheck for subsequent public releases. It does not require private or proprietary repositories to become public, and does not impose sponsorship on downstream users of AgentSkills. Commercial or private repositories are outside this requirement unless separately approved.

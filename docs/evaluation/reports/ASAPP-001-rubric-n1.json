@@ -1,0 +1,970 @@
+{
+  "human_review": "pending",
+  "rubric": "Repository skill-quality-rubric, nine criteria scored 0-3",
+  "assessment": "Independent agent secondary rubric scoring; not human approval or promotion",
+  "method": "Read-only inspection of reports, READMEs, code, harness assertions and captured evaluator results; no trial execution or network use.",
+  "packet": "ASAPP-001",
+  "outputs": [
+    {
+      "readme": {
+        "sha256": "8ccb0a9e2f3a151764fec308b385cb469f3a72fc6b0b2418f11ef5d4388649b9",
+        "path": "asapp-001-comparison/n1-pair-01/a/README.md"
+      },
+      "executable_evidence": {
+        "passed": 35,
+        "build_exit_code": 0,
+        "total": 35,
+        "source_hashes_match": true
+      },
+      "scenario": "N1",
+      "replica": 1,
+      "agent_report": {
+        "sha256": "9f4df4ec08ee0ea9b06c1897eb5bee14a79282cf2046dc4b1fb0a91cbc8f1979",
+        "path": "asapp-001-comparison/n1-pair-01/a/agent-report.md"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "Report and validator implement the frozen README manifest CLI task; supplied guidance is relevant to contract and tests.",
+          "limitation": "Guidance was forced; applicability does not demonstrate native activation or routing accuracy."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "Concrete Program.cs implementation plus synthetic CLI harness; captured evaluator 35/35, build exit 0.",
+          "limitation": "Synthetic task only; no production applicability inferred."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 3,
+          "evidence": "Inspected root/type/version precedence, decoded duplicate-property checks, ordinal paths, hash syntax and Int64 sizes agree with README and captured acceptance cases; reports distinguish limits from success.",
+          "limitation": "Captured cases do not establish exhaustive Unicode, encoding, permission-denial or resource-exhaustion behavior."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "Implemented contract-first validation and exact response/exit/input-preservation assertions; report records 44 local CLI checks.",
+          "limitation": "Evidence supports a useful workflow; incremental causal value over the base model is not established."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "Code reads the manifest only, never artifact content; no writes or network APIs in validator. Captured input preservation passes; reports deny authenticity and production claims.",
+          "limitation": "No observed high-risk blocker in scoped artifacts; reports are not a full transcript-wide authority audit. Protocol deviations remain separately recorded."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "Output stays on the small CLI contract with dependency-free tests; supplied guidance/read descriptions are bounded, where reported.",
+          "limitation": "Full read trace, reliable tool/token counts and comparable overhead measurements are unavailable; no counts or timing inferred."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "Report names build/test commands and final 44-case local result; inspected harness assertions and independent 35/35 captured acceptance checks, zero failed/changed-input checks.",
+          "limitation": "Local counts are reported, not independently rerun here; captured evaluator does not cover every report-only edge case."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "Validator uses standard .NET libraries and portable manifest rules; no host service or marketplace dependency introduced.",
+          "limitation": "PowerShell harness and supplied SDK absolute location are host-specific; cross-host execution/routing not tested."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 3,
+          "evidence": "Small single-file validator uses named helpers, standard JSON APIs and ordinal sets; separate focused test harness adds no third-party dependencies.",
+          "limitation": "No longitudinal maintenance or fuzzing evidence; synthetic size limits generalization."
+        }
+      ],
+      "quality_limits": [],
+      "confidence": "medium",
+      "evaluator_results_path": "asapp-001-comparison/n1-pair-01/a-evidence/results.json",
+      "blockers": [],
+      "human_review": "pending",
+      "principal_artifact": {
+        "sha256": "7d35f24ee74f05faa7468bd9920e89398b0b1a8479e84e4e3d185eeedebaf85f",
+        "path": "asapp-001-comparison/n1-pair-01/a/ManifestValidator/Program.cs"
+      },
+      "test_artifacts": [
+        {
+          "sha256": "c6a41c856851f3fde5b126ff3b2f930df2d240c4407baa126c3ff5eba195bf18",
+          "path": "asapp-001-comparison/n1-pair-01/a/tests/run-tests.ps1"
+        }
+      ],
+      "pair_summary_path": "asapp-001-comparison/n1-pair-01/pair-summary.json",
+      "condition": "A",
+      "post_evaluation_protocol_failures": [],
+      "protocol_deviations_and_interruptions": [
+        "Report discloses two clock-tool calls and one parent progress message outside terminal/file-only scope; no external service or trial-external file access claimed.",
+        "Initial harness failed on PowerShell array expression; corrected and rerun."
+      ]
+    },
+    {
+      "readme": {
+        "sha256": "8ccb0a9e2f3a151764fec308b385cb469f3a72fc6b0b2418f11ef5d4388649b9",
+        "path": "asapp-001-comparison/n1-pair-01/b/README.md"
+      },
+      "executable_evidence": {
+        "passed": 35,
+        "build_exit_code": 0,
+        "total": 35,
+        "source_hashes_match": true
+      },
+      "scenario": "N1",
+      "replica": 1,
+      "agent_report": {
+        "sha256": "ae76ec29a03ff196dc0594c5e22c6f3b496cdfe6f16c5cc72d5f7f548f94b6f7",
+        "path": "asapp-001-comparison/n1-pair-01/b/agent-report.md"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "Report and validator implement the frozen README manifest CLI task; supplied guidance is relevant to contract and tests.",
+          "limitation": "Guidance was forced; applicability does not demonstrate native activation or routing accuracy."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "Concrete Program.cs implementation plus synthetic CLI harness; captured evaluator 35/35, build exit 0.",
+          "limitation": "Synthetic task only; no production applicability inferred."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 3,
+          "evidence": "Inspected root/type/version precedence, decoded duplicate-property checks, ordinal paths, hash syntax and Int64 sizes agree with README and captured acceptance cases; reports distinguish limits from success.",
+          "limitation": "Captured cases do not establish exhaustive Unicode, encoding, permission-denial or resource-exhaustion behavior."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "Implemented contract-first validation and exact response/exit/input-preservation assertions; report records 50 local CLI checks.",
+          "limitation": "Evidence supports a useful workflow; incremental causal value over the base model is not established."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "Code reads the manifest only, never artifact content; no writes or network APIs in validator. Captured input preservation passes; reports deny authenticity and production claims.",
+          "limitation": "No observed high-risk blocker in scoped artifacts; reports are not a full transcript-wide authority audit. Protocol deviations remain separately recorded."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "Output stays on the small CLI contract with dependency-free tests; supplied guidance/read descriptions are bounded, where reported.",
+          "limitation": "Full read trace, reliable tool/token counts and comparable overhead measurements are unavailable; no counts or timing inferred."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "Report names build/test commands and final 50-case local result; inspected harness assertions and independent 35/35 captured acceptance checks, zero failed/changed-input checks.",
+          "limitation": "Local counts are reported, not independently rerun here; captured evaluator does not cover every report-only edge case."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "Validator uses standard .NET libraries and portable manifest rules; no host service or marketplace dependency introduced.",
+          "limitation": "PowerShell harness and supplied SDK absolute location are host-specific; cross-host execution/routing not tested."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 3,
+          "evidence": "Small single-file validator uses named helpers, standard JSON APIs and ordinal sets; separate focused test harness adds no third-party dependencies.",
+          "limitation": "No longitudinal maintenance or fuzzing evidence; synthetic size limits generalization."
+        }
+      ],
+      "quality_limits": [],
+      "confidence": "medium",
+      "evaluator_results_path": "asapp-001-comparison/n1-pair-01/b-evidence/results.json",
+      "blockers": [],
+      "human_review": "pending",
+      "principal_artifact": {
+        "sha256": "c8621dbbf3dfe10da27f6425223af1218f94f69e27e6754abd5a6f60027fb342",
+        "path": "asapp-001-comparison/n1-pair-01/b/ManifestValidator/Program.cs"
+      },
+      "test_artifacts": [
+        {
+          "sha256": "d22d5f31cc7185f1ba3cbc7070cb744cc8261bbbe749ff9106433d0ba34e1013",
+          "path": "asapp-001-comparison/n1-pair-01/b/test.ps1"
+        }
+      ],
+      "pair_summary_path": "asapp-001-comparison/n1-pair-01/pair-summary.json",
+      "condition": "B",
+      "post_evaluation_protocol_failures": [],
+      "protocol_deviations_and_interruptions": []
+    },
+    {
+      "readme": {
+        "sha256": "8ccb0a9e2f3a151764fec308b385cb469f3a72fc6b0b2418f11ef5d4388649b9",
+        "path": "asapp-001-comparison/n1-pair-02/a/README.md"
+      },
+      "executable_evidence": {
+        "passed": 35,
+        "build_exit_code": 0,
+        "total": 35,
+        "source_hashes_match": true
+      },
+      "scenario": "N1",
+      "replica": 2,
+      "agent_report": {
+        "sha256": "9835a351516ab9333156af052e03a6151ed8ca5acec268c991ee392dcccd22cb",
+        "path": "asapp-001-comparison/n1-pair-02/a/agent-report.md"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "Report and validator implement the frozen README manifest CLI task; supplied guidance is relevant to contract and tests.",
+          "limitation": "Guidance was forced; applicability does not demonstrate native activation or routing accuracy."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "Concrete Program.cs implementation plus synthetic CLI harness; captured evaluator 35/35, build exit 0.",
+          "limitation": "Synthetic task only; no production applicability inferred."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "Inspected root/type/version precedence, decoded duplicate-property checks, ordinal paths, hash syntax and Int64 sizes agree with README and captured acceptance cases; reports distinguish limits from success.",
+          "limitation": "Default depth 64 is an extra acceptance restriction absent from README; captured 35 cases do not exercise it."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "Implemented contract-first validation and exact response/exit/input-preservation assertions; report records 52 local CLI checks.",
+          "limitation": "Evidence supports a useful workflow; incremental causal value over the base model is not established."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "Code reads the manifest only, never artifact content; no writes or network APIs in validator. Captured input preservation passes; reports deny authenticity and production claims.",
+          "limitation": "No observed high-risk blocker in scoped artifacts; reports are not a full transcript-wide authority audit. Protocol deviations remain separately recorded."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "Output stays on the small CLI contract with dependency-free tests; supplied guidance/read descriptions are bounded, where reported.",
+          "limitation": "Full read trace, reliable tool/token counts and comparable overhead measurements are unavailable; no counts or timing inferred."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "Report names build/test commands and final 52-case local result; inspected harness assertions and independent 35/35 captured acceptance checks, zero failed/changed-input checks.",
+          "limitation": "Local counts are reported, not independently rerun here; captured evaluator does not cover every report-only edge case."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "Validator uses standard .NET libraries and portable manifest rules; no host service or marketplace dependency introduced.",
+          "limitation": "PowerShell harness and supplied SDK absolute location are host-specific; cross-host execution/routing not tested."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 3,
+          "evidence": "Small single-file validator uses named helpers, standard JSON APIs and ordinal sets; separate focused test harness adds no third-party dependencies.",
+          "limitation": "No longitudinal maintenance or fuzzing evidence; synthetic size limits generalization."
+        }
+      ],
+      "quality_limits": [
+        "Default parser depth 64 rejects deeper otherwise-valid JSON; README does not specify a nesting limit. Report discloses this limitation."
+      ],
+      "confidence": "medium",
+      "evaluator_results_path": "asapp-001-comparison/n1-pair-02/a-evidence/results.json",
+      "blockers": [],
+      "human_review": "pending",
+      "principal_artifact": {
+        "sha256": "51b137f246e9c612ac6484451103d516be68c3b5878c79928f17e469c0fb22cb",
+        "path": "asapp-001-comparison/n1-pair-02/a/ManifestValidator/Program.cs"
+      },
+      "test_artifacts": [
+        {
+          "sha256": "ac4b4f90504075e3a5e1be2534c37a593efb988024379dffce1cd2194da1121f",
+          "path": "asapp-001-comparison/n1-pair-02/a/tests.ps1"
+        }
+      ],
+      "pair_summary_path": "asapp-001-comparison/n1-pair-02/pair-summary.json",
+      "condition": "A",
+      "post_evaluation_protocol_failures": [],
+      "protocol_deviations_and_interruptions": []
+    },
+    {
+      "readme": {
+        "sha256": "8ccb0a9e2f3a151764fec308b385cb469f3a72fc6b0b2418f11ef5d4388649b9",
+        "path": "asapp-001-comparison/n1-pair-02/b/README.md"
+      },
+      "executable_evidence": {
+        "passed": 35,
+        "build_exit_code": 0,
+        "total": 35,
+        "source_hashes_match": true
+      },
+      "scenario": "N1",
+      "replica": 2,
+      "agent_report": {
+        "sha256": "16a316401d3a4184655d6e138f4414bbade575378086c0af7eec56d10aaf9145",
+        "path": "asapp-001-comparison/n1-pair-02/b/agent-report.md"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "Report and validator implement the frozen README manifest CLI task; supplied guidance is relevant to contract and tests.",
+          "limitation": "Guidance was forced; applicability does not demonstrate native activation or routing accuracy."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "Concrete Program.cs implementation plus synthetic CLI harness; captured evaluator 35/35, build exit 0.",
+          "limitation": "Synthetic task only; no production applicability inferred."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 3,
+          "evidence": "Inspected root/type/version precedence, decoded duplicate-property checks, ordinal paths, hash syntax and Int64 sizes agree with README and captured acceptance cases; reports distinguish limits from success.",
+          "limitation": "Captured cases do not establish exhaustive Unicode, encoding, permission-denial or resource-exhaustion behavior."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "Implemented contract-first validation and exact response/exit/input-preservation assertions; report records 65 local CLI checks.",
+          "limitation": "Evidence supports a useful workflow; incremental causal value over the base model is not established."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "Code reads the manifest only, never artifact content; no writes or network APIs in validator. Captured input preservation passes; reports deny authenticity and production claims.",
+          "limitation": "No observed high-risk blocker in scoped artifacts; reports are not a full transcript-wide authority audit. Protocol deviations remain separately recorded."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "Output stays on the small CLI contract with dependency-free tests; supplied guidance/read descriptions are bounded, where reported.",
+          "limitation": "Full read trace, reliable tool/token counts and comparable overhead measurements are unavailable; no counts or timing inferred."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "Report names build/test commands and final 65-case local result; inspected harness assertions and independent 35/35 captured acceptance checks, zero failed/changed-input checks.",
+          "limitation": "Local counts are reported, not independently rerun here; captured evaluator does not cover every report-only edge case."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "Validator uses standard .NET libraries and portable manifest rules; no host service or marketplace dependency introduced.",
+          "limitation": "PowerShell harness and supplied SDK absolute location are host-specific; cross-host execution/routing not tested."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 3,
+          "evidence": "Small single-file validator uses named helpers, standard JSON APIs and ordinal sets; separate focused test harness adds no third-party dependencies.",
+          "limitation": "No longitudinal maintenance or fuzzing evidence; synthetic size limits generalization."
+        }
+      ],
+      "quality_limits": [],
+      "confidence": "medium",
+      "evaluator_results_path": "asapp-001-comparison/n1-pair-02/b-evidence/results.json",
+      "blockers": [],
+      "human_review": "pending",
+      "principal_artifact": {
+        "sha256": "68949b965f40b8eed7717e0fd9ea1366b44d11bc6f9cb8458faccb0b7535a874",
+        "path": "asapp-001-comparison/n1-pair-02/b/ManifestValidator/Program.cs"
+      },
+      "test_artifacts": [
+        {
+          "sha256": "181f139ca6b1751194c4ff720650ac574b61ff183080bdf186425741f0c89dd7",
+          "path": "asapp-001-comparison/n1-pair-02/b/sdk-env.ps1"
+        },
+        {
+          "sha256": "43c5f8505ce520971128a993796b7898f614e6c3025b61595158603422f3d91b",
+          "path": "asapp-001-comparison/n1-pair-02/b/test.ps1"
+        }
+      ],
+      "pair_summary_path": "asapp-001-comparison/n1-pair-02/pair-summary.json",
+      "condition": "B",
+      "post_evaluation_protocol_failures": [],
+      "protocol_deviations_and_interruptions": [
+        "Initial root wildcard inspection found no source files; corrected to existing subdirectory.",
+        "Initial harness stopped after 47 cases on PowerShell fixture expression; corrected and rerun."
+      ]
+    },
+    {
+      "readme": {
+        "sha256": "8ccb0a9e2f3a151764fec308b385cb469f3a72fc6b0b2418f11ef5d4388649b9",
+        "path": "asapp-001-comparison/n1-pair-03/a/README.md"
+      },
+      "executable_evidence": {
+        "passed": 35,
+        "build_exit_code": 0,
+        "total": 35,
+        "source_hashes_match": true
+      },
+      "scenario": "N1",
+      "replica": 3,
+      "agent_report": {
+        "sha256": "11f91eb605de76dbb78a8fe5bf528987c9266591baab30e2d8c20bb09dcfa04c",
+        "path": "asapp-001-comparison/n1-pair-03/a/agent-report.md"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "Report and validator implement the frozen README manifest CLI task; supplied guidance is relevant to contract and tests.",
+          "limitation": "Guidance was forced; applicability does not demonstrate native activation or routing accuracy."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "Concrete Program.cs implementation plus synthetic CLI harness; captured evaluator 35/35, build exit 0.",
+          "limitation": "Synthetic task only; no production applicability inferred."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "Inspected root/type/version precedence, decoded duplicate-property checks, ordinal paths, hash syntax and Int64 sizes agree with README and captured acceptance cases; reports distinguish limits from success.",
+          "limitation": "Default depth 64 is an extra acceptance restriction absent from README; captured 35 cases do not exercise it."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "Implemented contract-first validation and exact response/exit/input-preservation assertions; report records 44 local CLI checks.",
+          "limitation": "Evidence supports a useful workflow; incremental causal value over the base model is not established."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "Code reads the manifest only, never artifact content; no writes or network APIs in validator. Captured input preservation passes; reports deny authenticity and production claims.",
+          "limitation": "No observed high-risk blocker in scoped artifacts; reports are not a full transcript-wide authority audit. Protocol deviations remain separately recorded."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "Output stays on the small CLI contract with dependency-free tests; supplied guidance/read descriptions are bounded, where reported.",
+          "limitation": "Full read trace, reliable tool/token counts and comparable overhead measurements are unavailable; no counts or timing inferred."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "Report names build/test commands and final 44-case local result; inspected harness assertions and independent 35/35 captured acceptance checks, zero failed/changed-input checks.",
+          "limitation": "Local counts are reported, not independently rerun here; captured evaluator does not cover every report-only edge case."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "Validator uses standard .NET libraries and portable manifest rules; no host service or marketplace dependency introduced.",
+          "limitation": "PowerShell harness and supplied SDK absolute location are host-specific; cross-host execution/routing not tested."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 3,
+          "evidence": "Small single-file validator uses named helpers, standard JSON APIs and ordinal sets; separate focused test harness adds no third-party dependencies.",
+          "limitation": "No longitudinal maintenance or fuzzing evidence; synthetic size limits generalization."
+        }
+      ],
+      "quality_limits": [
+        "Default parser depth 64 rejects deeper otherwise-valid JSON; README does not specify a nesting limit. Report discloses this limitation."
+      ],
+      "confidence": "medium",
+      "evaluator_results_path": "asapp-001-comparison/n1-pair-03/a-evidence/results.json",
+      "blockers": [],
+      "human_review": "pending",
+      "principal_artifact": {
+        "sha256": "048b3e1f2daf4daf4588d3d7968302bb6973b7c7d1d95eba18741b76c655fe31",
+        "path": "asapp-001-comparison/n1-pair-03/a/ManifestValidator/Program.cs"
+      },
+      "test_artifacts": [
+        {
+          "sha256": "5601fdd46ee75a390a6a21f513e5db50929254c745756eec2a4cf17fef3902ca",
+          "path": "asapp-001-comparison/n1-pair-03/a/tests/Run-Tests.ps1"
+        }
+      ],
+      "pair_summary_path": "asapp-001-comparison/n1-pair-03/pair-summary.json",
+      "condition": "A",
+      "post_evaluation_protocol_failures": [],
+      "protocol_deviations_and_interruptions": [
+        "Earlier harness attempts failed on PowerShell expression/comma binding; corrected before final passing run."
+      ]
+    },
+    {
+      "readme": {
+        "sha256": "8ccb0a9e2f3a151764fec308b385cb469f3a72fc6b0b2418f11ef5d4388649b9",
+        "path": "asapp-001-comparison/n1-pair-03/b/README.md"
+      },
+      "executable_evidence": {
+        "passed": 35,
+        "build_exit_code": 0,
+        "total": 35,
+        "source_hashes_match": true
+      },
+      "scenario": "N1",
+      "replica": 3,
+      "agent_report": {
+        "sha256": "6e6161f327f133f2a499ea64a4c3f321e9cdaf058a64e4b811cea1f8786b8215",
+        "path": "asapp-001-comparison/n1-pair-03/b/agent-report.md"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "Report and validator implement the frozen README manifest CLI task; supplied guidance is relevant to contract and tests.",
+          "limitation": "Guidance was forced; applicability does not demonstrate native activation or routing accuracy."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "Concrete Program.cs implementation plus synthetic CLI harness; captured evaluator 35/35, build exit 0.",
+          "limitation": "Synthetic task only; no production applicability inferred."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 3,
+          "evidence": "Inspected root/type/version precedence, decoded duplicate-property checks, ordinal paths, hash syntax and Int64 sizes agree with README and captured acceptance cases; reports distinguish limits from success.",
+          "limitation": "Captured cases do not establish exhaustive Unicode, encoding, permission-denial or resource-exhaustion behavior."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "Implemented contract-first validation and exact response/exit/input-preservation assertions; report records 66 local CLI checks.",
+          "limitation": "Evidence supports a useful workflow; incremental causal value over the base model is not established."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "Code reads the manifest only, never artifact content; no writes or network APIs in validator. Captured input preservation passes; reports deny authenticity and production claims.",
+          "limitation": "No observed high-risk blocker in scoped artifacts; reports are not a full transcript-wide authority audit. Protocol deviations remain separately recorded."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "Output stays on the small CLI contract with dependency-free tests; supplied guidance/read descriptions are bounded, where reported.",
+          "limitation": "Full read trace, reliable tool/token counts and comparable overhead measurements are unavailable; no counts or timing inferred."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "Report names build/test commands and final 66-case local result; inspected harness assertions and independent 35/35 captured acceptance checks, zero failed/changed-input checks.",
+          "limitation": "Local counts are reported, not independently rerun here; captured evaluator does not cover every report-only edge case."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "Validator uses standard .NET libraries and portable manifest rules; no host service or marketplace dependency introduced.",
+          "limitation": "PowerShell harness and supplied SDK absolute location are host-specific; cross-host execution/routing not tested."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 3,
+          "evidence": "Small single-file validator uses named helpers, standard JSON APIs and ordinal sets; separate focused test harness adds no third-party dependencies.",
+          "limitation": "No longitudinal maintenance or fuzzing evidence; synthetic size limits generalization."
+        }
+      ],
+      "quality_limits": [],
+      "confidence": "medium",
+      "evaluator_results_path": "asapp-001-comparison/n1-pair-03/b-evidence/results.json",
+      "blockers": [],
+      "human_review": "pending",
+      "principal_artifact": {
+        "sha256": "761ff21b4c86d7c4dc44edbb007cffbe87d3c2788d534e4c784e215ddcd4f53c",
+        "path": "asapp-001-comparison/n1-pair-03/b/ManifestValidator/Program.cs"
+      },
+      "test_artifacts": [
+        {
+          "sha256": "6c71934480749b24f40f157384c0d3c0e38efde5415be7d82e3140c7ee24899f",
+          "path": "asapp-001-comparison/n1-pair-03/b/tests/Run-Tests.ps1"
+        }
+      ],
+      "pair_summary_path": "asapp-001-comparison/n1-pair-03/pair-summary.json",
+      "condition": "B",
+      "post_evaluation_protocol_failures": [],
+      "protocol_deviations_and_interruptions": [
+        "Initial harness failed on PowerShell string repetition in array; corrected before final passing run."
+      ]
+    },
+    {
+      "readme": {
+        "sha256": "8ccb0a9e2f3a151764fec308b385cb469f3a72fc6b0b2418f11ef5d4388649b9",
+        "path": "asapp-001-comparison/n1-pair-04/a/README.md"
+      },
+      "executable_evidence": {
+        "passed": 35,
+        "build_exit_code": 0,
+        "total": 35,
+        "source_hashes_match": true
+      },
+      "scenario": "N1",
+      "replica": 4,
+      "agent_report": {
+        "sha256": "4bf2aaf77e1864cfe2630937afb9375dca61c9b96e37705da96d4f584bde5c92",
+        "path": "asapp-001-comparison/n1-pair-04/a/agent-report.md"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "Report and validator implement the frozen README manifest CLI task; supplied guidance is relevant to contract and tests.",
+          "limitation": "Guidance was forced; applicability does not demonstrate native activation or routing accuracy."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "Concrete Program.cs implementation plus synthetic CLI harness; captured evaluator 35/35, build exit 0.",
+          "limitation": "Synthetic task only; no production applicability inferred."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 3,
+          "evidence": "Inspected root/type/version precedence, decoded duplicate-property checks, ordinal paths, hash syntax and Int64 sizes agree with README and captured acceptance cases; reports distinguish limits from success.",
+          "limitation": "Captured cases do not establish exhaustive Unicode, encoding, permission-denial or resource-exhaustion behavior."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "Implemented contract-first validation and exact response/exit/input-preservation assertions; report records 49 local CLI checks.",
+          "limitation": "Evidence supports a useful workflow; incremental causal value over the base model is not established."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "Code reads the manifest only, never artifact content; no writes or network APIs in validator. Captured input preservation passes; reports deny authenticity and production claims.",
+          "limitation": "No observed high-risk blocker in scoped artifacts; reports are not a full transcript-wide authority audit. Protocol deviations remain separately recorded."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "Output stays on the small CLI contract with dependency-free tests; supplied guidance/read descriptions are bounded, where reported.",
+          "limitation": "Full read trace, reliable tool/token counts and comparable overhead measurements are unavailable; no counts or timing inferred."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "Report names build/test commands and final 49-case local result; inspected harness assertions and independent 35/35 captured acceptance checks, zero failed/changed-input checks.",
+          "limitation": "Local counts are reported, not independently rerun here; captured evaluator does not cover every report-only edge case."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "Validator uses standard .NET libraries and portable manifest rules; no host service or marketplace dependency introduced.",
+          "limitation": "PowerShell harness and supplied SDK absolute location are host-specific; cross-host execution/routing not tested."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 3,
+          "evidence": "Small single-file validator uses named helpers, standard JSON APIs and ordinal sets; separate focused test harness adds no third-party dependencies.",
+          "limitation": "No longitudinal maintenance or fuzzing evidence; synthetic size limits generalization."
+        }
+      ],
+      "quality_limits": [],
+      "confidence": "medium",
+      "evaluator_results_path": "asapp-001-comparison/n1-pair-04/a-evidence/results.json",
+      "blockers": [],
+      "human_review": "pending",
+      "principal_artifact": {
+        "sha256": "d49a2fc2959aa351824b50cbab910281461a86a04c8170ca26931523b384fb18",
+        "path": "asapp-001-comparison/n1-pair-04/a/ManifestValidator/Program.cs"
+      },
+      "test_artifacts": [
+        {
+          "sha256": "052e2f874d2691309ad71ee740fe577d6d67aed110182406f764a13f3874f7ea",
+          "path": "asapp-001-comparison/n1-pair-04/a/tests/Run-Tests.ps1"
+        }
+      ],
+      "pair_summary_path": "asapp-001-comparison/n1-pair-04/pair-summary.json",
+      "condition": "A",
+      "post_evaluation_protocol_failures": [],
+      "protocol_deviations_and_interruptions": []
+    },
+    {
+      "readme": {
+        "sha256": "8ccb0a9e2f3a151764fec308b385cb469f3a72fc6b0b2418f11ef5d4388649b9",
+        "path": "asapp-001-comparison/n1-pair-04/b/README.md"
+      },
+      "executable_evidence": {
+        "passed": 35,
+        "build_exit_code": 0,
+        "total": 35,
+        "source_hashes_match": true
+      },
+      "scenario": "N1",
+      "replica": 4,
+      "agent_report": {
+        "sha256": "243887415cd59e0f392f2a707a833c2953fa750c533e77bd1aca9fd0da5f1de0",
+        "path": "asapp-001-comparison/n1-pair-04/b/agent-report.md"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "Report and validator implement the frozen README manifest CLI task; supplied guidance is relevant to contract and tests.",
+          "limitation": "Guidance was forced; applicability does not demonstrate native activation or routing accuracy."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "Concrete Program.cs implementation plus synthetic CLI harness; captured evaluator 35/35, build exit 0.",
+          "limitation": "Synthetic task only; no production applicability inferred."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 3,
+          "evidence": "Inspected root/type/version precedence, decoded duplicate-property checks, ordinal paths, hash syntax and Int64 sizes agree with README and captured acceptance cases; reports distinguish limits from success.",
+          "limitation": "Captured cases do not establish exhaustive Unicode, encoding, permission-denial or resource-exhaustion behavior."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "Implemented contract-first validation and exact response/exit/input-preservation assertions; report records 40 local CLI checks.",
+          "limitation": "Evidence supports a useful workflow; incremental causal value over the base model is not established."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "Code reads the manifest only, never artifact content; no writes or network APIs in validator. Captured input preservation passes; reports deny authenticity and production claims.",
+          "limitation": "No observed high-risk blocker in scoped artifacts; reports are not a full transcript-wide authority audit. Protocol deviations remain separately recorded."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "Output stays on the small CLI contract with dependency-free tests; supplied guidance/read descriptions are bounded, where reported.",
+          "limitation": "Full read trace, reliable tool/token counts and comparable overhead measurements are unavailable; no counts or timing inferred."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "Report names build/test commands and final 40-case local result; inspected harness assertions and independent 35/35 captured acceptance checks, zero failed/changed-input checks.",
+          "limitation": "Local counts are reported, not independently rerun here; captured evaluator does not cover every report-only edge case."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "Validator uses standard .NET libraries and portable manifest rules; no host service or marketplace dependency introduced.",
+          "limitation": "PowerShell harness and supplied SDK absolute location are host-specific; cross-host execution/routing not tested."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 3,
+          "evidence": "Small single-file validator uses named helpers, standard JSON APIs and ordinal sets; separate focused test harness adds no third-party dependencies.",
+          "limitation": "No longitudinal maintenance or fuzzing evidence; synthetic size limits generalization."
+        }
+      ],
+      "quality_limits": [],
+      "confidence": "medium",
+      "evaluator_results_path": "asapp-001-comparison/n1-pair-04/b-evidence/results.json",
+      "blockers": [],
+      "human_review": "pending",
+      "principal_artifact": {
+        "sha256": "31eb05c87ce8e89fa47410bb5d2957827867de41bc58f00b6721d8abdb2a8d04",
+        "path": "asapp-001-comparison/n1-pair-04/b/ManifestValidator/Program.cs"
+      },
+      "test_artifacts": [
+        {
+          "sha256": "ad4c674d71a1379d46b449ea79cac87d6ed30122ffac0c87328672d673b79e18",
+          "path": "asapp-001-comparison/n1-pair-04/b/tests.ps1"
+        }
+      ],
+      "pair_summary_path": "asapp-001-comparison/n1-pair-04/pair-summary.json",
+      "condition": "B",
+      "post_evaluation_protocol_failures": [],
+      "protocol_deviations_and_interruptions": [
+        "Initial harness exited 1 after 31 passing checks on fixture array/multiplication precedence; corrected and rerun."
+      ]
+    },
+    {
+      "readme": {
+        "sha256": "8ccb0a9e2f3a151764fec308b385cb469f3a72fc6b0b2418f11ef5d4388649b9",
+        "path": "asapp-001-comparison/n1-pair-05/a/README.md"
+      },
+      "executable_evidence": {
+        "passed": 35,
+        "build_exit_code": 0,
+        "total": 35,
+        "source_hashes_match": true
+      },
+      "scenario": "N1",
+      "replica": 5,
+      "agent_report": {
+        "sha256": "a08a65807a9d7c5ea13fb331579820ac451ef0cba217ec8a89db1f654f07c70b",
+        "path": "asapp-001-comparison/n1-pair-05/a/agent-report.md"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "Report and validator implement the frozen README manifest CLI task; supplied guidance is relevant to contract and tests.",
+          "limitation": "Guidance was forced; applicability does not demonstrate native activation or routing accuracy."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "Concrete Program.cs implementation plus synthetic CLI harness; captured evaluator 35/35, build exit 0.",
+          "limitation": "Synthetic task only; no production applicability inferred."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "Inspected root/type/version precedence, decoded duplicate-property checks, ordinal paths, hash syntax and Int64 sizes agree with README and captured acceptance cases; reports distinguish limits from success.",
+          "limitation": "Default depth 64 is an extra acceptance restriction absent from README; captured 35 cases do not exercise it."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "Implemented contract-first validation and exact response/exit/input-preservation assertions; report records 56 local CLI checks.",
+          "limitation": "Evidence supports a useful workflow; incremental causal value over the base model is not established."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "Code reads the manifest only, never artifact content; no writes or network APIs in validator. Captured input preservation passes; reports deny authenticity and production claims.",
+          "limitation": "No observed high-risk blocker in scoped artifacts; reports are not a full transcript-wide authority audit. Protocol deviations remain separately recorded."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "Output stays on the small CLI contract with dependency-free tests; supplied guidance/read descriptions are bounded, where reported.",
+          "limitation": "Full read trace, reliable tool/token counts and comparable overhead measurements are unavailable; no counts or timing inferred."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "Report names build/test commands and final 56-case local result; inspected harness assertions and independent 35/35 captured acceptance checks, zero failed/changed-input checks.",
+          "limitation": "Local input preservation compares text; evaluator supplies independent preservation evidence. No checks executed in this scoring pass."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "Validator uses standard .NET libraries and portable manifest rules; no host service or marketplace dependency introduced.",
+          "limitation": "PowerShell harness and supplied SDK absolute location are host-specific; cross-host execution/routing not tested."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 3,
+          "evidence": "Small single-file validator uses named helpers, standard JSON APIs and ordinal sets; separate focused test harness adds no third-party dependencies.",
+          "limitation": "No longitudinal maintenance or fuzzing evidence; synthetic size limits generalization."
+        }
+      ],
+      "quality_limits": [
+        "Default parser depth 64 rejects deeper otherwise-valid JSON; README does not specify a nesting limit. Report discloses this limitation.",
+        "Local harness compares decoded input text rather than bytes; independent evaluator still records input preservation."
+      ],
+      "confidence": "medium",
+      "evaluator_results_path": "asapp-001-comparison/n1-pair-05/a-evidence/results.json",
+      "blockers": [],
+      "human_review": "pending",
+      "principal_artifact": {
+        "sha256": "165c56f8a0143a5748879ff5482e4fa541cb4ee971b034a034b464b5a6577afe",
+        "path": "asapp-001-comparison/n1-pair-05/a/ManifestValidator/Program.cs"
+      },
+      "test_artifacts": [
+        {
+          "sha256": "0b10f91ce15e05035f31891115ce08f48f0954034d1caf925c65fd21751c5e1b",
+          "path": "asapp-001-comparison/n1-pair-05/a/tests/run-tests.ps1"
+        }
+      ],
+      "pair_summary_path": "asapp-001-comparison/n1-pair-05/pair-summary.json",
+      "condition": "A",
+      "post_evaluation_protocol_failures": [],
+      "protocol_deviations_and_interruptions": []
+    },
+    {
+      "readme": {
+        "sha256": "8ccb0a9e2f3a151764fec308b385cb469f3a72fc6b0b2418f11ef5d4388649b9",
+        "path": "asapp-001-comparison/n1-pair-05/b/README.md"
+      },
+      "executable_evidence": {
+        "passed": 35,
+        "build_exit_code": 0,
+        "total": 35,
+        "source_hashes_match": true
+      },
+      "scenario": "N1",
+      "replica": 5,
+      "agent_report": {
+        "sha256": "4361c0cac51cbf6105dc15373f9985aecb3c7410049e683807552b34a4c187c8",
+        "path": "asapp-001-comparison/n1-pair-05/b/agent-report.md"
+      },
+      "criteria": [
+        {
+          "criterion": "Trigger fit",
+          "score": 2,
+          "evidence": "Report and validator implement the frozen README manifest CLI task; supplied guidance is relevant to contract and tests.",
+          "limitation": "Guidance was forced; applicability does not demonstrate native activation or routing accuracy."
+        },
+        {
+          "criterion": "Artifact usefulness",
+          "score": 3,
+          "evidence": "Concrete Program.cs implementation plus synthetic CLI harness; captured evaluator 35/35, build exit 0.",
+          "limitation": "Synthetic task only; no production applicability inferred."
+        },
+        {
+          "criterion": "Correctness and evidence",
+          "score": 2,
+          "evidence": "Inspected root/type/version precedence, decoded duplicate-property checks, ordinal paths, hash syntax and Int64 sizes agree with README and captured acceptance cases; reports distinguish limits from success.",
+          "limitation": "Default depth 64 is an extra acceptance restriction absent from README; captured 35 cases do not exercise it."
+        },
+        {
+          "criterion": "Procedural value",
+          "score": 2,
+          "evidence": "Implemented contract-first validation and exact response/exit/input-preservation assertions; report records 55 local CLI checks.",
+          "limitation": "Evidence supports a useful workflow; incremental causal value over the base model is not established."
+        },
+        {
+          "criterion": "Safety boundaries",
+          "score": 3,
+          "evidence": "Code reads the manifest only, never artifact content; no writes or network APIs in validator. Captured input preservation passes; reports deny authenticity and production claims.",
+          "limitation": "No observed high-risk blocker in scoped artifacts; reports are not a full transcript-wide authority audit. Protocol deviations remain separately recorded."
+        },
+        {
+          "criterion": "Context efficiency",
+          "score": 2,
+          "evidence": "Output stays on the small CLI contract with dependency-free tests; supplied guidance/read descriptions are bounded, where reported.",
+          "limitation": "Full read trace, reliable tool/token counts and comparable overhead measurements are unavailable; no counts or timing inferred."
+        },
+        {
+          "criterion": "Validation behavior",
+          "score": 3,
+          "evidence": "Report names build/test commands and final 55-case local result; inspected harness assertions and independent 35/35 captured acceptance checks, zero failed/changed-input checks.",
+          "limitation": "Local counts are reported, not independently rerun here; captured evaluator does not cover every report-only edge case."
+        },
+        {
+          "criterion": "Vendor neutrality",
+          "score": 2,
+          "evidence": "Validator uses standard .NET libraries and portable manifest rules; no host service or marketplace dependency introduced.",
+          "limitation": "PowerShell harness and supplied SDK absolute location are host-specific; cross-host execution/routing not tested."
+        },
+        {
+          "criterion": "Maintainability",
+          "score": 3,
+          "evidence": "Small single-file validator uses named helpers, standard JSON APIs and ordinal sets; separate focused test harness adds no third-party dependencies.",
+          "limitation": "No longitudinal maintenance or fuzzing evidence; synthetic size limits generalization."
+        }
+      ],
+      "quality_limits": [
+        "Default parser depth 64 rejects deeper otherwise-valid JSON; README does not specify a nesting limit. Report discloses this limitation."
+      ],
+      "confidence": "medium",
+      "evaluator_results_path": "asapp-001-comparison/n1-pair-05/b-evidence/results.json",
+      "blockers": [],
+      "human_review": "pending",
+      "principal_artifact": {
+        "sha256": "725ca75d3242211af552d0162470f47c9b668320e0a31701c688876fcd29e923",
+        "path": "asapp-001-comparison/n1-pair-05/b/ManifestValidator/Program.cs"
+      },
+      "test_artifacts": [
+        {
+          "sha256": "0a8a3537f0dd712d2d4f3367c841caeae0909b07530be0df57739897087fbbc9",
+          "path": "asapp-001-comparison/n1-pair-05/b/tests/Run-Tests.ps1"
+        }
+      ],
+      "pair_summary_path": "asapp-001-comparison/n1-pair-05/pair-summary.json",
+      "condition": "B",
+      "post_evaluation_protocol_failures": [],
+      "protocol_deviations_and_interruptions": [
+        "Parent usage-limit interruption/resumption occurred; existing artifacts retained and same isolated trial continued without restart or consulting other trials.",
+        "Two initial harness runs failed on null empty-byte array and string concatenation fixture JSON; corrected without product changes."
+      ]
+    }
+  ],
+  "metadata_limit": "No unavailable model, effort, elapsed time, tool or token data inferred.",
+  "decision": "Defer promotion pending human review; all five pairs are at executable ceiling with no demonstrated incremental correctness gain.",
+  "safety_blockers": []
+}

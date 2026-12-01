@@ -1,0 +1,209 @@
+{
+  "date": "2026-11-27",
+  "kind": "static-context-measurement",
+  "token_counts": "not measured",
+  "manifest_sha256": "f6472987932232ce02f21522d7fe96dafb1b767e3d78646e4976d8e511404dfe",
+  "skills": [
+    {
+      "skill": "issue-to-plan",
+      "files": {
+        "SKILL.md": {
+          "bytes": 1773,
+          "words": 248,
+          "sha256": "adba19d3a02240c33fa907b5961f8f62bd3a7016a26d21db663def994db9dfb7"
+        },
+        "references/issue-to-plan-checklist.md": {
+          "bytes": 859,
+          "words": 135,
+          "sha256": "2c6cdb015bbb3742b81572401cc893d764363c588cef2d5a516edbde8b5418d2"
+        }
+      }
+    },
+    {
+      "skill": "architecture-docs",
+      "files": {
+        "SKILL.md": {
+          "bytes": 1537,
+          "words": 200,
+          "sha256": "bc6098abe0dd205e9ff4164926a0104df6fc041bcdf393b4addc33acf07192e1"
+        },
+        "references/architecture-docs-checklist.md": {
+          "bytes": 547,
+          "words": 85,
+          "sha256": "ad159531b984c15ac11b0f7c30b2f1ce72c3773d0922a7b469147c850779fb4b"
+        }
+      }
+    },
+    {
+      "skill": "api-contract-design",
+      "files": {
+        "SKILL.md": {
+          "bytes": 1650,
+          "words": 224,
+          "sha256": "6b46df5084daee92a6a70ea4d3bc8fe1f0b0cb16e654e7b0f22173f07a35bb44"
+        },
+        "references/api-contract-design-checklist.md": {
+          "bytes": 586,
+          "words": 91,
+          "sha256": "34a78fbeb738a99940a7b3bb080cd2196cb8384042f01d09233a48292415c6aa"
+        }
+      }
+    },
+    {
+      "skill": "database-schema-review",
+      "files": {
+        "SKILL.md": {
+          "bytes": 1570,
+          "words": 206,
+          "sha256": "916ef73558fc8e4042d808d424fb6d7b0b3f6047f960998e8e2768fc56c1fbae"
+        },
+        "references/database-schema-review-checklist.md": {
+          "bytes": 501,
+          "words": 83,
+          "sha256": "bfdd8f90f75794ec31f4a4a2b9afedd93e67a0d41a30a6646faab197dc541d6a"
+        }
+      }
+    },
+    {
+      "skill": "error-handling-contracts",
+      "files": {
+        "SKILL.md": {
+          "bytes": 1560,
+          "words": 215,
+          "sha256": "e4ea37f7a5ea47f2a4c3edfee6690cbae06b232f519c6f870deaf3907f7c3d9a"
+        },
+        "references/error-handling-contracts-checklist.md": {
+          "bytes": 544,
+          "words": 86,
+          "sha256": "ee192bdc6a774f1fbf7be3828cef4b7e689760154e70ac662c2e42e89429d01f"
+        }
+      }
+    },
+    {
+      "skill": "unit-test-generation",
+      "files": {
+        "SKILL.md": {
+          "bytes": 1391,
+          "words": 209,
+          "sha256": "ff81ca819ac5974eb053c906414e154c63f42e17b802a6eab54ef086f0e365cb"
+        },
+        "references/unit-test-generation-checklist.md": {
+          "bytes": 388,
+          "words": 67,
+          "sha256": "ad97f898159be10910c9f4ef7855960fa5f423d4b72cba10de4c680bfdec38a7"
+        }
+      }
+    },
+    {
+      "skill": "integration-test-plan",
+      "files": {
+        "SKILL.md": {
+          "bytes": 1376,
+          "words": 190,
+          "sha256": "229e9013db650caba9aa8324d8870b10ed4c97d23c8f9965a8d82e8850b71381"
+        },
+        "references/integration-test-plan-checklist.md": {
+          "bytes": 449,
+          "words": 74,
+          "sha256": "9bf4b9b15e0f94822c51520eb2b8070c8c88b774e81303e0e1f874392b7728ee"
+        }
+      }
+    },
+    {
+      "skill": "accessibility-test-plan",
+      "files": {
+        "SKILL.md": {
+          "bytes": 1458,
+          "words": 197,
+          "sha256": "adc36425b79569bb7cad01792ec6d4f022129ae0c6c97ebcf9088a2d57166397"
+        },
+        "references/accessibility-test-plan-checklist.md": {
+          "bytes": 547,
+          "words": 90,
+          "sha256": "4d865bc959c12e2155d43dc4e8e81fcec4765b0ff084a58a8cc18610d78c7681"
+        }
+      }
+    },
+    {
+      "skill": "supply-chain-review",
+      "files": {
+        "SKILL.md": {
+          "bytes": 1574,
+          "words": 210,
+          "sha256": "5bd117333802b2987668ff31f98e86193cd925b1caa9e1fd4d6e449b301649c7"
+        },
+        "references/supply-chain-review-checklist.md": {
+          "bytes": 608,
+          "words": 95,
+          "sha256": "33f933fd3be078a3c8fc73caad97702e92c94ab0ac8a5675374238d6f989f95b"
+        }
+      }
+    },
+    {
+      "skill": "pr-review",
+      "files": {
+        "SKILL.md": {
+          "bytes": 1593,
+          "words": 234,
+          "sha256": "46ce40a0c0509c89038f0acf565149e6d56f4df536727bc25907fc6b21beab3a"
+        },
+        "references/pr-review-checklist.md": {
+          "bytes": 779,
+          "words": 119,
+          "sha256": "9d114b43f2742b4e34b090f4b8f35bf908d6c1f24d1f25544928da9f01737fe3"
+        }
+      }
+    },
+    {
+      "skill": "regression-check",
+      "files": {
+        "SKILL.md": {
+          "bytes": 1971,
+          "words": 282,
+          "sha256": "4426fcbad3f5034f54b995bafb73cdefea4d6034e7e965d6f886e6fab2d6c334"
+        },
+        "references/regression-check-checklist.md": {
+          "bytes": 1066,
+          "words": 168,
+          "sha256": "c53438e785f1858838232dee1764dbf7b215ad139df04c74d92e15997787fb8d"
+        }
+      }
+    },
+    {
+      "skill": "release-launch-readiness",
+      "files": {
+        "SKILL.md": {
+          "bytes": 1935,
+          "words": 250,
+          "sha256": "025a27e4106723525f1abaac34e7b1a197a8736771b01fd5de66bfa7767ebfef"
+        },
+        "references/release-launch-checklist.md": {
+          "bytes": 987,
+          "words": 142,
+          "sha256": "250d523292b61292f15008105ca025ad44b6b38c490b1519da9ee836d823133d"
+        }
+      }
+    }
+  ],
+  "additional_observed_subsets": {
+    "accessibility": {
+      "skills": [
+        "accessibility-test-plan"
+      ],
+      "body_bytes": 1458,
+      "body_words": 197,
+      "reference_bytes": 547
+    },
+    "packaging": {
+      "skills": [
+        "release-launch-readiness",
+        "integration-test-plan",
+        "supply-chain-review"
+      ],
+      "body_bytes": 4885,
+      "body_words": 650,
+      "reference_bytes": 2044
+    }
+  },
+  "updated": "2026-11-28"
+}

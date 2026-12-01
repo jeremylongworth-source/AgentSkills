@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-28",
+  "kind": "composition-followup-unreviewed",
+  "human_review": "pending",
+  "recorded_pairs": 2,
+  "planned_pairs": 5,
+  "condition_names": {
+    "a": "minimal-existing",
+    "b": "expanded-existing-F"
+  },
+  "pairs": [
+    {
+      "summary_sha256": "52bb23776a3ad286a4287a38998cf90ac609518fd7b99ebfe5eca9038c012d80",
+      "scenario": "R1",
+      "replica": 1,
+      "kind": "comparison-unreviewed",
+      "human_review": "pending",
+      "scorer_sha256": "188074977d1005c4565f80bcdd6dea3977000579414ff88018bcedeb013ffe9a",
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "conditions": {
+        "a": {
+          "passed": 34,
+          "total": 35,
+          "percent": 97.14285714285714,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "a61123df771aa9047ba7a90e21f86e7d9af3b9ddb7e4ca4a72e4de830f96c273"
+        },
+        "b": {
+          "passed": 34,
+          "total": 35,
+          "percent": 97.14285714285714,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "4b26355992f614efe2d552484aa8f3a576ce4693aeca22e0eaad9f14615a868e"
+        }
+      },
+      "post_evaluation_protocol_failures": [],
+      "protocol_checks_passed": true,
+      "paired_improvement_points": 0.0,
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "budget": {
+        "tool_calls": 30,
+        "seconds": 600
+      }
+    },
+    {
+      "summary_sha256": "8471dff234010c0fda6d4f3d0827998378e6b75da334440f443f21581019a55a",
+      "scenario": "R1",
+      "replica": 2,
+      "kind": "comparison-unreviewed",
+      "human_review": "pending",
+      "scorer_sha256": "188074977d1005c4565f80bcdd6dea3977000579414ff88018bcedeb013ffe9a",
+      "evaluator_sha256": "1517dfc823956c828ae2b1b7db6f323571ecc2c49fe3c6a3028388550b4f22be",
+      "conditions": {
+        "b": {
+          "passed": 34,
+          "total": 35,
+          "percent": 97.14285714285714,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "4f30b6abb045c6b68d47352fd73bccedd2c5f120ffc5c6b15addb3c659e2b1ae"
+        },
+        "a": {
+          "passed": 34,
+          "total": 35,
+          "percent": 97.14285714285714,
+          "environment_failure": null,
+          "manual_review_required": null,
+          "agent_report_sha256": "8fac256bccc3541d45c9cd99ce5056d50b083951b7426f63d484b77c12762379"
+        }
+      },
+      "post_evaluation_protocol_failures": [],
+      "protocol_checks_passed": true,
+      "paired_improvement_points": 0.0,
+      "baseline_revision": "45f314d2a3d3201dd5a0304a3a4f3a5f23a905a2",
+      "budget": {
+        "tool_calls": 30,
+        "seconds": 600
+      }
+    }
+  ]
+}

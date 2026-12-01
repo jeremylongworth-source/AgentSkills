@@ -60,6 +60,9 @@ function Invoke-PowerShellFile {
   $psArgs += @('-File', $Path)
   $psArgs += $Arguments
   & $PowerShellHost @psArgs
+  if ($LASTEXITCODE -ne 0) {
+    throw "PowerShell check failed: $Path (exit code $LASTEXITCODE)."
+  }
 }
 
 function Invoke-Check {
@@ -81,33 +84,63 @@ function Invoke-RgNoMatches {
 
   $rg = Get-Command rg -ErrorAction SilentlyContinue
   if (-not $rg) {
-    Write-Host "skip: $Name (rg not found)"
-    return
+    throw "$Name cannot run: ripgrep (rg) is required."
   }
 
-  $output = & rg --hidden --glob '!.git/**' --glob '!**/.git/**' --glob '!**/node_modules/**' --glob '!**/.venv/**' --glob '!**/__pycache__/**' --line-number --pcre2 -- $Pattern $RepoRoot
+  $output = & rg --hidden --glob '!.git/**' --glob '!**/.git/**' --glob '!**/node_modules/**' --glob '!**/.venv/**' --glob '!**/__pycache__/**' --files-with-matches --color never --ignore-case -- $Pattern $RepoRoot
   $exitCode = $LASTEXITCODE
   if ($exitCode -eq 0) {
     $output | ForEach-Object { Write-Host $_ }
-    throw "$Name found matches."
+    throw "$Name found matches in the working tree (content withheld)."
   }
   if ($exitCode -ne 1) {
     throw "$Name scan failed with exit code $exitCode."
+  }
+
+  # Audit staged bytes as well as current working files. Patterns use ERE syntax.
+  $staged = & git -C $RepoRoot grep --cached -l -I -i -E -e $Pattern --
+  $exitCode = $LASTEXITCODE
+  if ($exitCode -eq 0) {
+    $staged | ForEach-Object { Write-Host $_ }
+    throw "$Name found matches in the index (content withheld)."
+  }
+  if ($exitCode -ne 1) {
+    throw "$Name index scan failed with exit code $exitCode."
   }
 }
 
 Invoke-Check "git diff whitespace" {
   git -C $RepoRoot diff --check
+  if ($LASTEXITCODE -ne 0) { throw "Git whitespace check failed." }
+  git -C $RepoRoot diff --cached --check
+  if ($LASTEXITCODE -ne 0) { throw "Staged git whitespace check failed." }
 }
 
+
 # Apply the PMGate-specific gate only to the canonical AgentSkills repository.
-$origin = git -C $RepoRoot remote get-url origin 2>$null
-if ($LASTEXITCODE -eq 0 -and $origin -match '^(https://github\.com/|git@github\.com:|ssh://git@github\.com/)jeremylongworth-source/AgentSkills(\.git)?/?$') {
-  Invoke-Check "PMGate GitHub funding configuration" {
-    Invoke-PowerShellFile (Join-Path $RepoRoot 'scripts/validate-github-funding.ps1') @('-RepoRoot', $RepoRoot, '-ExpectedAccount', 'jeremylongworth-source')
-    if ($LASTEXITCODE -ne 0) { throw "GitHub funding validation failed." }
+$remotes = @(git -C $RepoRoot remote)
+
+if ($LASTEXITCODE -ne 0) {
+  throw "Git remote discovery failed."
+}
+
+if ($remotes -contains 'origin') {
+  $origin = git -C $RepoRoot remote get-url origin
+
+  if ($LASTEXITCODE -ne 0) {
+    throw "Git origin URL discovery failed."
+  }
+
+  if ($origin -match '^(https://github\.com/|git@github\.com:|ssh://git@github\.com/)jeremylongworth-source/AgentSkills(\.git)?/?$') {
+    Invoke-Check "PMGate GitHub funding configuration" {
+      Invoke-PowerShellFile (Join-Path $RepoRoot 'scripts/validate-github-funding.ps1') @('-RepoRoot', $RepoRoot, '-ExpectedAccount', 'jeremylongworth-source')
+      if ($LASTEXITCODE -ne 0) {
+        throw "GitHub funding validation failed."
+      }
+    }
   }
 }
+
 
 Invoke-Check "skill and skillset validation" {
   Invoke-PowerShellFile (Join-Path $RepoRoot 'scripts/validate-skills.ps1') @('-RepoRoot', $RepoRoot)
@@ -132,6 +165,7 @@ Invoke-Check "installer scope and preservation regression tests" {
   if ($LASTEXITCODE -ne 0) { throw "Installer regression tests failed." }
 }
 
+
 Invoke-Check "PMGate publishing package regression tests" {
   python (Join-Path $RepoRoot 'tests/test_pmgate_repository.py')
   if ($LASTEXITCODE -ne 0) { throw "Publishing package regression tests failed." }
@@ -140,6 +174,16 @@ Invoke-Check "PMGate publishing package regression tests" {
 Invoke-Check "PMGate portfolio audit regression tests" {
   python (Join-Path $RepoRoot 'tests/test_pmgate_portfolio_audit.py')
   if ($LASTEXITCODE -ne 0) { throw "Portfolio audit regression tests failed." }
+}
+
+Invoke-Check "application engineering harness regression tests" {
+  python -m unittest discover -s (Join-Path $RepoRoot 'tests') -p 'test_asapp*.py'
+  if ($LASTEXITCODE -ne 0) { throw "Application engineering harness regression tests failed." }
+}
+
+Invoke-Check "release check failure propagation regression tests" {
+  python (Join-Path $RepoRoot 'tests/test_release_check.py')
+  if ($LASTEXITCODE -ne 0) { throw "Release check regression tests failed." }
 }
 
 Invoke-Check "skillset listing" {
@@ -152,7 +196,7 @@ Invoke-Check "secret scan" {
 }
 
 Invoke-Check "local path scan" {
-  $pathPattern = 'C:\\Users\\[A-Za-z0-9._-]+|/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+|D:\\CodexProject'
+  $pathPattern = '[A-Za-z]:[\\/](Users[\\/][A-Za-z0-9._-]+|(CodexProject|OpenApps|PmgatePlugins)([\\/]|[^A-Za-z0-9._-]|$))|/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+'
   Invoke-RgNoMatches "local path scan" $pathPattern
 }
 
@@ -160,11 +204,13 @@ if (-not $SkipPublishDryRun) {
   Invoke-Check "gh skill publish dry run" {
     $gh = Find-GitHubCli
     & $gh skill publish --dry-run
+    if ($LASTEXITCODE -ne 0) { throw "gh skill publish dry run failed." }
   }
 }
 
 Invoke-Check "git status summary" {
   $status = git -C $RepoRoot status --short
+  if ($LASTEXITCODE -ne 0) { throw "Git status failed." }
   if ($status) {
     Write-Host "Working tree has changes:"
     $status | ForEach-Object { Write-Host $_ }

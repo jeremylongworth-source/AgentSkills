@@ -1,0 +1,17 @@
+name: application-engineering
+description: Experimental standalone application engineering composition for architecture, contracts, local data review, testing, accessibility, supply-chain review, and release planning.
+skills:
+  - issue-to-plan
+  - architecture-docs
+  - api-contract-design
+  - database-schema-review
+  - error-handling-contracts
+  - unit-test-generation
+  - integration-test-plan
+  - accessibility-test-plan
+  - supply-chain-review
+  - pr-review
+  - regression-check
+  - release-launch-readiness
+mcp_presets:
+  - docs-research

@@ -105,6 +105,13 @@ Current source implications:
 - Which bundles need marketplace/plugin packaging later?
 - Which README snippets or social previews are needed for discovery?
 
+Saved follow-up: [Claude directory integration research](claude-directory-integration-research.md)
+(2026-09-25) covers the remote MCP and GitHub plugin submission routes, a proposed
+AgentSkills adapter, and questions to resolve before implementation. The owner
+clarified the goal as easy plugin installation for all appropriate open-source
+skillset projects, using a shared packaging boundary while specialist
+repositories retain their canonical content.
+
 ## Workstreams
 
 | Workstream | Purpose | Output |

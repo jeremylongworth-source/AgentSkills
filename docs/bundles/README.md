@@ -5,6 +5,7 @@ metrics, and acceptance criteria for expanded role-based bundles.
 
 Current expanded bundle briefs:
 
+- [application-engineering (experimental)](application-engineering.md)
 - [executive-command-center](executive-command-center.md)
 - [founder-fundraising-ir](founder-fundraising-ir.md)
 - [ai-transformation-governance](ai-transformation-governance.md)

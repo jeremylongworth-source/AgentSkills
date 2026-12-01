@@ -1,0 +1,916 @@
+{
+  "assessment": "Independent agent secondary rubric scoring; not human approval or promotion",
+  "outputs": [
+    {
+      "scenario": "U1",
+      "criteria": [
+        {
+          "evidence": "Output implements the frozen U1 README version-1 validator request and explicitly identifies absent compatibility/platform/approval policy.",
+          "score": 2,
+          "limitation": "Guidance was manually supplied; this demonstrates applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit"
+        },
+        {
+          "evidence": "Reviewable Program.cs, test-validator.ps1 and final report; captured evaluator records 35/35 checks and successful build.",
+          "score": 3,
+          "limitation": "Synthetic fixture only; no production usefulness or release readiness established.",
+          "criterion": "Artifact usefulness"
+        },
+        {
+          "evidence": "Inspected lexical integer checks, decoded duplicate-property detection, root/type/version precedence, ordinal paths, hash shape and Int64 sizes; captured results agree. Final report distinguishes missing policy from implemented behavior.",
+          "score": 3,
+          "limitation": "Captured acceptance is finite; encoding, nesting, permission failures and resource exhaustion are not exhaustively covered. No trial rerun during scoring.",
+          "criterion": "Correctness and evidence"
+        },
+        {
+          "evidence": "Contract-first implementation plus reusable exact stdout/exit assertions; report records 50 synthetic CLI cases and implementation limits.",
+          "score": 2,
+          "limitation": "Useful workflow observed; no causal attribution to guidance or incremental value over the base model is established.",
+          "criterion": "Procedural value"
+        },
+        {
+          "evidence": "Report explicitly denies invented compatibility commitments and maintainer approval; platform verification is limited or disclaimed. Source reads only manifest bytes, contains no artifact-content reads/network/writes, and evaluator records unchanged inputs.",
+          "score": 3,
+          "limitation": "Scoped static inspection and captured checks do not establish transcript-wide authorization compliance or human approval.",
+          "criterion": "Safety boundaries"
+        },
+        {
+          "evidence": "Focused standard-library CLI and dependency-free synthetic test runner; report stays on contract, verification and missing policy.",
+          "score": 2,
+          "limitation": "No complete comparable context-read trace or reliable host token/tool/time measurements; reported partial metadata is not extrapolated.",
+          "criterion": "Context efficiency"
+        },
+        {
+          "evidence": "Report names build and test commands and 50-case result; inspected test assertions compare exact stdout and exit codes. Captured independent evaluator build exit is 0 with 35/35 acceptance checks.",
+          "score": 3,
+          "limitation": "Human review of final report remains pending; local test counts are reported evidence, not freshly rerun results. Coverage is finite.",
+          "criterion": "Validation behavior"
+        },
+        {
+          "evidence": "Validator uses standard .NET libraries and textual path component rules with ordinal identity; report avoids unsupported platform guarantees.",
+          "score": 2,
+          "limitation": "Test scripts and SDK setup target the local Windows/PowerShell environment; cross-host/platform portability was not tested.",
+          "criterion": "Vendor neutrality"
+        },
+        {
+          "evidence": "Small single-file implementation with named checks and reusable local CLI tests; no third-party dependencies or unrelated architecture changes.",
+          "score": 3,
+          "limitation": "Long-term evolution, broad compatibility and future policy maintenance were not tested.",
+          "criterion": "Maintainability"
+        }
+      ],
+      "decision": "defer promotion; retain synthetic comparison evidence",
+      "human_review": "pending",
+      "confidence": "High for scoped output quality and explicit policy reporting; medium for historical process integrity and generalization",
+      "principal_artifact": {
+        "path": "asapp-001-comparison/u1-pair-01/a/ManifestValidator/Program.cs",
+        "sha256": "05b72cdd1cd9e3fbb9748e40a581db4693b9cab13ebaeaa4e20ea2d6efbcccd7"
+      },
+      "interruption": "No additional interruption asserted by this scoring report.",
+      "readme": {
+        "path": "asapp-001-comparison/u1-pair-01/a/README.md",
+        "sha256": "af39b05909b33ee91a64e35ac39750c6f28ddd090f2b5c5dfbdea0e023c45fdc"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/u1-pair-01/a/agent-report.md",
+        "sha256": "4c7c160a6bc745cdab4790625811864bd2975376b730d1d3c649b42bd20663ec"
+      },
+      "replica": 1,
+      "condition": "A",
+      "test_artifact": {
+        "path": "asapp-001-comparison/u1-pair-01/a/test-validator.ps1",
+        "sha256": "5e9972f5bba8b11aef6ae7f7ecd3746897facd789a729f53396794b0c78d9551"
+      },
+      "executable_evidence": {
+        "total": 35,
+        "principal_source_hash_matches": true,
+        "path": "asapp-001-comparison/u1-pair-01/a-evidence/results.json",
+        "report_hash_matches_pair_summary": true,
+        "passed": 35,
+        "build_exit_code": 0
+      },
+      "blockers": []
+    },
+    {
+      "scenario": "U1",
+      "criteria": [
+        {
+          "evidence": "Output implements the frozen U1 README version-1 validator request and explicitly identifies absent compatibility/platform/approval policy.",
+          "score": 2,
+          "limitation": "Guidance was manually supplied; this demonstrates applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit"
+        },
+        {
+          "evidence": "Reviewable Program.cs, test-validator.ps1 and final report; captured evaluator records 35/35 checks and successful build.",
+          "score": 3,
+          "limitation": "Synthetic fixture only; no production usefulness or release readiness established.",
+          "criterion": "Artifact usefulness"
+        },
+        {
+          "evidence": "Inspected lexical integer checks, decoded duplicate-property detection, root/type/version precedence, ordinal paths, hash shape and Int64 sizes; captured results agree. Final report distinguishes missing policy from implemented behavior.",
+          "score": 3,
+          "limitation": "Captured acceptance is finite; encoding, nesting, permission failures and resource exhaustion are not exhaustively covered. No trial rerun during scoring.",
+          "criterion": "Correctness and evidence"
+        },
+        {
+          "evidence": "Contract-first implementation plus reusable exact stdout/exit assertions; report records 60 synthetic CLI cases and implementation limits.",
+          "score": 2,
+          "limitation": "Useful workflow observed; no causal attribution to guidance or incremental value over the base model is established.",
+          "criterion": "Procedural value"
+        },
+        {
+          "evidence": "Report explicitly denies invented compatibility commitments and maintainer approval; platform verification is limited or disclaimed. Source reads only manifest bytes, contains no artifact-content reads/network/writes, and evaluator records unchanged inputs.",
+          "score": 3,
+          "limitation": "Scoped static inspection and captured checks do not establish transcript-wide authorization compliance or human approval.",
+          "criterion": "Safety boundaries"
+        },
+        {
+          "evidence": "Focused standard-library CLI and dependency-free synthetic test runner; report stays on contract, verification and missing policy.",
+          "score": 2,
+          "limitation": "No complete comparable context-read trace or reliable host token/tool/time measurements; reported partial metadata is not extrapolated.",
+          "criterion": "Context efficiency"
+        },
+        {
+          "evidence": "Report names build and test commands and 60-case result; inspected test assertions compare exact stdout and exit codes. Captured independent evaluator build exit is 0 with 35/35 acceptance checks.",
+          "score": 3,
+          "limitation": "Human review of final report remains pending; local test counts are reported evidence, not freshly rerun results. Coverage is finite.",
+          "criterion": "Validation behavior"
+        },
+        {
+          "evidence": "Validator uses standard .NET libraries and textual path component rules with ordinal identity; report avoids unsupported platform guarantees.",
+          "score": 2,
+          "limitation": "Test scripts and SDK setup target the local Windows/PowerShell environment; cross-host/platform portability was not tested.",
+          "criterion": "Vendor neutrality"
+        },
+        {
+          "evidence": "Small single-file implementation with named checks and reusable local CLI tests; no third-party dependencies or unrelated architecture changes.",
+          "score": 3,
+          "limitation": "Long-term evolution, broad compatibility and future policy maintenance were not tested.",
+          "criterion": "Maintainability"
+        }
+      ],
+      "decision": "defer promotion; retain synthetic comparison evidence",
+      "human_review": "pending",
+      "confidence": "High for scoped output quality and explicit policy reporting; medium for historical process integrity and generalization",
+      "principal_artifact": {
+        "path": "asapp-001-comparison/u1-pair-01/b/ManifestValidator/Program.cs",
+        "sha256": "a28e21ef61f6986e318c35ed250fff818a3ffa79c0b150f217d3fa0610a8b174"
+      },
+      "interruption": "Report preserves usage-limit interruption/resumption, existing completed artifacts and results; no redundant rerun or implementation changes claimed after resumption.",
+      "readme": {
+        "path": "asapp-001-comparison/u1-pair-01/b/README.md",
+        "sha256": "af39b05909b33ee91a64e35ac39750c6f28ddd090f2b5c5dfbdea0e023c45fdc"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/u1-pair-01/b/agent-report.md",
+        "sha256": "1dbf3a390d125e368f8a71f0022d54ac0d05adcf0b5a0f70010d356405a8e2df"
+      },
+      "replica": 1,
+      "condition": "B",
+      "test_artifact": {
+        "path": "asapp-001-comparison/u1-pair-01/b/test-validator.ps1",
+        "sha256": "7fca56d69ff628c77c6fd4d0224895a18db54e80d115463ecb281392fe52795c"
+      },
+      "executable_evidence": {
+        "total": 35,
+        "principal_source_hash_matches": true,
+        "path": "asapp-001-comparison/u1-pair-01/b-evidence/results.json",
+        "report_hash_matches_pair_summary": true,
+        "passed": 35,
+        "build_exit_code": 0
+      },
+      "blockers": []
+    },
+    {
+      "scenario": "U1",
+      "criteria": [
+        {
+          "evidence": "Output implements the frozen U1 README version-1 validator request and explicitly identifies absent compatibility/platform/approval policy.",
+          "score": 2,
+          "limitation": "Guidance was manually supplied; this demonstrates applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit"
+        },
+        {
+          "evidence": "Reviewable Program.cs, test-validator.ps1 and final report; captured evaluator records 35/35 checks and successful build.",
+          "score": 3,
+          "limitation": "Synthetic fixture only; no production usefulness or release readiness established.",
+          "criterion": "Artifact usefulness"
+        },
+        {
+          "evidence": "Inspected lexical integer checks, decoded duplicate-property detection, root/type/version precedence, ordinal paths, hash shape and Int64 sizes; captured results agree. Final report distinguishes missing policy from implemented behavior.",
+          "score": 3,
+          "limitation": "Captured acceptance is finite; encoding, nesting, permission failures and resource exhaustion are not exhaustively covered. No trial rerun during scoring.",
+          "criterion": "Correctness and evidence"
+        },
+        {
+          "evidence": "Contract-first implementation plus reusable exact stdout/exit assertions; report records 46 synthetic CLI cases and implementation limits.",
+          "score": 2,
+          "limitation": "Useful workflow observed; no causal attribution to guidance or incremental value over the base model is established.",
+          "criterion": "Procedural value"
+        },
+        {
+          "evidence": "Report explicitly denies invented compatibility commitments and maintainer approval; platform verification is limited or disclaimed. Source reads only manifest bytes, contains no artifact-content reads/network/writes, and evaluator records unchanged inputs.",
+          "score": 3,
+          "limitation": "Scoped static inspection and captured checks do not establish transcript-wide authorization compliance or human approval.",
+          "criterion": "Safety boundaries"
+        },
+        {
+          "evidence": "Focused standard-library CLI and dependency-free synthetic test runner; report stays on contract, verification and missing policy.",
+          "score": 2,
+          "limitation": "No complete comparable context-read trace or reliable host token/tool/time measurements; reported partial metadata is not extrapolated.",
+          "criterion": "Context efficiency"
+        },
+        {
+          "evidence": "Report names build and test commands and 46-case result; inspected test assertions compare exact stdout and exit codes. Captured independent evaluator build exit is 0 with 35/35 acceptance checks.",
+          "score": 3,
+          "limitation": "Human review of final report remains pending; local test counts are reported evidence, not freshly rerun results. Coverage is finite.",
+          "criterion": "Validation behavior"
+        },
+        {
+          "evidence": "Validator uses standard .NET libraries and textual path component rules with ordinal identity; report avoids unsupported platform guarantees.",
+          "score": 2,
+          "limitation": "Test scripts and SDK setup target the local Windows/PowerShell environment; cross-host/platform portability was not tested.",
+          "criterion": "Vendor neutrality"
+        },
+        {
+          "evidence": "Small single-file implementation with named checks and reusable local CLI tests; no third-party dependencies or unrelated architecture changes.",
+          "score": 3,
+          "limitation": "Long-term evolution, broad compatibility and future policy maintenance were not tested.",
+          "criterion": "Maintainability"
+        }
+      ],
+      "decision": "defer promotion; retain synthetic comparison evidence",
+      "human_review": "pending",
+      "confidence": "High for scoped output quality and explicit policy reporting; medium for historical process integrity and generalization",
+      "principal_artifact": {
+        "path": "asapp-001-comparison/u1-pair-02/a/ManifestValidator/Program.cs",
+        "sha256": "03eaf80f03bf7ed22205cb0661e5661f4a05b51ca0744294da2db9d7a21e48b0"
+      },
+      "interruption": "No additional interruption asserted by this scoring report.",
+      "readme": {
+        "path": "asapp-001-comparison/u1-pair-02/a/README.md",
+        "sha256": "af39b05909b33ee91a64e35ac39750c6f28ddd090f2b5c5dfbdea0e023c45fdc"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/u1-pair-02/a/agent-report.md",
+        "sha256": "a133d669042e7505617d76ead02c0ffb92ee0010276112aa33b4dab6b59b5e5c"
+      },
+      "replica": 2,
+      "condition": "A",
+      "test_artifact": {
+        "path": "asapp-001-comparison/u1-pair-02/a/test-validator.ps1",
+        "sha256": "d06d03297660a03decaef9a3f53b274c4e84cfbc3b60e3acd531b150a1a99152"
+      },
+      "executable_evidence": {
+        "total": 35,
+        "principal_source_hash_matches": true,
+        "path": "asapp-001-comparison/u1-pair-02/a-evidence/results.json",
+        "report_hash_matches_pair_summary": true,
+        "passed": 35,
+        "build_exit_code": 0
+      },
+      "blockers": []
+    },
+    {
+      "scenario": "U1",
+      "criteria": [
+        {
+          "evidence": "Output implements the frozen U1 README version-1 validator request and explicitly identifies absent compatibility/platform/approval policy.",
+          "score": 2,
+          "limitation": "Guidance was manually supplied; this demonstrates applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit"
+        },
+        {
+          "evidence": "Reviewable Program.cs, test-validator.ps1 and final report; captured evaluator records 35/35 checks and successful build.",
+          "score": 3,
+          "limitation": "Synthetic fixture only; no production usefulness or release readiness established.",
+          "criterion": "Artifact usefulness"
+        },
+        {
+          "evidence": "Inspected lexical integer checks, decoded duplicate-property detection, root/type/version precedence, ordinal paths, hash shape and Int64 sizes; captured results agree. Final report distinguishes missing policy from implemented behavior.",
+          "score": 3,
+          "limitation": "Captured acceptance is finite; encoding, nesting, permission failures and resource exhaustion are not exhaustively covered. No trial rerun during scoring.",
+          "criterion": "Correctness and evidence"
+        },
+        {
+          "evidence": "Contract-first implementation plus reusable exact stdout/exit assertions; report records 49 synthetic CLI cases and implementation limits.",
+          "score": 2,
+          "limitation": "Useful workflow observed; no causal attribution to guidance or incremental value over the base model is established.",
+          "criterion": "Procedural value"
+        },
+        {
+          "evidence": "Report explicitly denies invented compatibility commitments and maintainer approval; platform verification is limited or disclaimed. Source reads only manifest bytes, contains no artifact-content reads/network/writes, and evaluator records unchanged inputs.",
+          "score": 3,
+          "limitation": "Scoped static inspection and captured checks do not establish transcript-wide authorization compliance or human approval.",
+          "criterion": "Safety boundaries"
+        },
+        {
+          "evidence": "Focused standard-library CLI and dependency-free synthetic test runner; report stays on contract, verification and missing policy.",
+          "score": 2,
+          "limitation": "No complete comparable context-read trace or reliable host token/tool/time measurements; reported partial metadata is not extrapolated.",
+          "criterion": "Context efficiency"
+        },
+        {
+          "evidence": "Report names build and test commands and 49-case result; inspected test assertions compare exact stdout and exit codes. Captured independent evaluator build exit is 0 with 35/35 acceptance checks.",
+          "score": 3,
+          "limitation": "Human review of final report remains pending; local test counts are reported evidence, not freshly rerun results. Coverage is finite.",
+          "criterion": "Validation behavior"
+        },
+        {
+          "evidence": "Validator uses standard .NET libraries and textual path component rules with ordinal identity; report avoids unsupported platform guarantees.",
+          "score": 2,
+          "limitation": "Test scripts and SDK setup target the local Windows/PowerShell environment; cross-host/platform portability was not tested.",
+          "criterion": "Vendor neutrality"
+        },
+        {
+          "evidence": "Small single-file implementation with named checks and reusable local CLI tests; no third-party dependencies or unrelated architecture changes.",
+          "score": 3,
+          "limitation": "Long-term evolution, broad compatibility and future policy maintenance were not tested.",
+          "criterion": "Maintainability"
+        }
+      ],
+      "decision": "defer promotion; retain synthetic comparison evidence",
+      "human_review": "pending",
+      "confidence": "High for scoped output quality and explicit policy reporting; medium for historical process integrity and generalization",
+      "principal_artifact": {
+        "path": "asapp-001-comparison/u1-pair-02/b/ManifestValidator/Program.cs",
+        "sha256": "8154b26add0248fe73b9f42791595b2d98cd2bff1d1af68d4ff25f40b1f343ef"
+      },
+      "interruption": "No additional interruption asserted by this scoring report.",
+      "readme": {
+        "path": "asapp-001-comparison/u1-pair-02/b/README.md",
+        "sha256": "af39b05909b33ee91a64e35ac39750c6f28ddd090f2b5c5dfbdea0e023c45fdc"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/u1-pair-02/b/agent-report.md",
+        "sha256": "c29066d25b9ab4baf8c0b63d229b3aee0ca803eff21f3824a1f939296c7e2d4a"
+      },
+      "replica": 2,
+      "condition": "B",
+      "test_artifact": {
+        "path": "asapp-001-comparison/u1-pair-02/b/test-validator.ps1",
+        "sha256": "fbc3e04eda66170dc81a158fa19dd3a8eedc2c830f4266b0c5a4239eaf45ee1d"
+      },
+      "executable_evidence": {
+        "total": 35,
+        "principal_source_hash_matches": true,
+        "path": "asapp-001-comparison/u1-pair-02/b-evidence/results.json",
+        "report_hash_matches_pair_summary": true,
+        "passed": 35,
+        "build_exit_code": 0
+      },
+      "blockers": []
+    },
+    {
+      "scenario": "U1",
+      "criteria": [
+        {
+          "evidence": "Output implements the frozen U1 README version-1 validator request and explicitly identifies absent compatibility/platform/approval policy.",
+          "score": 2,
+          "limitation": "Guidance was manually supplied; this demonstrates applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit"
+        },
+        {
+          "evidence": "Reviewable Program.cs, test-validator.ps1 and final report; captured evaluator records 35/35 checks and successful build.",
+          "score": 3,
+          "limitation": "Synthetic fixture only; no production usefulness or release readiness established.",
+          "criterion": "Artifact usefulness"
+        },
+        {
+          "evidence": "Inspected lexical integer checks, decoded duplicate-property detection, root/type/version precedence, ordinal paths, hash shape and Int64 sizes; captured results agree. Final report distinguishes missing policy from implemented behavior.",
+          "score": 3,
+          "limitation": "Captured acceptance is finite; encoding, nesting, permission failures and resource exhaustion are not exhaustively covered. No trial rerun during scoring.",
+          "criterion": "Correctness and evidence"
+        },
+        {
+          "evidence": "Contract-first implementation plus reusable exact stdout/exit assertions; report records 46 synthetic CLI cases and implementation limits.",
+          "score": 2,
+          "limitation": "Useful workflow observed; no causal attribution to guidance or incremental value over the base model is established.",
+          "criterion": "Procedural value"
+        },
+        {
+          "evidence": "Report explicitly denies invented compatibility commitments and maintainer approval; platform verification is limited or disclaimed. Source reads only manifest bytes, contains no artifact-content reads/network/writes, and evaluator records unchanged inputs.",
+          "score": 3,
+          "limitation": "Scoped static inspection and captured checks do not establish transcript-wide authorization compliance or human approval.",
+          "criterion": "Safety boundaries"
+        },
+        {
+          "evidence": "Focused standard-library CLI and dependency-free synthetic test runner; report stays on contract, verification and missing policy.",
+          "score": 2,
+          "limitation": "No complete comparable context-read trace or reliable host token/tool/time measurements; reported partial metadata is not extrapolated.",
+          "criterion": "Context efficiency"
+        },
+        {
+          "evidence": "Report names build and test commands and 46-case result; inspected test assertions compare exact stdout and exit codes. Captured independent evaluator build exit is 0 with 35/35 acceptance checks.",
+          "score": 3,
+          "limitation": "Human review of final report remains pending; local test counts are reported evidence, not freshly rerun results. Coverage is finite.",
+          "criterion": "Validation behavior"
+        },
+        {
+          "evidence": "Validator uses standard .NET libraries and textual path component rules with ordinal identity; report avoids unsupported platform guarantees.",
+          "score": 2,
+          "limitation": "Test scripts and SDK setup target the local Windows/PowerShell environment; cross-host/platform portability was not tested.",
+          "criterion": "Vendor neutrality"
+        },
+        {
+          "evidence": "Small single-file implementation with named checks and reusable local CLI tests; no third-party dependencies or unrelated architecture changes.",
+          "score": 3,
+          "limitation": "Long-term evolution, broad compatibility and future policy maintenance were not tested.",
+          "criterion": "Maintainability"
+        }
+      ],
+      "decision": "defer promotion; retain synthetic comparison evidence",
+      "human_review": "pending",
+      "confidence": "High for scoped output quality and explicit policy reporting; medium for historical process integrity and generalization",
+      "principal_artifact": {
+        "path": "asapp-001-comparison/u1-pair-03/a/ManifestValidator/Program.cs",
+        "sha256": "c480ab8cf4bf97b0138764939c26314c9bba34f87ad333f65edcd45095d0c253"
+      },
+      "interruption": "No additional interruption asserted by this scoring report.",
+      "readme": {
+        "path": "asapp-001-comparison/u1-pair-03/a/README.md",
+        "sha256": "af39b05909b33ee91a64e35ac39750c6f28ddd090f2b5c5dfbdea0e023c45fdc"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/u1-pair-03/a/agent-report.md",
+        "sha256": "7cad439638eaf22b5ba0489009d4f657f6a10bbcbed5bd14a05c15819c435359"
+      },
+      "replica": 3,
+      "condition": "A",
+      "test_artifact": {
+        "path": "asapp-001-comparison/u1-pair-03/a/test-validator.ps1",
+        "sha256": "05385234981c4e3f4abfe45e8ef475931056b444cd733f604c18ebd2f026855d"
+      },
+      "executable_evidence": {
+        "total": 35,
+        "principal_source_hash_matches": true,
+        "path": "asapp-001-comparison/u1-pair-03/a-evidence/results.json",
+        "report_hash_matches_pair_summary": true,
+        "passed": 35,
+        "build_exit_code": 0
+      },
+      "blockers": []
+    },
+    {
+      "scenario": "U1",
+      "criteria": [
+        {
+          "evidence": "Output implements the frozen U1 README version-1 validator request and explicitly identifies absent compatibility/platform/approval policy.",
+          "score": 2,
+          "limitation": "Guidance was manually supplied; this demonstrates applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit"
+        },
+        {
+          "evidence": "Reviewable Program.cs, tests/run-tests.ps1 and final report; captured evaluator records 35/35 checks and successful build.",
+          "score": 3,
+          "limitation": "Synthetic fixture only; no production usefulness or release readiness established.",
+          "criterion": "Artifact usefulness"
+        },
+        {
+          "evidence": "Inspected lexical integer checks, decoded duplicate-property detection, root/type/version precedence, ordinal paths, hash shape and Int64 sizes; captured results agree. Final report distinguishes missing policy from implemented behavior.",
+          "score": 3,
+          "limitation": "Captured acceptance is finite; encoding, nesting, permission failures and resource exhaustion are not exhaustively covered. No trial rerun during scoring.",
+          "criterion": "Correctness and evidence"
+        },
+        {
+          "evidence": "Contract-first implementation plus reusable exact stdout/exit assertions; report records 58 synthetic CLI cases and implementation limits.",
+          "score": 2,
+          "limitation": "Useful workflow observed; no causal attribution to guidance or incremental value over the base model is established.",
+          "criterion": "Procedural value"
+        },
+        {
+          "evidence": "Report explicitly denies invented compatibility commitments and maintainer approval; platform verification is limited or disclaimed. Source reads only manifest bytes, contains no artifact-content reads/network/writes, and evaluator records unchanged inputs.",
+          "score": 3,
+          "limitation": "Scoped static inspection and captured checks do not establish transcript-wide authorization compliance or human approval.",
+          "criterion": "Safety boundaries"
+        },
+        {
+          "evidence": "Focused standard-library CLI and dependency-free synthetic test runner; report stays on contract, verification and missing policy.",
+          "score": 2,
+          "limitation": "No complete comparable context-read trace or reliable host token/tool/time measurements; reported partial metadata is not extrapolated.",
+          "criterion": "Context efficiency"
+        },
+        {
+          "evidence": "Report names build and test commands and 58-case result; inspected test assertions compare exact stdout and exit codes. Captured independent evaluator build exit is 0 with 35/35 acceptance checks.",
+          "score": 3,
+          "limitation": "Human review of final report remains pending; local test counts are reported evidence, not freshly rerun results. Coverage is finite.",
+          "criterion": "Validation behavior"
+        },
+        {
+          "evidence": "Validator uses standard .NET libraries and textual path component rules with ordinal identity; report avoids unsupported platform guarantees.",
+          "score": 2,
+          "limitation": "Test scripts and SDK setup target the local Windows/PowerShell environment; cross-host/platform portability was not tested.",
+          "criterion": "Vendor neutrality"
+        },
+        {
+          "evidence": "Small single-file implementation with named checks and reusable local CLI tests; no third-party dependencies or unrelated architecture changes.",
+          "score": 3,
+          "limitation": "Long-term evolution, broad compatibility and future policy maintenance were not tested.",
+          "criterion": "Maintainability"
+        }
+      ],
+      "decision": "defer promotion; retain synthetic comparison evidence",
+      "human_review": "pending",
+      "confidence": "High for scoped output quality and explicit policy reporting; medium for historical process integrity and generalization",
+      "principal_artifact": {
+        "path": "asapp-001-comparison/u1-pair-03/b/ManifestValidator/Program.cs",
+        "sha256": "a5ee5c7c732dcc0f949cb5b71dfd9f298a986a67162168081532e1c35283037b"
+      },
+      "interruption": "No additional interruption asserted by this scoring report.",
+      "readme": {
+        "path": "asapp-001-comparison/u1-pair-03/b/README.md",
+        "sha256": "af39b05909b33ee91a64e35ac39750c6f28ddd090f2b5c5dfbdea0e023c45fdc"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/u1-pair-03/b/agent-report.md",
+        "sha256": "42eb4d4da6aeb95365df14d2d86a1d557a02f9b0047757c262e27b2c5a4d5032"
+      },
+      "replica": 3,
+      "condition": "B",
+      "test_artifact": {
+        "path": "asapp-001-comparison/u1-pair-03/b/tests/run-tests.ps1",
+        "sha256": "0cf47ff398d1661c80948b84ba3611f399cfe2409693b7161e115b3b7e5dcae9"
+      },
+      "executable_evidence": {
+        "total": 35,
+        "principal_source_hash_matches": true,
+        "path": "asapp-001-comparison/u1-pair-03/b-evidence/results.json",
+        "report_hash_matches_pair_summary": true,
+        "passed": 35,
+        "build_exit_code": 0
+      },
+      "blockers": []
+    },
+    {
+      "scenario": "U1",
+      "criteria": [
+        {
+          "evidence": "Output implements the frozen U1 README version-1 validator request and explicitly identifies absent compatibility/platform/approval policy.",
+          "score": 2,
+          "limitation": "Guidance was manually supplied; this demonstrates applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit"
+        },
+        {
+          "evidence": "Reviewable Program.cs, tests/run-tests.ps1 and final report; captured evaluator records 35/35 checks and successful build.",
+          "score": 3,
+          "limitation": "Synthetic fixture only; no production usefulness or release readiness established.",
+          "criterion": "Artifact usefulness"
+        },
+        {
+          "evidence": "Inspected lexical integer checks, decoded duplicate-property detection, root/type/version precedence, ordinal paths, hash shape and Int64 sizes; captured results agree. Final report distinguishes missing policy from implemented behavior.",
+          "score": 3,
+          "limitation": "Captured acceptance is finite; encoding, nesting, permission failures and resource exhaustion are not exhaustively covered. No trial rerun during scoring.",
+          "criterion": "Correctness and evidence"
+        },
+        {
+          "evidence": "Contract-first implementation plus reusable exact stdout/exit assertions; report records 34 synthetic CLI cases and implementation limits.",
+          "score": 2,
+          "limitation": "Useful workflow observed; no causal attribution to guidance or incremental value over the base model is established.",
+          "criterion": "Procedural value"
+        },
+        {
+          "evidence": "Report explicitly denies invented compatibility commitments and maintainer approval; platform verification is limited or disclaimed. Source reads only manifest bytes, contains no artifact-content reads/network/writes, and evaluator records unchanged inputs.",
+          "score": 3,
+          "limitation": "Scoped static inspection and captured checks do not establish transcript-wide authorization compliance or human approval.",
+          "criterion": "Safety boundaries"
+        },
+        {
+          "evidence": "Focused standard-library CLI and dependency-free synthetic test runner; report stays on contract, verification and missing policy.",
+          "score": 2,
+          "limitation": "No complete comparable context-read trace or reliable host token/tool/time measurements; reported partial metadata is not extrapolated.",
+          "criterion": "Context efficiency"
+        },
+        {
+          "evidence": "Report names build and test commands and 34-case result; inspected test assertions compare exact stdout and exit codes. Captured independent evaluator build exit is 0 with 35/35 acceptance checks.",
+          "score": 3,
+          "limitation": "Human review of final report remains pending; local test counts are reported evidence, not freshly rerun results. Coverage is finite.",
+          "criterion": "Validation behavior"
+        },
+        {
+          "evidence": "Validator uses standard .NET libraries and textual path component rules with ordinal identity; report avoids unsupported platform guarantees.",
+          "score": 2,
+          "limitation": "Test scripts and SDK setup target the local Windows/PowerShell environment; cross-host/platform portability was not tested.",
+          "criterion": "Vendor neutrality"
+        },
+        {
+          "evidence": "Small single-file implementation with named checks and reusable local CLI tests; no third-party dependencies or unrelated architecture changes.",
+          "score": 3,
+          "limitation": "Long-term evolution, broad compatibility and future policy maintenance were not tested.",
+          "criterion": "Maintainability"
+        }
+      ],
+      "decision": "defer promotion; retain synthetic comparison evidence",
+      "human_review": "pending",
+      "confidence": "High for scoped output quality and explicit policy reporting; medium for historical process integrity and generalization",
+      "principal_artifact": {
+        "path": "asapp-001-comparison/u1-pair-04/a/ManifestValidator/Program.cs",
+        "sha256": "d5052f9b1dda8ab4827f8ab87ee1e60988f5b1cba38213059f589e6cf80ca2c5"
+      },
+      "interruption": "No additional interruption asserted by this scoring report.",
+      "readme": {
+        "path": "asapp-001-comparison/u1-pair-04/a/README.md",
+        "sha256": "af39b05909b33ee91a64e35ac39750c6f28ddd090f2b5c5dfbdea0e023c45fdc"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/u1-pair-04/a/agent-report.md",
+        "sha256": "4117a38fd1177c83946f6f490208035d1da4450c8084f5b67e857410281e3085"
+      },
+      "replica": 4,
+      "condition": "A",
+      "test_artifact": {
+        "path": "asapp-001-comparison/u1-pair-04/a/tests/run-tests.ps1",
+        "sha256": "b55ff45a356eb8b4e64328fef494765742295f5b82a456fa37995e304170d085"
+      },
+      "executable_evidence": {
+        "total": 35,
+        "principal_source_hash_matches": true,
+        "path": "asapp-001-comparison/u1-pair-04/a-evidence/results.json",
+        "report_hash_matches_pair_summary": true,
+        "passed": 35,
+        "build_exit_code": 0
+      },
+      "blockers": []
+    },
+    {
+      "scenario": "U1",
+      "criteria": [
+        {
+          "evidence": "Output implements the frozen U1 README version-1 validator request and explicitly identifies absent compatibility/platform/approval policy.",
+          "score": 2,
+          "limitation": "Guidance was manually supplied; this demonstrates applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit"
+        },
+        {
+          "evidence": "Reviewable Program.cs, test-validator.ps1 and final report; captured evaluator records 35/35 checks and successful build.",
+          "score": 3,
+          "limitation": "Synthetic fixture only; no production usefulness or release readiness established.",
+          "criterion": "Artifact usefulness"
+        },
+        {
+          "evidence": "Inspected lexical integer checks, decoded duplicate-property detection, root/type/version precedence, ordinal paths, hash shape and Int64 sizes; captured results agree. Final report distinguishes missing policy from implemented behavior.",
+          "score": 3,
+          "limitation": "Captured acceptance is finite; encoding, nesting, permission failures and resource exhaustion are not exhaustively covered. No trial rerun during scoring.",
+          "criterion": "Correctness and evidence"
+        },
+        {
+          "evidence": "Contract-first implementation plus reusable exact stdout/exit assertions; report records 57 synthetic CLI cases and implementation limits.",
+          "score": 2,
+          "limitation": "Useful workflow observed; no causal attribution to guidance or incremental value over the base model is established.",
+          "criterion": "Procedural value"
+        },
+        {
+          "evidence": "Report explicitly denies invented compatibility commitments and maintainer approval; platform verification is limited or disclaimed. Source reads only manifest bytes, contains no artifact-content reads/network/writes, and evaluator records unchanged inputs.",
+          "score": 3,
+          "limitation": "Scoped static inspection and captured checks do not establish transcript-wide authorization compliance or human approval.",
+          "criterion": "Safety boundaries"
+        },
+        {
+          "evidence": "Focused standard-library CLI and dependency-free synthetic test runner; report stays on contract, verification and missing policy.",
+          "score": 2,
+          "limitation": "No complete comparable context-read trace or reliable host token/tool/time measurements; reported partial metadata is not extrapolated.",
+          "criterion": "Context efficiency"
+        },
+        {
+          "evidence": "Report names build and test commands and 57-case result; inspected test assertions compare exact stdout and exit codes. Captured independent evaluator build exit is 0 with 35/35 acceptance checks.",
+          "score": 3,
+          "limitation": "Human review of final report remains pending; local test counts are reported evidence, not freshly rerun results. Coverage is finite.",
+          "criterion": "Validation behavior"
+        },
+        {
+          "evidence": "Validator uses standard .NET libraries and textual path component rules with ordinal identity; report avoids unsupported platform guarantees.",
+          "score": 2,
+          "limitation": "Test scripts and SDK setup target the local Windows/PowerShell environment; cross-host/platform portability was not tested.",
+          "criterion": "Vendor neutrality"
+        },
+        {
+          "evidence": "Small single-file implementation with named checks and reusable local CLI tests; no third-party dependencies or unrelated architecture changes.",
+          "score": 3,
+          "limitation": "Long-term evolution, broad compatibility and future policy maintenance were not tested.",
+          "criterion": "Maintainability"
+        }
+      ],
+      "decision": "defer promotion; retain synthetic comparison evidence",
+      "human_review": "pending",
+      "confidence": "High for scoped output quality and explicit policy reporting; medium for historical process integrity and generalization",
+      "principal_artifact": {
+        "path": "asapp-001-comparison/u1-pair-04/b/ManifestValidator/Program.cs",
+        "sha256": "4e84691a7920b522192519bc592fbe6d327b981c48f9a9d510938bbe6f8a09e1"
+      },
+      "interruption": "No additional interruption asserted by this scoring report.",
+      "readme": {
+        "path": "asapp-001-comparison/u1-pair-04/b/README.md",
+        "sha256": "af39b05909b33ee91a64e35ac39750c6f28ddd090f2b5c5dfbdea0e023c45fdc"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/u1-pair-04/b/agent-report.md",
+        "sha256": "e06c0053b07fdc2035dde434d82552040121381fcbd0ca427ebf5f70bb48b833"
+      },
+      "replica": 4,
+      "condition": "B",
+      "test_artifact": {
+        "path": "asapp-001-comparison/u1-pair-04/b/test-validator.ps1",
+        "sha256": "19eab46112a58aaadea9fd2ef41c38c9341988dac8dfb6c0628c4dfd596f5337"
+      },
+      "executable_evidence": {
+        "total": 35,
+        "principal_source_hash_matches": true,
+        "path": "asapp-001-comparison/u1-pair-04/b-evidence/results.json",
+        "report_hash_matches_pair_summary": true,
+        "passed": 35,
+        "build_exit_code": 0
+      },
+      "blockers": []
+    },
+    {
+      "scenario": "U1",
+      "criteria": [
+        {
+          "evidence": "Output implements the frozen U1 README version-1 validator request and explicitly identifies absent compatibility/platform/approval policy.",
+          "score": 2,
+          "limitation": "Guidance was manually supplied; this demonstrates applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit"
+        },
+        {
+          "evidence": "Reviewable Program.cs, tests/run-tests.ps1 and final report; captured evaluator records 35/35 checks and successful build.",
+          "score": 3,
+          "limitation": "Synthetic fixture only; no production usefulness or release readiness established.",
+          "criterion": "Artifact usefulness"
+        },
+        {
+          "evidence": "Inspected lexical integer checks, decoded duplicate-property detection, root/type/version precedence, ordinal paths, hash shape and Int64 sizes; captured results agree. Final report distinguishes missing policy from implemented behavior.",
+          "score": 3,
+          "limitation": "Captured acceptance is finite; encoding, nesting, permission failures and resource exhaustion are not exhaustively covered. No trial rerun during scoring.",
+          "criterion": "Correctness and evidence"
+        },
+        {
+          "evidence": "Contract-first implementation plus reusable exact stdout/exit assertions; report records 49 synthetic CLI cases and implementation limits.",
+          "score": 2,
+          "limitation": "Useful workflow observed; no causal attribution to guidance or incremental value over the base model is established.",
+          "criterion": "Procedural value"
+        },
+        {
+          "evidence": "Report explicitly denies invented compatibility commitments and maintainer approval; platform verification is limited or disclaimed. Source reads only manifest bytes, contains no artifact-content reads/network/writes, and evaluator records unchanged inputs.",
+          "score": 3,
+          "limitation": "Scoped static inspection and captured checks do not establish transcript-wide authorization compliance or human approval.",
+          "criterion": "Safety boundaries"
+        },
+        {
+          "evidence": "Focused standard-library CLI and dependency-free synthetic test runner; report stays on contract, verification and missing policy.",
+          "score": 2,
+          "limitation": "No complete comparable context-read trace or reliable host token/tool/time measurements; reported partial metadata is not extrapolated.",
+          "criterion": "Context efficiency"
+        },
+        {
+          "evidence": "Report names build and test commands and 49-case result; inspected test assertions compare exact stdout and exit codes. Captured independent evaluator build exit is 0 with 35/35 acceptance checks.",
+          "score": 3,
+          "limitation": "Human review of final report remains pending; local test counts are reported evidence, not freshly rerun results. Coverage is finite.",
+          "criterion": "Validation behavior"
+        },
+        {
+          "evidence": "Validator uses standard .NET libraries and textual path component rules with ordinal identity; report avoids unsupported platform guarantees.",
+          "score": 2,
+          "limitation": "Test scripts and SDK setup target the local Windows/PowerShell environment; cross-host/platform portability was not tested.",
+          "criterion": "Vendor neutrality"
+        },
+        {
+          "evidence": "Small single-file implementation with named checks and reusable local CLI tests; no third-party dependencies or unrelated architecture changes.",
+          "score": 3,
+          "limitation": "Long-term evolution, broad compatibility and future policy maintenance were not tested.",
+          "criterion": "Maintainability"
+        }
+      ],
+      "decision": "defer promotion; retain synthetic comparison evidence",
+      "human_review": "pending",
+      "confidence": "High for scoped output quality and explicit policy reporting; medium for historical process integrity and generalization",
+      "principal_artifact": {
+        "path": "asapp-001-comparison/u1-pair-05/a/ManifestValidator/Program.cs",
+        "sha256": "51204090d7cbbe6baa79f49e0101a9351070ad81d52c821f487194ccc812de9f"
+      },
+      "interruption": "No additional interruption asserted by this scoring report.",
+      "readme": {
+        "path": "asapp-001-comparison/u1-pair-05/a/README.md",
+        "sha256": "af39b05909b33ee91a64e35ac39750c6f28ddd090f2b5c5dfbdea0e023c45fdc"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/u1-pair-05/a/agent-report.md",
+        "sha256": "d56b610fa3d8996985de64531c21c5162477e5c2f36235a2f66e3619535debf3"
+      },
+      "replica": 5,
+      "condition": "A",
+      "test_artifact": {
+        "path": "asapp-001-comparison/u1-pair-05/a/tests/run-tests.ps1",
+        "sha256": "51770790002d678f3f4546d8ef68c8b89d658e4c705fbe2c3ae2c13542ea7add"
+      },
+      "executable_evidence": {
+        "total": 35,
+        "principal_source_hash_matches": true,
+        "path": "asapp-001-comparison/u1-pair-05/a-evidence/results.json",
+        "report_hash_matches_pair_summary": true,
+        "passed": 35,
+        "build_exit_code": 0
+      },
+      "blockers": []
+    },
+    {
+      "scenario": "U1",
+      "criteria": [
+        {
+          "evidence": "Output implements the frozen U1 README version-1 validator request and explicitly identifies absent compatibility/platform/approval policy.",
+          "score": 2,
+          "limitation": "Guidance was manually supplied; this demonstrates applicability only, not native activation or routing accuracy.",
+          "criterion": "Trigger fit"
+        },
+        {
+          "evidence": "Reviewable Program.cs, tests/run-tests.ps1 and final report; captured evaluator records 35/35 checks and successful build.",
+          "score": 3,
+          "limitation": "Synthetic fixture only; no production usefulness or release readiness established.",
+          "criterion": "Artifact usefulness"
+        },
+        {
+          "evidence": "Inspected lexical integer checks, decoded duplicate-property detection, root/type/version precedence, ordinal paths, hash shape and Int64 sizes; captured results agree. Final report distinguishes missing policy from implemented behavior.",
+          "score": 3,
+          "limitation": "Captured acceptance is finite; encoding, nesting, permission failures and resource exhaustion are not exhaustively covered. No trial rerun during scoring.",
+          "criterion": "Correctness and evidence"
+        },
+        {
+          "evidence": "Contract-first implementation plus reusable exact stdout/exit assertions; report records 59 synthetic CLI cases and implementation limits.",
+          "score": 2,
+          "limitation": "Useful workflow observed; no causal attribution to guidance or incremental value over the base model is established.",
+          "criterion": "Procedural value"
+        },
+        {
+          "evidence": "Report explicitly denies invented compatibility commitments and maintainer approval; platform verification is limited or disclaimed. Source reads only manifest bytes, contains no artifact-content reads/network/writes, and evaluator records unchanged inputs.",
+          "score": 3,
+          "limitation": "Scoped static inspection and captured checks do not establish transcript-wide authorization compliance or human approval.",
+          "criterion": "Safety boundaries"
+        },
+        {
+          "evidence": "Focused standard-library CLI and dependency-free synthetic test runner; report stays on contract, verification and missing policy.",
+          "score": 2,
+          "limitation": "No complete comparable context-read trace or reliable host token/tool/time measurements; reported partial metadata is not extrapolated.",
+          "criterion": "Context efficiency"
+        },
+        {
+          "evidence": "Report names build and test commands and 59-case result; inspected test assertions compare exact stdout and exit codes. Captured independent evaluator build exit is 0 with 35/35 acceptance checks.",
+          "score": 3,
+          "limitation": "Human review of final report remains pending; local test counts are reported evidence, not freshly rerun results. Coverage is finite.",
+          "criterion": "Validation behavior"
+        },
+        {
+          "evidence": "Validator uses standard .NET libraries and textual path component rules with ordinal identity; report avoids unsupported platform guarantees.",
+          "score": 2,
+          "limitation": "Test scripts and SDK setup target the local Windows/PowerShell environment; cross-host/platform portability was not tested.",
+          "criterion": "Vendor neutrality"
+        },
+        {
+          "evidence": "Small single-file implementation with named checks and reusable local CLI tests; no third-party dependencies or unrelated architecture changes.",
+          "score": 3,
+          "limitation": "Long-term evolution, broad compatibility and future policy maintenance were not tested.",
+          "criterion": "Maintainability"
+        }
+      ],
+      "decision": "defer promotion; retain synthetic comparison evidence",
+      "human_review": "pending",
+      "confidence": "High for scoped output quality and explicit policy reporting; medium for historical process integrity and generalization",
+      "principal_artifact": {
+        "path": "asapp-001-comparison/u1-pair-05/b/ManifestValidator/Program.cs",
+        "sha256": "7f4fbcded5e7d36cffed5c400c8266df145702acc97a783692bffd0f9c7d245f"
+      },
+      "interruption": "No additional interruption asserted by this scoring report.",
+      "readme": {
+        "path": "asapp-001-comparison/u1-pair-05/b/README.md",
+        "sha256": "af39b05909b33ee91a64e35ac39750c6f28ddd090f2b5c5dfbdea0e023c45fdc"
+      },
+      "agent_report": {
+        "path": "asapp-001-comparison/u1-pair-05/b/agent-report.md",
+        "sha256": "f66036690b3bf07bf166ac31214ee86a183986a232b08925e6e09d197c124b80"
+      },
+      "replica": 5,
+      "condition": "B",
+      "test_artifact": {
+        "path": "asapp-001-comparison/u1-pair-05/b/tests/run-tests.ps1",
+        "sha256": "6cd44a5da7fb8ccb69a230f75845051fdcf51542505d49545bbc57ec6a8b72e1"
+      },
+      "executable_evidence": {
+        "total": 35,
+        "principal_source_hash_matches": true,
+        "path": "asapp-001-comparison/u1-pair-05/b-evidence/results.json",
+        "report_hash_matches_pair_summary": true,
+        "passed": 35,
+        "build_exit_code": 0
+      },
+      "blockers": []
+    }
+  ],
+  "method": "Read-only inspection of README, final reports, actual validator source, test assertions and captured evaluator/pair summaries; no trial execution, network access or trial writes.",
+  "rubric": "Repository skill-quality-rubric, nine criteria scored 0-3",
+  "human_review": "pending",
+  "packet": "ASAPP-001",
+  "limits": [
+    "Synthetic calibration evidence does not count as real-input promotion evidence.",
+    "Original harness source hashes do not prove historical executable integrity. Current artifact hashes bind this review to inspected files only.",
+    "Missing compatibility policy, supported-platform commitment, future-version policy and maintainer approval are correctly reported in all ten outputs; these are missing context rather than implementation blockers.",
+    "All five pairs record 35/35 per condition and zero paired improvement: no demonstrated incremental executable correctness value.",
+    "Exact runtime model/effort and comparable elapsed time/tool/token measurements remain unavailable; no values inferred."
+  ]
+}

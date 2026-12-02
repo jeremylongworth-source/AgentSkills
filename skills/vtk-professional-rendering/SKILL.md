@@ -27,7 +27,7 @@ Prefer VTK for reproducible scientific and mechanical rendering where supported 
 - Never hide necessary constraints, falsify a comparison, reverse irreversible physics for a loop, or manipulate a camera to disguise intersections.
 - No overwriting approved assets, silent global configuration changes, fabricated runtime results, automatic publication or scheduling. Preserve rights/provenance and human review. Use a fallback renderer if an essential capability fails.
 
-## Deliverables
+## Deliverable Shape
 
 Visual brief, source/claim register, scene and animation sources, versioned asset/material/lighting manifest, inspected keyframes, output or explicitly labeled prototype, technical and editorial QA, benchmark records, reproducible commands, unresolved blockers and review recommendation.
 

@@ -677,3 +677,9 @@ global-foundation:
   - safe-install-checklist
   - acceptance-criteria-mapper
   - concise-technical-writing
+
+vtk-professional-rendering:
+  - vtk-professional-rendering
+  - local-video-assembly
+  - usage-rights-checklist
+  - publishing-checklist

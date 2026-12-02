@@ -26,6 +26,7 @@ narrated explainer videos from a topic backlog.
 - `ai-media-prompt-brief`, `ai-video-prompt-pack`, and
   `social-asset-production`: plan generated or assembled visuals, b-roll,
   thumbnail assets, prompt briefs, and source-asset constraints.
+- `vtk-professional-rendering`: create and validate procedural scientific and engineering 3D scenes, with renderer-independent geometry, premium materials and lighting, frame capture and review gates.
 - `local-video-assembly`: create FFMPEG render manifests, assemble local
   video/audio/caption packages, export MP4 drafts, and validate with `ffprobe`.
 - `creator-production-ops-brief`: organize owners, source assets, dependencies,

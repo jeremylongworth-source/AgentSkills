@@ -91,7 +91,8 @@ starting points:
 - `skill-security-audit` for review-only install and publish security checks
 - `creator-content-engine` for content strategy, scripts, calendars, captions, and repurposing
 - `creator-brand-deals` for pitches, media kits, sponsorships, rights, and campaign recaps
-- `creator-youtube-local-production` for human-reviewed local narrated video production
+- `creator-youtube-local-production` for human-reviewed local video production, including procedural VTK visualization
+- `vtk-professional-rendering` for high-quality procedural 3D engineering and scientific rendering
 
 See the [full skillset catalog](https://github.com/jeremylongworth-source/AgentSkills/wiki/Skillset-Catalog) and the
 [wiki decision guide](https://github.com/jeremylongworth-source/AgentSkills/wiki/Choose-a-Skillset)
@@ -125,9 +126,9 @@ The current manifests are: `agentops-evaluation`, `ai-transformation-governance`
 
 The current default-branch development scope validates:
 
-- 167 skill files
+- 168 skill files
 - 36 skillsets
-- 127 routing scenarios
+- 128 routing scenarios
 - all skillset install dry-runs
 - fresh Codex home smoke tests for `global-foundation`, `game-dev`, and `all`
 - docs consistency, secret, and local-path scans

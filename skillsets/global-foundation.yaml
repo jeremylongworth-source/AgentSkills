@@ -1,6 +1,7 @@
 name: global-foundation
 description: Durable cross-project planning, review, validation, and skill-authoring workflows for user scope.
 skills:
+  - vtk-professional-rendering
   - agentskills-project-onboarding
   - concise-technical-writing
   - product-brainstorming-planning

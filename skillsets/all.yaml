@@ -1,6 +1,7 @@
 name: all
 description: Install every skill and all MCP presets.
 skills:
+  - vtk-professional-rendering
   - accessibility-test-plan
   - acceptance-criteria-mapper
   - accessibility-inclusive-design

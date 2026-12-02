@@ -1,6 +1,7 @@
 name: creator-youtube-local-production
 description: Human-reviewed local YouTube production workflows for recurring narrated explainer videos, topic backlogs, scripts, assets, FFMPEG assembly, validation, and publishing QA.
 skills:
+  - vtk-professional-rendering
   - content-pillars
   - content-calendar
   - video-script

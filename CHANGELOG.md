@@ -5,6 +5,8 @@ is cut.
 
 ## Unreleased
 
+- Added `vtk-professional-rendering` to the user-scope Global Foundation and local YouTube production profiles, with researched PBR, lighting, technical visualization, capture and quality benchmark guidance and a routing scenario. Development inventory: 168 skills, 36 skillsets and 128 routing scenarios. Runtime benchmark and release acceptance remain pending.
+
 - Added an experimental `application-engineering` composition of existing skills,
   paired .NET evaluation fixtures, EvidencePack/calculation/interop calibration
   harnesses and integrity checks, and two routing scenarios.

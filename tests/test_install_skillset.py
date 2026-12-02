@@ -41,9 +41,10 @@ class InstallTests(unittest.TestCase):
             self.assertEqual((self.home / "AGENTS.md").read_bytes(), b"Universal contract\r\n")
             self.assertEqual((self.home / "config.toml").read_bytes(), b'model = "existing"\r\n')
             self.assertEqual((managed / "sentinel").read_bytes(), b"managed")
-            self.assertEqual(len(list((self.home / "skills").glob("*/SKILL.md"))), 13)
+            self.assertTrue((self.home / "skills/vtk-professional-rendering/agents/openai.yaml").is_file())
+            self.assertEqual(len(list((self.home / "skills").glob("*/SKILL.md"))), 14)
         self.assert_ok(self.run_install("agentops-evaluation"))
-        self.assertEqual(len(list((self.home / "skills").glob("*/SKILL.md"))), 17)
+        self.assertEqual(len(list((self.home / "skills").glob("*/SKILL.md"))), 18)
 
     def test_defaults_do_not_enable_mcp_or_routing(self):
         self.assert_ok(self.run_install("game-dev"))

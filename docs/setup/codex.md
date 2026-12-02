@@ -15,15 +15,15 @@ installing skills; the adapter does not change the model or reasoning setting.
 .\scripts\install-skillset.ps1 global-foundation -Scope user
 ```
 
-This installs 13 custom skills. Codex-managed `openai-docs` and `skill-creator`
-complete the 15-skill foundation and are left untouched. Frequent skill authors
+This installs 14 custom skills. Codex-managed `openai-docs` and `skill-creator`
+complete the 16-skill foundation and are left untouched. Frequent skill authors
 can add the evaluation extension:
 
 ```powershell
 .\scripts\install-skillset.ps1 agentops-evaluation -Scope user
 ```
 
-Together these manifests install 17 unique custom skills. User scope preserves
+Together these manifests install 18 unique custom skills. User scope preserves
 this adapter's existing `$CODEX_HOME/skills` layout (`~/.codex/skills` by default).
 Use `-CodexHome` to select another home. Existing skills with the same names are
 replaced; unrelated skills are preserved. Back up local modifications first.

@@ -81,7 +81,7 @@ their current evidence.
 
 ## Subsequent Development Inventory
 
-The current development tree contains 167 skills, 36 skillsets (29 beyond the
-original seven), and 127 routing scenarios. These counts include unreleased
+The current development tree contains 168 skills, 36 skillsets (29 beyond the
+original seven), and 128 routing scenarios. These counts include unreleased
 Global Foundation and experimental application-engineering work; they are not
 evidence of a new published release or completed model-effectiveness evaluation.

@@ -28,6 +28,10 @@ Compose against intended phone, presentation or full-screen viewport. Use an ort
 
 Render a small test, then representative frames at delivery resolution. For vtkWindowToImageFilter, after each Render call mark the capture filter Modified and update/read it; the render window's modification time does not reliably signal changed pixels. Verify frame orientation, alpha/color format and front/back buffer behavior on the installed backend. Save lossless numbered frames and verify no missing/duplicate/unexpected stale images. Reuse static geometry, mappers and textures; update only changing transforms or data. Check memory over a representative batch. Keep supersampling optional and benchmark actual cost; downsample with a high-quality filter after inspecting fine geometry. Do not silently upscale a preview and call it native resolution. Compose captions/annotations, original or cleared audio and encode via local-video-assembly; validate ffprobe, decoded frame count, actual color conversion, sync, full playback, loop join and mobile readability. Use target-specific profile; for vertical video 1080x1920 at 30 fps is an example, not a universal requirement. Preserve frame and master hashes, asset rights, exact command and review record. Maintain independent hero artwork at the intended crop, not a frozen frame inserted merely for cover selection.
 
+### Tested texture-colour pitfall (VTK 9.6.2)
+
+An original synthetic floating-point RGB environment produced false rainbow reflections with default texture colour handling. Explicit `vtkTexture.SetColorModeToDirectScalars()` before binding the linear RGB texture corrected the observed result in an EGL/Mesa llvmpipe test. Keep linear radiance separate from sRGB image data; use the documented `SetEnvironmentTexture(texture, False)` path for linear data and inspect a neutral steel reference. Do not assume every texture input or backend behaves identically. A separate neutral 60-frame, native 1080x1920 camera-motion fixture decoded successfully with no adjacent duplicate raw captures and exact raw closure at the separately sampled endpoint. This establishes limited execution evidence only, not premium visual acceptance, calibrated lighting, or scientific mechanism validation.
+
 ## Official sources and implementation reading
 
 - Runtime selection: https://docs.vtk.org/en/latest/advanced/runtime_settings.html
@@ -43,4 +47,4 @@ Render a small test, then representative frames at delivery resolution. For vtkW
 - Tone mapping: https://vtk.org/doc/nightly/html/classvtkToneMappingPass.html
 - Capture update warning: https://vtk.org/doc/nightly/html/classvtkWindowToImageFilter.html
 
-Use these links to locate version-matched reference implementations. Do not copy third-party assets or sample code without checking rights. These recipes have not been executed as a new premium benchmark.
+Use these links to locate version-matched reference implementations. Do not copy third-party assets or sample code without checking rights. The limited material and capture fixture above has been executed; premium qualification and other recipe tests remain pending.

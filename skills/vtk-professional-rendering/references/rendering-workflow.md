@@ -32,6 +32,10 @@ Render a small test, then representative frames at delivery resolution. For vtkW
 
 An original synthetic floating-point RGB environment produced false rainbow reflections with default texture colour handling. Explicit `vtkTexture.SetColorModeToDirectScalars()` before binding the linear RGB texture corrected the observed result in an EGL/Mesa llvmpipe test. Keep linear radiance separate from sRGB image data; use the documented `SetEnvironmentTexture(texture, False)` path for linear data and inspect a neutral steel reference. Do not assume every texture input or backend behaves identically. A separate neutral 60-frame, native 1080x1920 camera-motion fixture decoded successfully with no adjacent duplicate raw captures and exact raw closure at the separately sampled endpoint. This establishes limited execution evidence only, not premium visual acceptance, calibrated lighting, or scientific mechanism validation.
 
+## Cross-scene toolkit guidance
+
+See `production-toolkit.md` for subsequently tested optical, architectural lighting, capture and cache techniques. These are bounded implementation findings rather than a universal profile. Preserve the exact benchmark assets and verify each renderer configuration separately.
+
 ## Official sources and implementation reading
 
 - Runtime selection: https://docs.vtk.org/en/latest/advanced/runtime_settings.html

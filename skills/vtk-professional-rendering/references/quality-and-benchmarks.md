@@ -40,3 +40,7 @@ Review first frame, early motion, extrema, payoff, last frame and separate mathe
 Record project/fixture ID, revision, author, date, objective, claims/sources, units, geometry hash, scene source hash, asset rights and hashes, renderer/version/backend/device, camera projection and transforms, material and texture parameters/color spaces, environment and light settings, pass configuration and observed capability, output profile, frame/time mapping, commands, output hashes, measured times/memory, sampled and continuous validation distinctions, preview/contact sheet, full playback review, rubric/evidence per criterion, known deviations, reviewer and disposition.
 
 Promotion states: prototype -> executed -> verified -> reviewed -> reusable-approved. A successful render proves execution only. No global asset promotion or production release without review. Benchmark acceptance is per backend/version/profile; rerun affected fixtures when dependencies or settings change.
+
+## Cross-scene qualification
+
+Use `production-toolkit.md` to select the relevant mechanical or architectural fixture and inspect the actual evidence. A brief native clip and a clean stop/resume test do not qualify an entire long sequence, hard interruption, professional visual acceptance or GPU support. Record tested dimensions, frame count, timing, profile and limitations explicitly; do not add counts from historical tests to a new run.

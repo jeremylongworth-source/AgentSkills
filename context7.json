@@ -1,0 +1,25 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "AgentSkills",
+  "description": "Portable agent skills, curated skillsets, MCP presets, and host-specific setup guides for AI coding agents.",
+  "folders": [
+    "docs/setup",
+    "docs/examples"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "changelog.md",
+    "CHANGELOG.mdx",
+    "changelog.mdx",
+    "LICENSE.md",
+    "license.md",
+    "CODE_OF_CONDUCT.md",
+    "code_of_conduct.md",
+    "NEWS.md",
+    "before-after-agent-behavior.md"
+  ],
+  "rules": [
+    "Use the guide for the requested agent host, identify the install scope, and distinguish published release instructions from unreleased default-branch material.",
+    "Start with the smallest useful skill or skillset. Treat documentation retrieval and skill installation as separate steps."
+  ]
+}

@@ -1,202 +1,131 @@
+![AgentSkills by PMGate: reusable workflows for AI agents](assets/agentskills-banner.jpg)
+
 # AgentSkills
 
-Portable agent skills, curated skillsets, MCP presets, and routing templates
-for AI coding agents.
+Give your AI agent a repeatable way to do a job. AgentSkills is an open-source
+library of reusable instructions for planning work, reviewing changes, testing
+software, writing documentation, and more. Each skill describes when to use it,
+what to produce, and when to stop for review.
 
-AgentSkills gives an agent reusable operating instructions for real work:
-planning, implementation, research, testing, documentation, release, creator
-operations, and security review. The core content is readable Markdown and
-YAML; host-specific setup stays in adapters and setup guides.
+[Get started](https://github.com/jeremylongworth-source/AgentSkills/wiki/Getting-Started)
+· [Browse the wiki](https://github.com/jeremylongworth-source/AgentSkills/wiki)
+· [Published release v0.2.2](https://github.com/jeremylongworth-source/AgentSkills/releases/tag/v0.2.2)
+· [Sponsor AgentSkills](#sponsor-agentskills)
 
-Latest published release: `v0.2.2`. The default branch also contains unreleased
-updates for local YouTube production, scoped Global Foundation installation,
-and Astra instruction guidance.
+## Start with the smallest fit
 
-## Start Here
+| What you need | Start here |
+| --- | --- |
+| One repeatable job, such as tightening a PR description | [Install one skill](#try-one-skill) |
+| A workflow spanning planning, review, regression, and release | [Engineering delivery skillset](skillsets/engineering-delivery.yaml) |
+| Guidance for an unfamiliar repository | [Project onboarding skill](skills/agentskills-project-onboarding/SKILL.md) |
+| Setup for your agent host | [Setup guides](docs/setup/README.md) · [Compatibility matrix](docs/compatibility.md) |
+| Compare the whole collection | [Choose a skillset](https://github.com/jeremylongworth-source/AgentSkills/wiki/Choose-a-Skillset) · [Skillset catalog](https://github.com/jeremylongworth-source/AgentSkills/wiki/Skillset-Catalog) |
 
-| You need | Start with |
-|---|---|
-| One focused workflow | Install one skill with `gh skill install` |
-| A complete workflow family | Install a curated skillset |
-| Guidance for a new repository | Use `agentskills-project-onboarding` |
-| Setup for a specific host | Read the [setup guides](docs/setup/README.md) |
-| The full catalog and decision path | Open the [AgentSkills Wiki](https://github.com/jeremylongworth-source/AgentSkills/wiki) |
+## Try one skill
 
-## Quick Install
-
-### One skill
-
-Preview a skill before installing it:
+In the project where you want to test it, use a current GitHub CLI with
+`gh skill` support. Review the [exact v0.2.2 skill](https://github.com/jeremylongworth-source/AgentSkills/blob/v0.2.2/skills/concise-technical-writing/SKILL.md)
+before installing it for Codex:
 
 ```powershell
-gh skill preview jeremylongworth-source/AgentSkills game-threejs-development
+gh skill install jeremylongworth-source/AgentSkills concise-technical-writing --agent codex --scope project --pin v0.2.2
 ```
 
-Install a pinned release for Codex:
+Start a fresh Codex session in that project and ask: “Use concise technical
+writing to tighten this PR description.” Check that the agent identifies the
+skill and produces the revised description. An install by itself does not
+prove the host used the skill. For other hosts, use the
+[compatibility matrix](docs/compatibility.md).
 
-```powershell
-gh skill install jeremylongworth-source/AgentSkills game-threejs-development --agent codex --scope project --pin v0.2.2
-```
+## Compose a larger workflow
 
-Change `--agent` and `--scope` for the host and install target you use. See
-[compatibility](docs/compatibility.md) for the current host matrix.
+A **skill** handles one job. A **skillset** groups skills for a broader workflow.
+**Routing templates** help the host choose when to use them. **MCP presets**
+describe optional tool connections; review and configure those separately.
 
-### Curated skillset
+For a first bundle, compare the [published manifests](https://github.com/jeremylongworth-source/AgentSkills/tree/v0.2.2/skillsets)
+and follow the [bundle walkthrough](https://github.com/jeremylongworth-source/AgentSkills/wiki/Getting-Started).
+The default branch has newer Codex installer options, including project-scope
+installation; follow the [current Codex adapter guide](docs/setup/codex.md) if
+you need those development features. Use `all` only for deliberate catalog testing.
 
-Clone the repository, preview the local install, then install it. Replace
-`../MyGame` with the path to your existing project:
+## Release and validation
 
-```powershell
-git clone https://github.com/jeremylongworth-source/AgentSkills.git
-cd AgentSkills
-.\scripts\install-skillset.ps1 game-dev -Scope project -ProjectRoot ../MyGame -DryRun
-.\scripts\install-skillset.ps1 game-dev -Scope project -ProjectRoot ../MyGame
-```
+| Source | Scope |
+| --- | --- |
+| [v0.2.2](https://github.com/jeremylongworth-source/AgentSkills/releases/tag/v0.2.2) | Published distribution: 166 skill files, 33 skillsets, and 123 routing scenarios. |
+| [main](https://github.com/jeremylongworth-source/AgentSkills/tree/main) | Development catalog: 168 skill files, 36 skillsets, and 128 routing scenarios. Newer bundles and setup options are not part of v0.2.2. |
 
-The PowerShell installer is a Codex adapter. For other hosts, use the
-[skillset manifest](skillsets/game-dev.yaml) as a shopping list and follow the
-relevant [host setup guide](docs/setup/README.md).
+These are repository and scenario counts. They do not measure how reliably
+a skill improves results in your environment. See the [evaluation guide](docs/evaluation/README.md)
+and [release process](docs/release-process.md) for how the checks work.
 
-### New or unfamiliar repository
+<details>
+<summary>Default-branch skillset manifest index</summary>
 
-Start with `agentskills-project-onboarding`. It helps an agent inspect the
-repository, choose the smallest useful skillset, plan routing, identify MCP
-needs, and define verification steps before installation.
+<!-- manifest-index:start -->
+- [`agentops-evaluation`](skillsets/agentops-evaluation.yaml)
+- [`ai-transformation-governance`](skillsets/ai-transformation-governance.yaml)
+- [`all`](skillsets/all.yaml)
+- [`analytics-finance`](skillsets/analytics-finance.yaml)
+- [`application-engineering`](skillsets/application-engineering.yaml)
+- [`backend-api`](skillsets/backend-api.yaml)
+- [`business-analysis`](skillsets/business-analysis.yaml)
+- [`creator-ai-production`](skillsets/creator-ai-production.yaml)
+- [`creator-analytics-reporting`](skillsets/creator-analytics-reporting.yaml)
+- [`creator-brand-deals`](skillsets/creator-brand-deals.yaml)
+- [`creator-business-ops`](skillsets/creator-business-ops.yaml)
+- [`creator-community`](skillsets/creator-community.yaml)
+- [`creator-content-engine`](skillsets/creator-content-engine.yaml)
+- [`creator-monetization`](skillsets/creator-monetization.yaml)
+- [`creator-reputation-risk`](skillsets/creator-reputation-risk.yaml)
+- [`creator-youtube-local-production`](skillsets/creator-youtube-local-production.yaml)
+- [`data-analytics-bi`](skillsets/data-analytics-bi.yaml)
+- [`devops-cloud-release`](skillsets/devops-cloud-release.yaml)
+- [`engineering-delivery`](skillsets/engineering-delivery.yaml)
+- [`executive-command-center`](skillsets/executive-command-center.yaml)
+- [`founder-fundraising-ir`](skillsets/founder-fundraising-ir.yaml)
+- [`frontend-product`](skillsets/frontend-product.yaml)
+- [`game-dev`](skillsets/game-dev.yaml)
+- [`global-foundation`](skillsets/global-foundation.yaml)
+- [`html5-game-publishing`](skillsets/html5-game-publishing.yaml)
+- [`llm-skill-authoring`](skillsets/llm-skill-authoring.yaml)
+- [`operating-cadence`](skillsets/operating-cadence.yaml)
+- [`owner-operator-os`](skillsets/owner-operator-os.yaml)
+- [`product-research`](skillsets/product-research.yaml)
+- [`quality-testing`](skillsets/quality-testing.yaml)
+- [`research-validation`](skillsets/research-validation.yaml)
+- [`revenue-growth`](skillsets/revenue-growth.yaml)
+- [`sales-marketing`](skillsets/sales-marketing.yaml)
+- [`skill-security-audit`](skillsets/skill-security-audit.yaml)
+- [`support-success`](skillsets/support-success.yaml)
+- [`technical-documentation`](skillsets/technical-documentation.yaml)
+<!-- manifest-index:end -->
 
-For durable personal workflows, install `global-foundation` in user scope:
+</details>
 
-```powershell
-.\scripts\install-skillset.ps1 global-foundation -Scope user
-```
+## Documentation and safety
 
-The adapter installs skills only by default. MCP setup requires `-WithMcp`;
-project routing requires `-Scope project -WithAgents`. Global `AGENTS.md` is
-never changed. See [Codex setup](docs/setup/codex.md) for destinations and the
-optional evaluation extension.
+- **Use:** [Host setup](docs/setup/README.md), [examples](docs/examples/README.md),
+  [Context7 documentation](https://context7.com/jeremylongworth-source/agentskills),
+  and [troubleshooting](docs/troubleshooting.md). Context7 retrieves guidance;
+  it does not install skills.
+- **Build:** [Authoring skills](docs/authoring-guide.md),
+  [authoring bundles](docs/bundle-authoring-guide.md), and [bundle briefs](docs/bundles/README.md).
+- **Review:** Preview instructions and scripts before use. Keep credentials
+  out of skill files and use separate approval for publishing, live system
+  changes, and other high-impact actions.
+- **Maintain:** [Contributing](CONTRIBUTING.md), [changelog](CHANGELOG.md),
+  [security policy](SECURITY.md), [code of conduct](CODE_OF_CONDUCT.md),
+  and [MIT license](LICENSE).
 
-## Choose a Workflow
+## Sponsor AgentSkills
 
-Use the smallest skillset that matches the job. These are the most common
-starting points:
+If your team relies on AgentSkills to make agent workflows easier to repeat
+and review, sponsorship helps sustain the work behind the library: maintaining
+host setup guides, testing routing changes, and keeping examples and release
+notes current.
 
-- `game-dev` for game design, implementation, assets, QA, and launch
-- `frontend-product` for product shaping, UI quality, accessibility, analytics, and release readiness
-- `engineering-delivery` for issue planning, PR review, regression, and release risk
-- `application-engineering` for experimental standalone application architecture, contracts, local data review and verification
-- `backend-api` for API contracts, schemas, auth, service boundaries, and backend tests
-- `devops-cloud-release` for deployment, CI, configuration, rollback, and production readiness
-- `quality-testing` for unit, integration, E2E, accessibility, performance, and regression work
-- `technical-documentation` for READMEs, API docs, release notes, migrations, and onboarding
-- `agentops-evaluation` for benchmarks, scenarios, before/after reports, scoring, and prompt regression
-- `skill-security-audit` for review-only install and publish security checks
-- `creator-content-engine` for content strategy, scripts, calendars, captions, and repurposing
-- `creator-brand-deals` for pitches, media kits, sponsorships, rights, and campaign recaps
-- `creator-youtube-local-production` for human-reviewed local video production, including procedural VTK visualization
-- `vtk-professional-rendering` for high-quality procedural 3D engineering and scientific rendering
-
-See the [full skillset catalog](https://github.com/jeremylongworth-source/AgentSkills/wiki/Skillset-Catalog) and the
-[wiki decision guide](https://github.com/jeremylongworth-source/AgentSkills/wiki/Choose-a-Skillset)
-for the complete list.
-
-The current manifests are: `agentops-evaluation`, `ai-transformation-governance`,
-`all`, `analytics-finance`, `application-engineering`, `backend-api`, `business-analysis`,
-`creator-ai-production`, `creator-analytics-reporting`, `creator-brand-deals`,
-`creator-business-ops`, `creator-community`, `creator-content-engine`,
-`creator-monetization`, `creator-reputation-risk`,
-`creator-youtube-local-production`, `data-analytics-bi`,
-`devops-cloud-release`, `engineering-delivery`, `executive-command-center`,
-`founder-fundraising-ir`, `frontend-product`, `game-dev`, `global-foundation`,
-`html5-game-publishing`, `llm-skill-authoring`, `operating-cadence`,
-`owner-operator-os`, `product-research`, `quality-testing`,
-`research-validation`, `revenue-growth`, `sales-marketing`,
-`skill-security-audit`, `support-success`, and `technical-documentation`.
-
-## What Ships
-
-- Atomic skills under [`skills/`](skills/)
-- Curated manifests under [`skillsets/`](skillsets/)
-- MCP presets and server snippets under [`mcp/`](mcp/)
-- Routing templates under [`agents/`](agents/)
-- Host and context starters under [`templates/`](templates/)
-- Install, validation, listing, and release helpers under [`scripts/`](scripts/)
-- Scenario tests and expected routing under [`tests/`](tests/)
-- Setup, authoring, evaluation, security, and release docs under [`docs/`](docs/)
-
-## Development Validation
-
-The current default-branch development scope validates:
-
-- 168 skill files
-- 36 skillsets
-- 128 routing scenarios
-- all skillset install dry-runs
-- fresh Codex home smoke tests for `global-foundation`, `game-dev`, and `all`
-- docs consistency, secret, and local-path scans
-
-Run the full local gate before publishing:
-
-```powershell
-.\scripts\release-check.ps1
-```
-
-Useful focused checks:
-
-```powershell
-python scripts\validate-skill-files.py --repo-root .
-python scripts\validate-skillsets.py --repo-root .
-python scripts\validate-scenarios.py --repo-root .
-python scripts\validate-docs.py --repo-root .
-gh skill publish --dry-run
-```
-
-## How to Work Safely
-
-Skills are instructions and may include scripts, references, and MCP
-configuration. Preview them before installation. Keep public publishing,
-account changes, production changes, customer communication, legal or
-financial decisions, and other high-impact actions human-reviewed unless you
-have explicitly approved the action.
-
-AgentSkills favors portable workflow logic, explicit output contracts,
-scenario tests, and reviewable safety boundaries. Read
-[vendor neutrality](docs/vendor-neutrality.md) before adding host-specific
-behavior.
-
-## Repository Guides
-
-- [Setup guides](docs/setup/README.md)
-- [Using AgentSkills with Astra](docs/setup/astra.md)
-- [Examples](docs/examples/README.md)
-- [Compatibility](docs/compatibility.md)
-- [Troubleshooting](docs/troubleshooting.md)
-- [Authoring guide](docs/authoring-guide.md)
-- [Bundle authoring](docs/bundle-authoring-guide.md)
-- [Evaluation](docs/evaluation/README.md)
-- [Release process](docs/release-process.md)
-- [Changelog](CHANGELOG.md)
-- [Contributing](CONTRIBUTING.md)
-- [Security policy](SECURITY.md)
-- [Code of Conduct](CODE_OF_CONDUCT.md)
-
-The [AgentSkills Wiki](https://github.com/jeremylongworth-source/AgentSkills/wiki)
-is the long-form orientation layer for choosing workflows, installing across
-hosts, understanding portability, and navigating the full catalog.
-
-## Contributing
-
-Keep changes small, reviewable, and vendor-neutral unless they belong in a
-host adapter. Good contributions include focused skills, realistic scenario
-tests, setup improvements, validation checks, and bundle proposals with clear
-users, artifacts, and safety boundaries.
-
-Run `.\scripts\release-check.ps1` before opening a pull request. See
-[CONTRIBUTING.md](CONTRIBUTING.md) for the contribution contract.
-
-## License and Support
-
-AgentSkills is available under the [MIT License](LICENSE).
-
-If AgentSkills is useful to your workflow, [sponsor the project](https://github.com/sponsors/jeremylongworth-source)
-or [star the repository](https://github.com/jeremylongworth-source/AgentSkills).
-
-Part of the [PMGate ecosystem](https://pmgate.ai/).
+[**Sponsor AgentSkills on GitHub**](https://github.com/sponsors/jeremylongworth-source)
+· [Explore the PMGate ecosystem](https://pmgate.ai/)

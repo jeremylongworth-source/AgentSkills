@@ -27,3 +27,27 @@ Expected routing:
 Future bundle:
 
 - creator-youtube-local-production
+
+## Long-form CTA acceptance
+
+For a narrated educational explainer, the package includes an earned reveal,
+1–2 second reaction hold, a concise explicit like-and-subscribe CTA, and a
+next-question bridge. The storyboard records provisional timing and visual
+cue; QA verifies actual placement and avoids opening-hook interruptions.
+A CTA in the opening or only in the outro does not meet this default.
+
+## Long-form narration pacing acceptance
+
+The narration handoff and storyboard reserve approximately two-second holds
+at meaningful reveals and explanation or scene transitions. If actual voice
+pacing is compressed, the review package extends quiet gaps and retimes the
+visual timeline, CTA and end screen without altering speech speed. Unless
+an explicit runtime cap is supplied, extra breathing room takes precedence
+over the estimated duration. Actual spoken timing requires listening review.
+
+## Natural pause acceptance
+
+Mark purpose, thought boundary and visual treatment for each planned hold.
+Reject uniform pauses after every sentence or cuts inside a clause. Review
+actual narration in context, retain ordinary phrase rhythm and permit
+longer concept/reveal holds; extend runtime rather than force pacing.

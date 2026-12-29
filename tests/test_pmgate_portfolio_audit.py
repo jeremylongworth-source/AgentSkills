@@ -33,6 +33,21 @@ class PortfolioAuditTests(unittest.TestCase):
     def test_new_repositories_get_canonical_requirements(self):
         self.assertEqual(audit.required("NewProject"), audit.BASE)
 
+    def test_agent_agriculture_absolute_same_repo_policy_links(self):
+        paths = set(audit.BASE.values())
+        readme = "\n".join(
+            f"[Policy](https://github.com/{audit.OWNER}/AgentAgriculture/blob/main/{path})"
+            for path in ("LICENSE", "CONTRIBUTING.md", "SECURITY.md", "CODE_OF_CONDUCT.md", "CHANGELOG.md")
+        ) + f"\n[Sponsor]({audit.SPONSOR})\n[Website]({audit.WEBSITE}/)"
+        self.assertEqual(audit.assess("AgentAgriculture", paths, readme, self.funding), [])
+
+    def test_other_repository_absolute_links_are_not_accepted(self):
+        readme = self.readme.replace(
+            "CODE_OF_CONDUCT.md",
+            "https://github.com/example/other/blob/main/CODE_OF_CONDUCT.md"
+        )
+        self.assertFalse(audit.readme_links_to(readme, "CODE_OF_CONDUCT.md"))
+
 
 if __name__ == "__main__":
     unittest.main()

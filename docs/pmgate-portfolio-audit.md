@@ -4,6 +4,8 @@ The portfolio audit enumerates public repositories owned by the PMGate account v
 
 Existing specialized equivalents are explicitly mapped in the script for AgentSkills, AgentCannabis, AgentLogistics and ChefSkills. This preserves mature project-specific forms and release records without duplicating them. The original local scaffold preflight remains strict for new projects.
 
+README policy links are accepted as repository-relative links or absolute GitHub `blob` links that identify the same repository and file. This avoids false negatives for projects that use canonical absolute links while still rejecting links to another repository or an unrelated path.
+
 Run manually from an AgentSkills checkout using an authenticated GitHub CLI:
 
 ```text

@@ -36,7 +36,6 @@ EQUIVALENTS = {
                    "feature": ".github/ISSUE_TEMPLATE/skill_proposal.yml"},
 }
 
-
 def api(endpoint, paginate=False):
     args = ["gh", "api", endpoint]
     if paginate:
@@ -45,17 +44,30 @@ def api(endpoint, paginate=False):
                             encoding="utf-8", check=True)
     return json.loads(result.stdout)
 
-
 def required(name):
     return {**BASE, **EQUIVALENTS.get(name, {})}
 
+def readme_links_to(readme, path):
+    """Accept relative links and canonical GitHub links to this repository's file."""
+    pattern = (
+        r"\]\((?:\./)?"
+        + re.escape(path)
+        + r"(?:[?#][^)]*)?\)"
+        + r"|\]\(https://github\.com/"
+        + re.escape(OWNER)
+        + r"/"
+        + r"[^/()]+/blob/[^/()]+/"
+        + re.escape(path)
+        + r"(?:[?#][^)]*)?\)"
+    )
+    return re.search(pattern, readme, re.IGNORECASE) is not None
 
 def assess(name, paths, readme, funding):
     gaps = [f"missing {role}: {path}" for role, path in required(name).items()
             if path not in paths]
     for role in ("license", "contributing", "security", "conduct", "changelog"):
         path = BASE[role]
-        if not re.search(r"\]\((?:\./)?" + re.escape(path) + r"\)", readme):
+        if not readme_links_to(readme, path):
             gaps.append(f"README missing policy link: {path}")
     if not re.search(r"https://github\.com/sponsors/jeremylongworth-source(?=[)\s\"<>]|$)", readme):
         gaps.append("README missing canonical sponsor URL")
@@ -66,7 +78,6 @@ def assess(name, paths, readme, funding):
         gaps.append("missing or incorrect canonical funding entry")
     return gaps
 
-
 def blob(repo, sha, paths, path):
     if path not in paths:
         return ""
@@ -74,7 +85,6 @@ def blob(repo, sha, paths, path):
     if data.get("encoding") != "base64":
         raise ValueError(f"unsupported blob encoding: {path}")
     return base64.b64decode(data["content"]).decode("utf-8-sig")
-
 
 def audit(item):
     name = item["name"]
@@ -95,7 +105,6 @@ def audit(item):
                          "topic_count": len(item.get("topics") or [])},
             "manual_checks": ["rendered Sponsor button", "private reporting",
                               "license and rights review", "runtime and release approval"]}
-
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -123,7 +132,6 @@ def main():
     if args.output:
         args.output.write_text(output + "\n", encoding="utf-8")
     return 2 if any(r["status"] == "error" for r in rows) else int(any(r["status"] == "gap" for r in rows))
-
 
 if __name__ == "__main__":
     raise SystemExit(main())
